@@ -1,0 +1,5 @@
+customers.csv, 1000 rows
+products.csv, 500 rows
+orders.csv, 3000 rows
+order_items.csv, 7000 rows
+reviews.csv, 2000 rows

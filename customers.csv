@@ -1,0 +1,1001 @@
+customer_id,full_name,email,phone,country,city,signup_date,loyalty_status
+CUST0001,Quinn Johnson,quinnjohnsonaji1@example.com,6804025016,Germany,Berlin,2025-03-23,Bronze
+CUST0002,Casey Wilson,caseywilson51f2@example.com,2271333204,Canada,Montreal,2023-07-29,Bronze
+CUST0003,Casey Lopez,caseylopezw5u3@example.com,0220212633,Germany,Berlin,2024-01-19,Silver
+CUST0004,Quinn Lopez,quinnlopezcwt4@example.com,4296237088,India,Bengaluru,2025-02-14,Bronze
+CUST0005,Emerson Hernandez,emersonhernandez5lx5@example.com,1175745391,Canada,Calgary,2025-08-21,Gold
+CUST0006,Skyler Johnson,skylerjohnsonffy6@example.com,3542596187,Australia,Sydney,2024-10-11,Bronze
+CUST0007,Taylor Davis,taylordavisazz7@example.com,5168513199,Australia,Melbourne,2022-11-17,Bronze
+CUST0008,Alex Johnson,alexjohnson7538@example.com,0890407714,UK,Manchester,2023-10-20,Silver
+CUST0009,Hayden Miller,haydenmiller8719@example.com,7363842005,Germany,Munich,2024-02-09,Bronze
+CUST0010,Quinn Smith,quinnsmithi6410@example.com,2621954781,United States,Seattle,2023-06-02,Bronze
+CUST0011,Jamie Miller,jamiemillerq0y11@example.com,0781151148,Germany,Berlin,2023-04-19,Gold
+CUST0012,Skyler Martinez,skylermartinezdxt12@example.com,9814240392,United States,New York,2025-06-04,Bronze
+CUST0013,Reese Wilson,reesewilsonuzf13@example.com,9557055819,UK,Manchester,2023-04-28,Bronze
+CUST0014,Jordan Lopez,jordanlopez5o714@example.com,5006532632,Australia,Melbourne,2023-08-11,Bronze
+CUST0015,Riley Wilson,rileywilson7aw15@example.com,0229883187,Australia,Sydney,2025-11-02,Silver
+CUST0016,Avery Jones,averyjones7d516@example.com,8712236852,UK,London,2023-02-27,Silver
+CUST0017,Skyler Jones,skylerjonesbme17@example.com,7540089585,UK,Manchester,2023-09-15,Bronze
+CUST0018,Casey Garcia,caseygarcia62418@example.com,6635897921,UK,Manchester,2023-11-13,Bronze
+CUST0019,Reese Garcia,reesegarcia2oy19@example.com,2718828437,Germany,Munich,2024-02-25,Bronze
+CUST0020,Morgan Miller,morganmillerl5820@example.com,6395919192,UK,Birmingham,2023-06-26,Bronze
+CUST0021,Reese Wilson,reesewilsonlvs21@example.com,1045869714,Canada,Ottawa,2024-09-22,Bronze
+CUST0022,Skyler Johnson,skylerjohnsonzkl22@example.com,4214969635,Canada,Montreal,2022-11-16,Bronze
+CUST0023,Jamie Wilson,jamiewilsonuxq23@example.com,5797626609,Canada,Vancouver,2024-03-11,Bronze
+CUST0024,Morgan Williams,morganwilliamsair24@example.com,4616426077,United States,Austin,2023-06-22,Bronze
+CUST0025,Sawyer Gonzalez,sawyergonzalezsbi25@example.com,1455374884,United States,Austin,2025-05-16,Silver
+CUST0026,Logan Davis,logandavisjiw26@example.com,6202235126,Australia,Perth,2024-01-27,Bronze
+CUST0027,Riley Martinez,rileymartinezqc327@example.com,9085492388,Canada,Ottawa,2024-02-10,Bronze
+CUST0028,Jamie Davis,jamiedavisbmy28@example.com,8995956048,Canada,Vancouver,2023-11-22,Bronze
+CUST0029,Riley Brown,rileybrownqm529@example.com,2005936767,UK,Leeds,2024-04-04,Gold
+CUST0030,Hayden Williams,haydenwilliamsire30@example.com,6716718910,India,Hyderabad,2024-08-15,Silver
+CUST0031,Jamie Miller,jamiemiller7hv31@example.com,1786197343,Germany,Munich,2025-09-17,Bronze
+CUST0032,Skyler Miller,skylermiller3d832@example.com,7479285447,Germany,Frankfurt,2024-05-18,Gold
+CUST0033,Skyler Johnson,skylerjohnsonkq133@example.com,6343432258,Australia,Adelaide,2022-12-06,Gold
+CUST0034,Jordan Brown,jordanbrownzr134@example.com,6470263545,Germany,Frankfurt,2025-04-05,Bronze
+CUST0035,Reese Davis,reesedavisjje35@example.com,1571247952,India,Delhi,2023-06-08,Bronze
+CUST0036,Riley Williams,rileywilliamskze36@example.com,5618485441,United States,New York,2023-03-01,Gold
+CUST0037,Logan Johnson,loganjohnson3oc37@example.com,1890254567,Germany,Berlin,2025-01-03,Gold
+CUST0038,Casey Hernandez,caseyhernandez9kw38@example.com,9226110045,Australia,Sydney,2024-07-03,Bronze
+CUST0039,Reese Jones,reesejoneszqy39@example.com,6945698013,UK,Bristol,2024-06-29,Bronze
+CUST0040,Reese Jones,reesejonesz7s40@example.com,0043209859,Canada,Calgary,2024-05-20,Bronze
+CUST0041,Sawyer Williams,sawyerwilliamsqx641@example.com,4894431144,India,Chennai,2025-02-13,Bronze
+CUST0042,Jordan Garcia,jordangarciaje142@example.com,6541376725,Australia,Sydney,2024-06-27,Gold
+CUST0043,Logan Johnson,loganjohnsonbw243@example.com,3042819619,Germany,Munich,2024-07-05,Silver
+CUST0044,Jamie Davis,jamiedavis9it44@example.com,9588274958,Canada,Vancouver,2024-06-17,Gold
+CUST0045,Hayden Lopez,haydenlopezrft45@example.com,5543165270,UK,Birmingham,2025-07-11,Bronze
+CUST0046,Quinn Wilson,quinnwilson39r46@example.com,5588454746,United States,San Francisco,2023-09-27,Silver
+CUST0047,Casey Garcia,caseygarciawoc47@example.com,3377800699,UK,Bristol,2023-05-20,Platinum
+CUST0048,Sawyer Lopez,sawyerlopezzdf48@example.com,0723155710,UK,London,2025-01-07,Silver
+CUST0049,Logan Hernandez,loganhernandezfqj49@example.com,8425099296,UK,London,2025-06-08,Bronze
+CUST0050,Jamie Davis,jamiedavisdnm50@example.com,0830879978,UK,Birmingham,2024-06-24,Silver
+CUST0051,Riley Brown,rileybrownwwy51@example.com,6963457027,Germany,Munich,2023-11-09,Bronze
+CUST0052,Avery Garcia,averygarciat6352@example.com,9288407266,UK,Leeds,2025-02-06,Bronze
+CUST0053,Sawyer Miller,sawyermilleratq53@example.com,5891208592,Germany,Hamburg,2023-03-25,Gold
+CUST0054,Emerson Gonzalez,emersongonzalezkof54@example.com,9125339655,United States,Chicago,2023-09-28,Silver
+CUST0055,Skyler Davis,skylerdavisw7k55@example.com,2423939602,Germany,Hamburg,2023-07-24,Bronze
+CUST0056,Morgan Lopez,morganlopezx8b56@example.com,9728558277,UK,Manchester,2022-11-21,Gold
+CUST0057,Taylor Williams,taylorwilliamst2d57@example.com,0723107574,United States,San Francisco,2024-11-26,Silver
+CUST0058,Logan Martinez,loganmartinezhw058@example.com,3609841748,Germany,Cologne,2024-09-05,Bronze
+CUST0059,Taylor Jones,taylorjoneswvz59@example.com,5460786772,Canada,Ottawa,2025-05-28,Bronze
+CUST0060,Skyler Davis,skylerdaviso0l60@example.com,3190800785,UK,Birmingham,2024-09-20,Bronze
+CUST0061,Skyler Lopez,skylerlopez7p661@example.com,6352621837,United States,Chicago,2024-02-22,Gold
+CUST0062,Sawyer Hernandez,sawyerhernandezwxa62@example.com,0279311607,Germany,Hamburg,2023-01-16,Silver
+CUST0063,Morgan Miller,morganmillerpmn63@example.com,7500166264,Germany,Hamburg,2025-05-09,Bronze
+CUST0064,Sawyer Martinez,sawyermartinezepk64@example.com,4603503212,Germany,Cologne,2024-09-16,Bronze
+CUST0065,Reese Miller,reesemillergnz65@example.com,8808009855,Australia,Adelaide,2025-03-20,Bronze
+CUST0066,Alex Garcia,alexgarciag8q66@example.com,0825533331,Germany,Hamburg,2025-09-26,Bronze
+CUST0067,Avery Brown,averybrown6m067@example.com,2116761747,Germany,Munich,2025-05-23,Silver
+CUST0068,Hayden Garcia,haydengarcia5wf68@example.com,4320534080,United States,Austin,2023-05-19,Silver
+CUST0069,Jamie Davis,jamiedavisu8069@example.com,9516594889,United States,Austin,2023-05-07,Silver
+CUST0070,Alex Brown,alexbrownz9s70@example.com,3937606335,Australia,Melbourne,2025-01-15,Bronze
+CUST0071,Skyler Lopez,skylerlopez8vf71@example.com,6936617056,United States,Seattle,2024-09-17,Silver
+CUST0072,Skyler Gonzalez,skylergonzalez96d72@example.com,5039371912,Germany,Frankfurt,2023-06-11,Gold
+CUST0073,Skyler Gonzalez,skylergonzalez5bm73@example.com,5116697037,Australia,Melbourne,2025-05-13,Bronze
+CUST0074,Reese Wilson,reesewilsonqtl74@example.com,3994235988,Canada,Vancouver,2023-08-26,Bronze
+CUST0075,Logan Garcia,logangarciatd475@example.com,0145809889,United States,Chicago,2025-03-13,Bronze
+CUST0076,Riley Brown,rileybrownnci76@example.com,8671286174,UK,London,2022-11-25,Bronze
+CUST0077,Morgan Williams,morganwilliamst0s77@example.com,2126608456,United States,Chicago,2024-03-24,Bronze
+CUST0078,Alex Hernandez,alexhernandezmug78@example.com,5395750803,Germany,Berlin,2024-12-19,Silver
+CUST0079,Riley Wilson,rileywilsoncix79@example.com,7305817466,United States,Seattle,2023-08-18,Silver
+CUST0080,Logan Smith,logansmithkbh80@example.com,9595271378,United States,Chicago,2024-09-25,Bronze
+CUST0081,Riley Miller,rileymiller60681@example.com,9449587068,Canada,Montreal,2024-07-09,Bronze
+CUST0082,Riley Lopez,rileylopezkqz82@example.com,3083929906,India,Hyderabad,2024-11-29,Gold
+CUST0083,Quinn Williams,quinnwilliams8fv83@example.com,1263901434,Canada,Toronto,2023-04-22,Bronze
+CUST0084,Riley Miller,rileymillerlk884@example.com,4352249294,United States,San Francisco,2023-07-24,Gold
+CUST0085,Logan Williams,loganwilliams6qd85@example.com,6752217713,Germany,Hamburg,2024-02-17,Platinum
+CUST0086,Sawyer Williams,sawyerwilliamsirm86@example.com,4918037444,Australia,Brisbane,2023-04-15,Platinum
+CUST0087,Quinn Johnson,quinnjohnsonqym87@example.com,1949011137,Australia,Adelaide,2024-10-24,Gold
+CUST0088,Skyler Johnson,skylerjohnsonjwt88@example.com,6065516939,India,Delhi,2023-02-07,Bronze
+CUST0089,Quinn Wilson,quinnwilsonux189@example.com,6462948620,Canada,Ottawa,2023-03-17,Bronze
+CUST0090,Logan Davis,logandavishvl90@example.com,7891353422,Germany,Hamburg,2023-06-01,Bronze
+CUST0091,Jamie Hernandez,jamiehernandezp8691@example.com,7119484034,UK,Bristol,2024-03-22,Silver
+CUST0092,Alex Smith,alexsmithkv492@example.com,2011234005,Germany,Frankfurt,2024-11-27,Bronze
+CUST0093,Jamie Martinez,jamiemartinezqt393@example.com,1937397155,Australia,Adelaide,2023-02-15,Bronze
+CUST0094,Riley Wilson,rileywilsonrqv94@example.com,3619723857,Australia,Melbourne,2024-07-21,Gold
+CUST0095,Riley Garcia,rileygarciay9v95@example.com,5269520457,Germany,Berlin,2025-01-01,Gold
+CUST0096,Morgan Smith,morgansmithuzg96@example.com,4425648775,Canada,Montreal,2024-09-11,Silver
+CUST0097,Riley Williams,rileywilliamsqtt97@example.com,6125292227,Germany,Hamburg,2024-08-26,Bronze
+CUST0098,Emerson Wilson,emersonwilsonzku98@example.com,8337109096,Australia,Perth,2025-07-23,Bronze
+CUST0099,Avery Jones,averyjones7ze99@example.com,2092213461,Australia,Adelaide,2023-10-05,Silver
+CUST0100,Emerson Davis,emersondavisrh8100@example.com,6905579918,UK,Birmingham,2023-11-10,Platinum
+CUST0101,Jamie Wilson,jamiewilsonr78101@example.com,0519295498,UK,London,2025-07-01,Bronze
+CUST0102,Jordan Garcia,jordangarciafqj102@example.com,7757188850,India,Mumbai,2023-05-29,Platinum
+CUST0103,Logan Garcia,logangarcia7an103@example.com,9370660134,Canada,Montreal,2025-09-10,Silver
+CUST0104,Quinn Jones,quinnjonesnh8104@example.com,4937978876,Canada,Vancouver,2023-05-02,Bronze
+CUST0105,Reese Garcia,reesegarciacuc105@example.com,2518467484,Australia,Adelaide,2023-03-09,Bronze
+CUST0106,Jamie Davis,jamiedavisuuy106@example.com,3875030990,UK,London,2025-07-08,Bronze
+CUST0107,Taylor Wilson,taylorwilsonex0107@example.com,9389366563,Canada,Montreal,2023-11-16,Bronze
+CUST0108,Taylor Gonzalez,taylorgonzalez941108@example.com,6558232971,UK,Leeds,2025-03-23,Gold
+CUST0109,Emerson Smith,emersonsmithicv109@example.com,6820457719,Canada,Ottawa,2024-03-09,Bronze
+CUST0110,Hayden Wilson,haydenwilsonylk110@example.com,2309896449,India,Chennai,2025-01-04,Bronze
+CUST0111,Jamie Miller,jamiemillerfn1111@example.com,8378959512,Canada,Vancouver,2024-01-06,Silver
+CUST0112,Emerson Davis,emersondavis4d0112@example.com,2668177548,India,Mumbai,2024-09-27,Platinum
+CUST0113,Alex Brown,alexbrown78e113@example.com,6732324633,Canada,Vancouver,2025-08-30,Bronze
+CUST0114,Reese Davis,reesedavis1lh114@example.com,0870557212,UK,Leeds,2024-04-02,Silver
+CUST0115,Quinn Garcia,quinngarciaj38115@example.com,4731518995,Germany,Frankfurt,2023-04-16,Gold
+CUST0116,Jamie Williams,jamiewilliams4iz116@example.com,5366644050,United States,San Francisco,2025-11-04,Silver
+CUST0117,Casey Smith,caseysmithszp117@example.com,9526237094,India,Mumbai,2024-03-28,Bronze
+CUST0118,Skyler Johnson,skylerjohnsonx41118@example.com,3500144758,United States,Austin,2023-05-30,Gold
+CUST0119,Morgan Brown,morganbrown6yu119@example.com,9625618021,UK,London,2025-02-07,Bronze
+CUST0120,Hayden Brown,haydenbrownu4y120@example.com,3776073020,Australia,Brisbane,2025-02-05,Bronze
+CUST0121,Casey Wilson,caseywilson9rm121@example.com,1537220237,Canada,Calgary,2023-09-27,Bronze
+CUST0122,Jordan Johnson,jordanjohnsonalm122@example.com,1145403053,UK,London,2025-01-11,Bronze
+CUST0123,Jamie Wilson,jamiewilsond66123@example.com,5612211227,India,Chennai,2024-11-24,Gold
+CUST0124,Reese Lopez,reeselopezrwq124@example.com,0383844865,India,Delhi,2024-07-23,Silver
+CUST0125,Reese Brown,reesebrownrgo125@example.com,7697327391,UK,Birmingham,2023-11-19,Bronze
+CUST0126,Reese Davis,reesedavis7h2126@example.com,8744626770,Germany,Berlin,2025-07-24,Bronze
+CUST0127,Avery Gonzalez,averygonzalezpb8127@example.com,5912616566,Germany,Cologne,2024-09-25,Bronze
+CUST0128,Jordan Jones,jordanjonesh0u128@example.com,2346619429,Germany,Cologne,2023-05-09,Gold
+CUST0129,Reese Williams,reesewilliamsmm2129@example.com,3074007031,Australia,Perth,2023-10-18,Silver
+CUST0130,Avery Williams,averywilliamslpq130@example.com,1637844022,Canada,Vancouver,2023-03-24,Bronze
+CUST0131,Skyler Martinez,skylermartinezglq131@example.com,5656538687,UK,Leeds,2024-07-17,Silver
+CUST0132,Quinn Williams,quinnwilliamslie132@example.com,5413166695,UK,Manchester,2025-08-14,Bronze
+CUST0133,Riley Davis,rileydavisw58133@example.com,1356447415,Canada,Vancouver,2024-02-10,Bronze
+CUST0134,Morgan Martinez,morganmartinezk2u134@example.com,5525957742,Canada,Ottawa,2025-04-03,Silver
+CUST0135,Quinn Wilson,quinnwilsoni5b135@example.com,8081827686,UK,Birmingham,2025-04-09,Silver
+CUST0136,Sawyer Brown,sawyerbrown32u136@example.com,5192595981,Australia,Brisbane,2025-03-06,Platinum
+CUST0137,Skyler Lopez,skylerlopeze5i137@example.com,8764524468,Germany,Hamburg,2023-05-25,Silver
+CUST0138,Casey Gonzalez,caseygonzalez7n8138@example.com,0777463052,UK,Bristol,2025-04-12,Silver
+CUST0139,Riley Jones,rileyjonesmuu139@example.com,8706809149,Canada,Montreal,2025-04-09,Platinum
+CUST0140,Emerson Williams,emersonwilliams5k5140@example.com,6239133626,UK,London,2023-05-28,Bronze
+CUST0141,Jordan Williams,jordanwilliamsvsq141@example.com,8941037138,United States,Chicago,2023-08-23,Gold
+CUST0142,Sawyer Williams,sawyerwilliamsxyc142@example.com,6132796428,Australia,Sydney,2023-08-28,Silver
+CUST0143,Jamie Garcia,jamiegarcia8lf143@example.com,2672908826,UK,London,2023-12-07,Bronze
+CUST0144,Alex Wilson,alexwilson68r144@example.com,4559991853,United States,San Francisco,2023-11-04,Platinum
+CUST0145,Sawyer Johnson,sawyerjohnsonacj145@example.com,9327744651,United States,New York,2023-05-06,Bronze
+CUST0146,Emerson Brown,emersonbrown9fl146@example.com,3492291606,Australia,Sydney,2023-11-09,Bronze
+CUST0147,Taylor Gonzalez,taylorgonzalezarm147@example.com,1172870820,Australia,Brisbane,2023-04-22,Silver
+CUST0148,Riley Smith,rileysmithrun148@example.com,8617080039,UK,London,2023-11-16,Silver
+CUST0149,Emerson Gonzalez,emersongonzalez0pl149@example.com,2035918990,Canada,Montreal,2025-06-25,Gold
+CUST0150,Casey Garcia,caseygarciadqn150@example.com,7723997757,UK,Bristol,2023-09-19,Gold
+CUST0151,Alex Brown,alexbrowntwy151@example.com,0687152409,United States,Chicago,2024-06-10,Bronze
+CUST0152,Morgan Martinez,morganmartinezo6q152@example.com,5563506128,Germany,Berlin,2025-01-28,Bronze
+CUST0153,Casey Brown,caseybrownch2153@example.com,1144592321,Australia,Sydney,2023-10-04,Gold
+CUST0154,Reese Hernandez,reesehernandezb4l154@example.com,9302819855,United States,San Francisco,2023-05-28,Bronze
+CUST0155,Sawyer Williams,sawyerwilliamsec2155@example.com,1469059091,India,Bengaluru,2025-05-11,Bronze
+CUST0156,Skyler Wilson,skylerwilsonlbq156@example.com,4743439241,India,Chennai,2024-04-02,Bronze
+CUST0157,Jamie Martinez,jamiemartinezrdn157@example.com,6729503747,Canada,Vancouver,2024-10-20,Silver
+CUST0158,Jamie Jones,jamiejonesglh158@example.com,8435212257,UK,London,2023-03-09,Silver
+CUST0159,Sawyer Miller,sawyermillerm44159@example.com,5869079551,India,Bengaluru,2025-08-20,Bronze
+CUST0160,Logan Smith,logansmithdih160@example.com,0921798305,Australia,Perth,2023-09-01,Gold
+CUST0161,Skyler Garcia,skylergarcia8n7161@example.com,1311979619,Canada,Ottawa,2024-11-15,Silver
+CUST0162,Skyler Williams,skylerwilliamsn0k162@example.com,9939906992,India,Mumbai,2023-06-17,Bronze
+CUST0163,Reese Johnson,reesejohnsoni9g163@example.com,4220210379,United States,Chicago,2025-03-12,Gold
+CUST0164,Riley Martinez,rileymartinezn32164@example.com,1082390137,Australia,Melbourne,2023-05-25,Silver
+CUST0165,Hayden Davis,haydendaviszpx165@example.com,1121677222,Australia,Perth,2023-02-25,Silver
+CUST0166,Skyler Davis,skylerdavisfmp166@example.com,4026941748,UK,Bristol,2024-05-10,Silver
+CUST0167,Jamie Williams,jamiewilliamsnng167@example.com,4285160684,United States,Chicago,2024-02-24,Bronze
+CUST0168,Jamie Martinez,jamiemartinezpt5168@example.com,8409759866,Canada,Ottawa,2023-07-20,Bronze
+CUST0169,Taylor Brown,taylorbrown3ep169@example.com,2815378055,Germany,Frankfurt,2024-06-03,Silver
+CUST0170,Skyler Smith,skylersmith2ws170@example.com,4157995125,Canada,Toronto,2024-10-20,Bronze
+CUST0171,Quinn Davis,quinndavisurg171@example.com,6643860423,Canada,Vancouver,2024-10-07,Bronze
+CUST0172,Skyler Davis,skylerdavis4y9172@example.com,3773760494,India,Bengaluru,2025-08-04,Gold
+CUST0173,Skyler Smith,skylersmithsfl173@example.com,1880188249,Australia,Perth,2023-12-28,Bronze
+CUST0174,Logan Martinez,loganmartinezo7y174@example.com,4494538280,India,Delhi,2023-01-11,Bronze
+CUST0175,Skyler Hernandez,skylerhernandez2hh175@example.com,2407709660,India,Bengaluru,2024-04-15,Gold
+CUST0176,Casey Gonzalez,caseygonzalez8xp176@example.com,4235650998,Canada,Montreal,2024-06-16,Silver
+CUST0177,Logan Johnson,loganjohnsonmjl177@example.com,6961520884,UK,Birmingham,2024-08-30,Silver
+CUST0178,Quinn Davis,quinndavis9jp178@example.com,5983766493,Canada,Toronto,2024-07-21,Gold
+CUST0179,Emerson Martinez,emersonmartinezgde179@example.com,7163037373,UK,Bristol,2024-05-02,Bronze
+CUST0180,Skyler Johnson,skylerjohnsonq5v180@example.com,4116548193,Australia,Sydney,2025-06-09,Bronze
+CUST0181,Reese Williams,reesewilliams2rw181@example.com,6027174706,India,Delhi,2025-04-13,Bronze
+CUST0182,Logan Miller,loganmillerat0182@example.com,7500728315,United States,Chicago,2024-08-02,Bronze
+CUST0183,Alex Jones,alexjones8qs183@example.com,4619471980,Australia,Brisbane,2024-02-17,Bronze
+CUST0184,Alex Hernandez,alexhernandezsez184@example.com,8250966064,United States,Austin,2025-01-01,Silver
+CUST0185,Logan Gonzalez,logangonzalezfzw185@example.com,6626181711,UK,Leeds,2023-06-21,Bronze
+CUST0186,Morgan Wilson,morganwilsonjsh186@example.com,2042930698,Germany,Frankfurt,2025-08-22,Gold
+CUST0187,Sawyer Martinez,sawyermartinezc06187@example.com,4920888364,Germany,Munich,2023-07-10,Gold
+CUST0188,Emerson Smith,emersonsmithaex188@example.com,8927331448,UK,Birmingham,2025-07-22,Silver
+CUST0189,Sawyer Williams,sawyerwilliamsezc189@example.com,4586133068,India,Mumbai,2023-08-10,Gold
+CUST0190,Jordan Miller,jordanmillerpcx190@example.com,7559635706,United States,Seattle,2024-04-08,Bronze
+CUST0191,Quinn Lopez,quinnlopezn4u191@example.com,0954417332,Australia,Sydney,2025-09-19,Silver
+CUST0192,Jamie Miller,jamiemiller3cp192@example.com,0439704058,Australia,Perth,2024-07-31,Silver
+CUST0193,Quinn Lopez,quinnlopezqm3193@example.com,3757340603,India,Hyderabad,2024-07-05,Silver
+CUST0194,Reese Johnson,reesejohnsonbff194@example.com,1619347714,Germany,Frankfurt,2023-07-26,Silver
+CUST0195,Hayden Martinez,haydenmartinezert195@example.com,9845915713,United States,Seattle,2024-09-05,Gold
+CUST0196,Jamie Hernandez,jamiehernandez61j196@example.com,4147727879,UK,Birmingham,2024-02-03,Bronze
+CUST0197,Reese Jones,reesejonesy7e197@example.com,5631345647,Germany,Munich,2025-11-13,Gold
+CUST0198,Jamie Wilson,jamiewilsonadn198@example.com,1712286270,United States,New York,2025-05-29,Silver
+CUST0199,Quinn Gonzalez,quinngonzalezuix199@example.com,5766034769,Canada,Vancouver,2023-03-05,Silver
+CUST0200,Morgan Hernandez,morganhernandez54p200@example.com,7567921611,India,Delhi,2025-10-02,Bronze
+CUST0201,Jamie Jones,jamiejonesuev201@example.com,3711309664,UK,London,2024-11-17,Gold
+CUST0202,Riley Martinez,rileymartinezhgc202@example.com,4502233275,Australia,Melbourne,2022-12-03,Silver
+CUST0203,Logan Brown,loganbrown6ww203@example.com,3712705755,United States,Chicago,2025-08-07,Bronze
+CUST0204,Quinn Brown,quinnbrownlcd204@example.com,0067841579,Australia,Adelaide,2025-04-25,Gold
+CUST0205,Jordan Gonzalez,jordangonzalezyaz205@example.com,0120894443,United States,New York,2025-01-20,Silver
+CUST0206,Quinn Gonzalez,quinngonzalezw1v206@example.com,3526629380,Germany,Berlin,2023-10-02,Bronze
+CUST0207,Reese Miller,reesemiller24k207@example.com,2898690810,Germany,Munich,2025-01-31,Silver
+CUST0208,Jordan Jones,jordanjonesh00208@example.com,9811621650,India,Hyderabad,2025-06-17,Silver
+CUST0209,Casey Lopez,caseylopezcd0209@example.com,3622014366,Canada,Montreal,2023-09-24,Silver
+CUST0210,Sawyer Garcia,sawyergarcia8gl210@example.com,2363447416,India,Hyderabad,2023-05-02,Gold
+CUST0211,Taylor Martinez,taylormartinezh0w211@example.com,8868572028,Germany,Berlin,2025-07-09,Gold
+CUST0212,Riley Miller,rileymilleri10212@example.com,4535688615,UK,Manchester,2025-05-16,Bronze
+CUST0213,Hayden Lopez,haydenlopez5f0213@example.com,2403029344,UK,London,2023-02-18,Platinum
+CUST0214,Riley Johnson,rileyjohnsonzs3214@example.com,5533580292,Germany,Hamburg,2025-02-24,Gold
+CUST0215,Riley Davis,rileydavis25a215@example.com,1062137128,India,Hyderabad,2023-07-06,Silver
+CUST0216,Logan Brown,loganbrownvxo216@example.com,1515811954,India,Mumbai,2022-12-24,Gold
+CUST0217,Morgan Davis,morgandavisvqr217@example.com,6781627345,India,Hyderabad,2024-02-29,Bronze
+CUST0218,Jordan Smith,jordansmithh4s218@example.com,6195857069,Canada,Vancouver,2022-11-18,Bronze
+CUST0219,Jamie Garcia,jamiegarcia5zp219@example.com,3898542790,Canada,Calgary,2025-03-01,Bronze
+CUST0220,Reese Gonzalez,reesegonzalez2ue220@example.com,6633162843,United States,Austin,2024-06-02,Gold
+CUST0221,Jamie Martinez,jamiemartinez2rn221@example.com,2337786746,Australia,Perth,2023-10-12,Bronze
+CUST0222,Jamie Wilson,jamiewilsonmtz222@example.com,1900194020,Germany,Berlin,2023-02-01,Gold
+CUST0223,Jamie Hernandez,jamiehernandezxk8223@example.com,6426820552,United States,San Francisco,2023-10-28,Bronze
+CUST0224,Quinn Smith,quinnsmith9dj224@example.com,6420795755,Canada,Montreal,2024-10-27,Bronze
+CUST0225,Morgan Davis,morgandavis7uj225@example.com,1029898856,Canada,Ottawa,2024-12-27,Silver
+CUST0226,Morgan Wilson,morganwilsonm1y226@example.com,4237278435,Australia,Sydney,2024-05-08,Bronze
+CUST0227,Jamie Lopez,jamielopez0mt227@example.com,3251791722,India,Hyderabad,2024-05-11,Bronze
+CUST0228,Skyler Brown,skylerbrown4m2228@example.com,6667504649,United States,New York,2024-05-31,Bronze
+CUST0229,Sawyer Martinez,sawyermartinezkhu229@example.com,7455361964,United States,Seattle,2022-12-02,Silver
+CUST0230,Jamie Hernandez,jamiehernandezdn5230@example.com,2293144734,India,Chennai,2025-05-26,Silver
+CUST0231,Hayden Lopez,haydenlopezidj231@example.com,4319181498,India,Chennai,2025-10-09,Silver
+CUST0232,Sawyer Davis,sawyerdaviskuu232@example.com,6084643359,Canada,Toronto,2024-04-26,Bronze
+CUST0233,Jordan Garcia,jordangarcia58h233@example.com,1736478326,Australia,Adelaide,2023-09-07,Silver
+CUST0234,Emerson Garcia,emersongarciapwo234@example.com,1232262483,United States,New York,2025-10-17,Bronze
+CUST0235,Taylor Smith,taylorsmitheij235@example.com,2309407591,Germany,Berlin,2023-09-29,Silver
+CUST0236,Emerson Miller,emersonmillerlik236@example.com,1806834952,Germany,Munich,2025-05-14,Platinum
+CUST0237,Reese Martinez,reesemartinezgvw237@example.com,4659420341,Germany,Cologne,2022-12-06,Silver
+CUST0238,Sawyer Williams,sawyerwilliamsmqa238@example.com,2775751842,Canada,Calgary,2025-01-22,Bronze
+CUST0239,Jordan Miller,jordanmillerws2239@example.com,2784812662,Australia,Brisbane,2025-08-18,Bronze
+CUST0240,Taylor Smith,taylorsmith8a9240@example.com,1400024743,UK,Birmingham,2023-01-19,Bronze
+CUST0241,Sawyer Williams,sawyerwilliamsc1c241@example.com,1888172747,Canada,Vancouver,2023-01-22,Silver
+CUST0242,Sawyer Johnson,sawyerjohnsons9r242@example.com,9177514230,Germany,Hamburg,2024-02-04,Bronze
+CUST0243,Jamie Garcia,jamiegarciaa2v243@example.com,0074530106,Canada,Vancouver,2023-03-17,Bronze
+CUST0244,Taylor Gonzalez,taylorgonzaleztdr244@example.com,7784163184,UK,Bristol,2025-04-30,Bronze
+CUST0245,Reese Davis,reesedavisggm245@example.com,2895012230,Germany,Frankfurt,2025-09-17,Silver
+CUST0246,Emerson Smith,emersonsmithwnw246@example.com,6535456361,UK,London,2025-10-22,Bronze
+CUST0247,Skyler Williams,skylerwilliamsgbd247@example.com,0634650270,India,Mumbai,2024-01-17,Silver
+CUST0248,Emerson Johnson,emersonjohnsonqxm248@example.com,8706578025,Germany,Frankfurt,2023-06-11,Silver
+CUST0249,Morgan Brown,morganbrownsiw249@example.com,7416346811,India,Chennai,2025-02-15,Bronze
+CUST0250,Taylor Martinez,taylormartinez9pm250@example.com,9337476527,UK,Bristol,2024-04-19,Platinum
+CUST0251,Logan Miller,loganmillerabk251@example.com,1809237989,United States,Seattle,2025-09-28,Silver
+CUST0252,Hayden Williams,haydenwilliamsdqf252@example.com,8223552034,UK,Birmingham,2025-08-11,Gold
+CUST0253,Jordan Hernandez,jordanhernandezxb3253@example.com,7938491778,Canada,Toronto,2022-12-09,Gold
+CUST0254,Jamie Smith,jamiesmithkbt254@example.com,5207345522,India,Delhi,2025-01-30,Bronze
+CUST0255,Jordan Davis,jordandavisubo255@example.com,5711546167,United States,Austin,2024-04-03,Bronze
+CUST0256,Sawyer Miller,sawyermillerl7d256@example.com,4335039694,Germany,Frankfurt,2023-09-10,Bronze
+CUST0257,Skyler Brown,skylerbrownhn1257@example.com,7261823834,United States,New York,2024-09-24,Silver
+CUST0258,Morgan Brown,morganbrownt1t258@example.com,6639520262,Australia,Melbourne,2025-06-25,Gold
+CUST0259,Jordan Miller,jordanmillerxx6259@example.com,0862390385,UK,London,2023-12-01,Silver
+CUST0260,Logan Martinez,loganmartinez7ai260@example.com,3313362958,Australia,Brisbane,2024-04-26,Gold
+CUST0261,Skyler Smith,skylersmith78i261@example.com,6039662219,UK,Leeds,2024-09-20,Silver
+CUST0262,Morgan Lopez,morganlopezet2262@example.com,6894976510,India,Delhi,2025-11-10,Bronze
+CUST0263,Skyler Williams,skylerwilliams015263@example.com,3786711109,Canada,Calgary,2024-05-15,Silver
+CUST0264,Morgan Hernandez,morganhernandeziym264@example.com,1846134124,Germany,Frankfurt,2022-12-16,Platinum
+CUST0265,Morgan Gonzalez,morgangonzalezyhh265@example.com,8434240733,India,Hyderabad,2025-10-26,Gold
+CUST0266,Sawyer Smith,sawyersmithsq3266@example.com,5375560233,United States,San Francisco,2024-06-23,Bronze
+CUST0267,Casey Hernandez,caseyhernandez7y6267@example.com,0515853304,Canada,Calgary,2024-01-03,Bronze
+CUST0268,Riley Gonzalez,rileygonzalezxzf268@example.com,0760779615,Germany,Berlin,2023-02-12,Gold
+CUST0269,Hayden Lopez,haydenlopez5ff269@example.com,4374611262,Germany,Berlin,2025-06-12,Gold
+CUST0270,Avery Wilson,averywilsona5i270@example.com,4460826821,Australia,Perth,2023-03-08,Bronze
+CUST0271,Taylor Smith,taylorsmithy4k271@example.com,1912665597,United States,New York,2024-11-21,Bronze
+CUST0272,Casey Garcia,caseygarciannc272@example.com,0418342205,Canada,Ottawa,2025-11-02,Silver
+CUST0273,Reese Hernandez,reesehernandez79k273@example.com,2569647488,Australia,Brisbane,2024-03-06,Platinum
+CUST0274,Alex Johnson,alexjohnsonawe274@example.com,9435602273,India,Chennai,2025-09-18,Bronze
+CUST0275,Alex Johnson,alexjohnsonym0275@example.com,8189440114,Australia,Sydney,2024-10-02,Gold
+CUST0276,Jamie Gonzalez,jamiegonzalezcsu276@example.com,5053970183,Germany,Hamburg,2024-12-23,Silver
+CUST0277,Taylor Hernandez,taylorhernandezvge277@example.com,7208383513,UK,Birmingham,2023-01-30,Gold
+CUST0278,Logan Martinez,loganmartinezars278@example.com,9757188961,India,Delhi,2023-01-29,Bronze
+CUST0279,Skyler Martinez,skylermartinezelb279@example.com,3817707622,Australia,Sydney,2024-06-24,Silver
+CUST0280,Sawyer Davis,sawyerdavisyjf280@example.com,9515529851,United States,New York,2024-08-14,Gold
+CUST0281,Avery Davis,averydavisbb6281@example.com,3037866433,United States,New York,2023-12-26,Bronze
+CUST0282,Emerson Wilson,emersonwilson1ud282@example.com,0367491823,Germany,Frankfurt,2023-11-26,Gold
+CUST0283,Emerson Garcia,emersongarciaqbr283@example.com,4176118736,UK,Leeds,2024-07-26,Silver
+CUST0284,Hayden Miller,haydenmilleriif284@example.com,0264953616,Canada,Calgary,2025-08-07,Silver
+CUST0285,Logan Garcia,logangarciat3g285@example.com,5658360215,Canada,Toronto,2022-11-15,Silver
+CUST0286,Logan Martinez,loganmartinezkwq286@example.com,2769979956,India,Delhi,2025-09-26,Gold
+CUST0287,Skyler Jones,skylerjonesc68287@example.com,8388273333,United States,Seattle,2024-01-21,Silver
+CUST0288,Morgan Martinez,morganmartinezn74288@example.com,9610074490,India,Delhi,2025-03-16,Gold
+CUST0289,Reese Hernandez,reesehernandez7wq289@example.com,8324047729,Canada,Ottawa,2024-12-05,Platinum
+CUST0290,Hayden Davis,haydendaviszer290@example.com,1799740804,Germany,Berlin,2023-04-24,Silver
+CUST0291,Hayden Jones,haydenjonesw6t291@example.com,4953392165,United States,Austin,2024-07-30,Bronze
+CUST0292,Quinn Davis,quinndavisuux292@example.com,0410726227,UK,Bristol,2023-11-08,Silver
+CUST0293,Quinn Davis,quinndavisng2293@example.com,1509958874,India,Hyderabad,2025-01-08,Silver
+CUST0294,Reese Lopez,reeselopezgu4294@example.com,7113377537,United States,Chicago,2025-07-14,Bronze
+CUST0295,Skyler Miller,skylermillera7q295@example.com,9609694983,Germany,Hamburg,2024-05-14,Bronze
+CUST0296,Hayden Miller,haydenmillerqyi296@example.com,7569300045,Germany,Cologne,2025-05-17,Bronze
+CUST0297,Casey Jones,caseyjonesgad297@example.com,9671816859,Australia,Melbourne,2023-06-30,Bronze
+CUST0298,Logan Lopez,loganlopez7w7298@example.com,6672720392,UK,Leeds,2024-05-10,Bronze
+CUST0299,Logan Brown,loganbrownvgr299@example.com,7269710524,India,Chennai,2025-08-30,Silver
+CUST0300,Alex Smith,alexsmithxjz300@example.com,0774478023,Canada,Ottawa,2025-07-29,Silver
+CUST0301,Emerson Garcia,emersongarciamkb301@example.com,3838722596,Germany,Berlin,2024-07-20,Gold
+CUST0302,Quinn Gonzalez,quinngonzalezmdw302@example.com,1175405358,Germany,Munich,2025-05-23,Bronze
+CUST0303,Alex Garcia,alexgarcia2be303@example.com,4681590164,Germany,Cologne,2023-02-17,Silver
+CUST0304,Taylor Smith,taylorsmithgbl304@example.com,6808156023,United States,Austin,2025-02-16,Bronze
+CUST0305,Quinn Hernandez,quinnhernandeztl8305@example.com,5311465490,India,Mumbai,2023-06-08,Silver
+CUST0306,Sawyer Williams,sawyerwilliamsara306@example.com,7526741124,India,Mumbai,2024-03-18,Silver
+CUST0307,Alex Hernandez,alexhernandezgr8307@example.com,3021503752,Germany,Hamburg,2024-01-16,Bronze
+CUST0308,Jordan Wilson,jordanwilsonf46308@example.com,1903226841,Canada,Vancouver,2023-03-03,Bronze
+CUST0309,Sawyer Smith,sawyersmithre6309@example.com,5316373078,Germany,Frankfurt,2024-12-23,Bronze
+CUST0310,Hayden Davis,haydendavisbph310@example.com,1341323052,Australia,Perth,2023-07-01,Silver
+CUST0311,Taylor Wilson,taylorwilsonm5v311@example.com,9552458244,Germany,Cologne,2022-12-15,Silver
+CUST0312,Morgan Brown,morganbrownlu6312@example.com,9840975438,Australia,Melbourne,2023-06-04,Silver
+CUST0313,Jordan Martinez,jordanmartinez1yo313@example.com,3290614559,India,Bengaluru,2025-06-21,Gold
+CUST0314,Jamie Williams,jamiewilliams2nq314@example.com,8083042957,Germany,Berlin,2023-04-30,Gold
+CUST0315,Reese Smith,reesesmiths6n315@example.com,3403675713,United States,New York,2023-07-06,Silver
+CUST0316,Sawyer Hernandez,sawyerhernandez5z1316@example.com,3262034517,India,Delhi,2025-11-11,Silver
+CUST0317,Riley Wilson,rileywilsonyy9317@example.com,8408291264,United States,San Francisco,2024-01-08,Platinum
+CUST0318,Alex Jones,alexjonesoy7318@example.com,4701088535,Canada,Montreal,2024-09-14,Silver
+CUST0319,Reese Martinez,reesemartinez4qk319@example.com,1249703419,India,Delhi,2024-06-21,Platinum
+CUST0320,Skyler Gonzalez,skylergonzalezyxf320@example.com,0312150333,India,Mumbai,2023-10-14,Bronze
+CUST0321,Emerson Smith,emersonsmithorf321@example.com,1955628979,Canada,Montreal,2023-09-13,Silver
+CUST0322,Emerson Davis,emersondavismer322@example.com,6106233615,United States,San Francisco,2024-06-06,Bronze
+CUST0323,Avery Davis,averydavisy89323@example.com,4650637430,Canada,Vancouver,2024-10-22,Bronze
+CUST0324,Logan Martinez,loganmartinezd0p324@example.com,2894815024,Canada,Calgary,2025-10-26,Bronze
+CUST0325,Hayden Wilson,haydenwilsonnaw325@example.com,1459182483,UK,Leeds,2024-07-30,Silver
+CUST0326,Logan Brown,loganbrownaaj326@example.com,1621960749,Germany,Frankfurt,2024-11-25,Silver
+CUST0327,Jamie Jones,jamiejoneswry327@example.com,5581038112,United States,Chicago,2025-03-24,Gold
+CUST0328,Riley Smith,rileysmithkt7328@example.com,7107588636,Australia,Melbourne,2024-11-26,Silver
+CUST0329,Riley Williams,rileywilliamsasn329@example.com,3911218685,Canada,Calgary,2025-11-09,Silver
+CUST0330,Sawyer Johnson,sawyerjohnsonp6e330@example.com,4338857370,India,Mumbai,2023-07-16,Bronze
+CUST0331,Reese Williams,reesewilliamsylh331@example.com,6707701750,United States,Austin,2023-07-17,Bronze
+CUST0332,Casey Lopez,caseylopezade332@example.com,5260172538,Australia,Melbourne,2024-03-25,Silver
+CUST0333,Jordan Hernandez,jordanhernandez1tz333@example.com,9590257354,UK,Manchester,2023-06-22,Gold
+CUST0334,Jamie Miller,jamiemillerhie334@example.com,4543270434,UK,London,2024-08-15,Bronze
+CUST0335,Jamie Jones,jamiejones9p4335@example.com,1941460145,Canada,Montreal,2023-06-11,Bronze
+CUST0336,Morgan Garcia,morgangarciah4o336@example.com,7275276446,India,Hyderabad,2025-02-21,Silver
+CUST0337,Taylor Wilson,taylorwilsonqer337@example.com,0784016336,India,Bengaluru,2023-04-21,Gold
+CUST0338,Sawyer Davis,sawyerdavishxr338@example.com,3859049333,UK,Bristol,2025-06-13,Bronze
+CUST0339,Avery Lopez,averylopez4kz339@example.com,1741666548,Canada,Calgary,2025-09-17,Bronze
+CUST0340,Logan Hernandez,loganhernandez8wm340@example.com,0513857634,UK,Birmingham,2024-11-16,Bronze
+CUST0341,Quinn Brown,quinnbrownixv341@example.com,8115064540,Germany,Berlin,2025-07-04,Bronze
+CUST0342,Riley Miller,rileymilleruld342@example.com,6248612926,Canada,Toronto,2023-04-19,Bronze
+CUST0343,Casey Smith,caseysmithku2343@example.com,7552554308,Australia,Sydney,2025-09-14,Bronze
+CUST0344,Avery Garcia,averygarciahow344@example.com,1078529749,Canada,Ottawa,2025-11-11,Gold
+CUST0345,Emerson Miller,emersonmiller70c345@example.com,4277848968,India,Delhi,2024-05-15,Silver
+CUST0346,Casey Lopez,caseylopezvoe346@example.com,2845460112,India,Mumbai,2024-06-06,Silver
+CUST0347,Quinn Smith,quinnsmith8ra347@example.com,6894360971,United States,Chicago,2023-07-03,Silver
+CUST0348,Emerson Johnson,emersonjohnsons38348@example.com,4057387879,Australia,Brisbane,2024-02-04,Bronze
+CUST0349,Morgan Jones,morganjonespjv349@example.com,3934698937,Canada,Ottawa,2024-08-07,Silver
+CUST0350,Emerson Hernandez,emersonhernandezb02350@example.com,2367965240,United States,San Francisco,2025-01-28,Bronze
+CUST0351,Emerson Wilson,emersonwilsonih6351@example.com,8740889448,Canada,Montreal,2025-03-29,Gold
+CUST0352,Reese Jones,reesejonessmv352@example.com,4006671463,Australia,Brisbane,2023-05-02,Bronze
+CUST0353,Avery Gonzalez,averygonzalez831353@example.com,7347268714,Australia,Perth,2023-11-23,Gold
+CUST0354,Skyler Hernandez,skylerhernandezi87354@example.com,6991714420,Germany,Cologne,2024-12-07,Gold
+CUST0355,Jordan Smith,jordansmithzp7355@example.com,1718724186,Canada,Calgary,2024-06-16,Bronze
+CUST0356,Jamie Wilson,jamiewilsonfkj356@example.com,9364013667,Australia,Perth,2025-03-31,Bronze
+CUST0357,Jordan Martinez,jordanmartinezcli357@example.com,9957026333,UK,Bristol,2023-02-08,Bronze
+CUST0358,Taylor Martinez,taylormartinezrmq358@example.com,7423949234,United States,Chicago,2024-05-08,Gold
+CUST0359,Emerson Jones,emersonjonesspf359@example.com,7186701202,Germany,Frankfurt,2025-06-29,Bronze
+CUST0360,Emerson Davis,emersondavisbmz360@example.com,4881081152,Canada,Calgary,2024-01-24,Platinum
+CUST0361,Alex Martinez,alexmartinez1g7361@example.com,6806635981,India,Hyderabad,2023-05-01,Gold
+CUST0362,Quinn Davis,quinndavisq8v362@example.com,9693779520,United States,Chicago,2024-06-17,Gold
+CUST0363,Reese Johnson,reesejohnsontvd363@example.com,2730234691,UK,Manchester,2024-07-19,Gold
+CUST0364,Reese Wilson,reesewilson76v364@example.com,8548454786,UK,London,2025-04-23,Bronze
+CUST0365,Alex Martinez,alexmartinezmqi365@example.com,9560408396,Germany,Munich,2024-07-23,Silver
+CUST0366,Casey Hernandez,caseyhernandezbcb366@example.com,4065220516,United States,Seattle,2023-11-17,Gold
+CUST0367,Alex Johnson,alexjohnsonozl367@example.com,7483982092,Germany,Frankfurt,2023-06-21,Silver
+CUST0368,Alex Miller,alexmilleregr368@example.com,8964693663,Germany,Frankfurt,2024-07-26,Bronze
+CUST0369,Alex Brown,alexbrownea8369@example.com,4128850714,United States,San Francisco,2023-07-11,Gold
+CUST0370,Reese Gonzalez,reesegonzalezqra370@example.com,2283318444,Canada,Ottawa,2024-07-02,Silver
+CUST0371,Logan Martinez,loganmartinezvwy371@example.com,7543084449,Canada,Vancouver,2024-10-26,Silver
+CUST0372,Alex Williams,alexwilliamskgm372@example.com,2936861279,India,Chennai,2024-11-22,Gold
+CUST0373,Skyler Williams,skylerwilliamswk0373@example.com,1161493200,Germany,Frankfurt,2024-05-03,Silver
+CUST0374,Taylor Martinez,taylormartinezbcp374@example.com,1223308216,Australia,Melbourne,2025-10-06,Silver
+CUST0375,Reese Smith,reesesmith7pq375@example.com,7681551123,United States,New York,2024-07-06,Gold
+CUST0376,Logan Gonzalez,logangonzalez5fn376@example.com,8447283503,India,Mumbai,2025-03-14,Silver
+CUST0377,Morgan Williams,morganwilliams1t2377@example.com,4448730108,India,Hyderabad,2023-04-06,Bronze
+CUST0378,Jamie Wilson,jamiewilsonfc1378@example.com,9067652465,Germany,Munich,2024-07-31,Gold
+CUST0379,Alex Jones,alexjones6vf379@example.com,6866438678,Canada,Calgary,2023-05-06,Silver
+CUST0380,Jamie Gonzalez,jamiegonzalezz5s380@example.com,2533608528,Australia,Brisbane,2024-07-30,Platinum
+CUST0381,Jordan Gonzalez,jordangonzalezcnw381@example.com,0612749895,UK,London,2025-11-12,Bronze
+CUST0382,Casey Jones,caseyjonesy3u382@example.com,5235830780,India,Hyderabad,2023-03-23,Gold
+CUST0383,Logan Brown,loganbrownqns383@example.com,5324449498,Australia,Adelaide,2023-09-07,Bronze
+CUST0384,Reese Davis,reesedavisez5384@example.com,4015918132,United States,San Francisco,2025-10-20,Bronze
+CUST0385,Casey Garcia,caseygarciakr2385@example.com,4932170500,India,Chennai,2025-07-28,Bronze
+CUST0386,Logan Garcia,logangarcia2rz386@example.com,7544483764,Australia,Melbourne,2024-03-06,Bronze
+CUST0387,Alex Lopez,alexlopez60x387@example.com,5775151650,India,Mumbai,2025-10-18,Gold
+CUST0388,Avery Smith,averysmithe7g388@example.com,7278486408,United States,Chicago,2023-01-02,Bronze
+CUST0389,Jamie Smith,jamiesmith4lj389@example.com,5217196091,United States,New York,2023-03-15,Bronze
+CUST0390,Riley Williams,rileywilliamsoln390@example.com,2754731044,United States,New York,2025-08-02,Bronze
+CUST0391,Morgan Smith,morgansmithj8y391@example.com,6154857151,India,Chennai,2024-04-01,Platinum
+CUST0392,Emerson Martinez,emersonmartinezqaq392@example.com,6109226982,Australia,Brisbane,2025-09-26,Bronze
+CUST0393,Reese Martinez,reesemartinezuko393@example.com,7982588969,United States,San Francisco,2025-05-31,Bronze
+CUST0394,Riley Garcia,rileygarciah8l394@example.com,6049648775,Germany,Munich,2023-04-23,Bronze
+CUST0395,Skyler Lopez,skylerlopezqe8395@example.com,3176049420,Canada,Ottawa,2024-06-13,Bronze
+CUST0396,Skyler Hernandez,skylerhernandezw3h396@example.com,0476096125,Canada,Montreal,2023-10-31,Bronze
+CUST0397,Reese Hernandez,reesehernandezyvg397@example.com,7198872809,Australia,Melbourne,2025-11-11,Bronze
+CUST0398,Avery Davis,averydavisapy398@example.com,8384154507,Germany,Berlin,2023-02-20,Gold
+CUST0399,Avery Davis,averydavislom399@example.com,9269913060,Australia,Sydney,2025-04-17,Silver
+CUST0400,Quinn Garcia,quinngarcia4ir400@example.com,8520540419,UK,London,2023-01-23,Bronze
+CUST0401,Skyler Gonzalez,skylergonzalezce7401@example.com,3606523072,Canada,Toronto,2022-12-07,Bronze
+CUST0402,Sawyer Miller,sawyermiller5wm402@example.com,4311507156,Germany,Berlin,2024-04-23,Bronze
+CUST0403,Reese Hernandez,reesehernandezqi2403@example.com,3497387133,United States,San Francisco,2024-12-09,Silver
+CUST0404,Quinn Lopez,quinnlopezfi3404@example.com,4129736695,Australia,Sydney,2024-09-24,Silver
+CUST0405,Riley Hernandez,rileyhernandezkld405@example.com,2022627937,United States,Austin,2024-01-10,Bronze
+CUST0406,Alex Garcia,alexgarciaamt406@example.com,4693912221,India,Delhi,2024-04-01,Bronze
+CUST0407,Taylor Jones,taylorjones6ay407@example.com,3243315764,Canada,Toronto,2023-03-28,Bronze
+CUST0408,Emerson Williams,emersonwilliams2gn408@example.com,5920615730,UK,Birmingham,2024-06-10,Gold
+CUST0409,Hayden Davis,haydendavishcq409@example.com,0576544336,Germany,Cologne,2025-08-25,Bronze
+CUST0410,Jamie Lopez,jamielopez7vb410@example.com,4224318207,India,Bengaluru,2024-07-12,Silver
+CUST0411,Morgan Hernandez,morganhernandezbsm411@example.com,4342042092,Canada,Calgary,2025-09-08,Silver
+CUST0412,Jordan Wilson,jordanwilsonjie412@example.com,5362778161,UK,London,2024-05-02,Gold
+CUST0413,Casey Garcia,caseygarcia2oo413@example.com,4571327457,Australia,Sydney,2025-07-02,Bronze
+CUST0414,Jordan Garcia,jordangarcia4p7414@example.com,4801837463,Canada,Vancouver,2024-02-20,Bronze
+CUST0415,Sawyer Miller,sawyermiller1yk415@example.com,5019957953,Australia,Sydney,2025-01-03,Gold
+CUST0416,Jordan Martinez,jordanmartineznrl416@example.com,0150641092,Canada,Montreal,2024-03-07,Silver
+CUST0417,Jordan Davis,jordandaviscsg417@example.com,1154098124,Canada,Calgary,2025-07-14,Silver
+CUST0418,Casey Hernandez,caseyhernandezhzq418@example.com,9486235440,India,Mumbai,2023-05-21,Silver
+CUST0419,Emerson Davis,emersondavism42419@example.com,8841643660,Canada,Ottawa,2023-02-13,Gold
+CUST0420,Taylor Jones,taylorjones5tx420@example.com,9471375741,United States,San Francisco,2024-01-14,Bronze
+CUST0421,Alex Johnson,alexjohnsonwyq421@example.com,8301937405,UK,Leeds,2024-03-26,Bronze
+CUST0422,Skyler Jones,skylerjones4ga422@example.com,2530761320,United States,San Francisco,2025-11-09,Bronze
+CUST0423,Alex Lopez,alexlopez3xz423@example.com,6450322910,United States,Austin,2023-01-11,Bronze
+CUST0424,Morgan Lopez,morganlopezyh5424@example.com,7058366934,Germany,Munich,2024-03-04,Bronze
+CUST0425,Riley Williams,rileywilliamsaxa425@example.com,2626084749,India,Hyderabad,2023-11-02,Platinum
+CUST0426,Hayden Garcia,haydengarcia9zy426@example.com,3683843653,Germany,Munich,2024-03-06,Silver
+CUST0427,Alex Brown,alexbrowna1e427@example.com,7603212095,India,Hyderabad,2025-05-12,Bronze
+CUST0428,Riley Lopez,rileylopez2b2428@example.com,7273209986,Canada,Montreal,2024-02-14,Gold
+CUST0429,Avery Garcia,averygarciagwc429@example.com,9099115725,Canada,Toronto,2025-04-06,Bronze
+CUST0430,Reese Brown,reesebrownigi430@example.com,4627093145,UK,Bristol,2025-04-20,Gold
+CUST0431,Sawyer Davis,sawyerdavisan4431@example.com,5513325437,UK,Bristol,2023-12-20,Gold
+CUST0432,Alex Smith,alexsmith50n432@example.com,9934654093,Canada,Calgary,2023-10-13,Gold
+CUST0433,Casey Wilson,caseywilson60s433@example.com,6697208666,Canada,Montreal,2023-09-14,Silver
+CUST0434,Quinn Williams,quinnwilliamsjv8434@example.com,1073790981,India,Mumbai,2025-04-08,Silver
+CUST0435,Avery Martinez,averymartinezxnl435@example.com,1578227601,Canada,Toronto,2025-08-18,Bronze
+CUST0436,Sawyer Gonzalez,sawyergonzalezppk436@example.com,1114515227,Canada,Vancouver,2023-12-13,Platinum
+CUST0437,Skyler Miller,skylermillerp6d437@example.com,0010024702,Germany,Munich,2022-11-30,Gold
+CUST0438,Alex Johnson,alexjohnsonh2n438@example.com,9434389896,Australia,Brisbane,2024-12-30,Bronze
+CUST0439,Riley Garcia,rileygarcia3a5439@example.com,0159724685,Canada,Vancouver,2023-12-04,Platinum
+CUST0440,Skyler Garcia,skylergarciaamb440@example.com,6247739946,Germany,Hamburg,2023-06-09,Bronze
+CUST0441,Morgan Gonzalez,morgangonzalezfsu441@example.com,0408994894,Germany,Cologne,2024-03-23,Bronze
+CUST0442,Sawyer Lopez,sawyerlopezzd9442@example.com,9332769669,United States,San Francisco,2025-08-18,Gold
+CUST0443,Riley Brown,rileybrown71v443@example.com,3773658821,Germany,Hamburg,2023-05-13,Bronze
+CUST0444,Reese Hernandez,reesehernandez70e444@example.com,8950058933,UK,Manchester,2023-08-01,Silver
+CUST0445,Hayden Brown,haydenbrownda4445@example.com,8226127880,UK,Manchester,2024-09-01,Silver
+CUST0446,Reese Johnson,reesejohnsonj4u446@example.com,4739382787,Germany,Munich,2023-03-02,Gold
+CUST0447,Reese Miller,reesemillerk36447@example.com,5369735261,India,Mumbai,2025-01-29,Bronze
+CUST0448,Sawyer Wilson,sawyerwilsonu24448@example.com,4116212770,Germany,Hamburg,2023-06-11,Bronze
+CUST0449,Jamie Lopez,jamielopez47d449@example.com,9153417213,Canada,Vancouver,2024-07-27,Platinum
+CUST0450,Quinn Gonzalez,quinngonzalezny2450@example.com,7862631046,Germany,Berlin,2025-09-24,Bronze
+CUST0451,Hayden Hernandez,haydenhernandezryd451@example.com,3972137854,Australia,Melbourne,2022-12-26,Silver
+CUST0452,Avery Wilson,averywilson3rs452@example.com,7717981515,Australia,Adelaide,2024-08-19,Bronze
+CUST0453,Hayden Brown,haydenbrownxdj453@example.com,9535490395,United States,New York,2024-07-08,Silver
+CUST0454,Taylor Hernandez,taylorhernandezrl6454@example.com,5208212896,UK,Bristol,2024-02-01,Bronze
+CUST0455,Taylor Gonzalez,taylorgonzalezwcj455@example.com,4024650796,Canada,Vancouver,2023-12-15,Silver
+CUST0456,Quinn Martinez,quinnmartinezvpf456@example.com,0601150633,Canada,Calgary,2024-05-27,Gold
+CUST0457,Morgan Jones,morganjonesan8457@example.com,7158580352,Canada,Toronto,2024-05-24,Bronze
+CUST0458,Alex Williams,alexwilliamsl1g458@example.com,5845267615,Germany,Cologne,2024-05-15,Gold
+CUST0459,Quinn Garcia,quinngarciaziv459@example.com,1975249883,Germany,Frankfurt,2023-05-13,Bronze
+CUST0460,Riley Johnson,rileyjohnsonwci460@example.com,5029809691,United States,San Francisco,2025-08-31,Silver
+CUST0461,Quinn Martinez,quinnmartinezzow461@example.com,7772798856,Germany,Berlin,2025-05-21,Silver
+CUST0462,Emerson Wilson,emersonwilsonsic462@example.com,3041936888,India,Chennai,2024-07-02,Silver
+CUST0463,Casey Brown,caseybrownawo463@example.com,8046436330,UK,Bristol,2023-12-02,Bronze
+CUST0464,Jordan Miller,jordanmillerrds464@example.com,1416232418,India,Hyderabad,2023-06-26,Silver
+CUST0465,Logan Williams,loganwilliamsf0a465@example.com,1214306999,Germany,Munich,2023-07-17,Silver
+CUST0466,Logan Wilson,loganwilsonye1466@example.com,7781971306,Canada,Ottawa,2023-03-02,Bronze
+CUST0467,Hayden Gonzalez,haydengonzalezark467@example.com,2152789281,United States,Austin,2023-06-15,Silver
+CUST0468,Morgan Hernandez,morganhernandezwfe468@example.com,2110183579,Canada,Toronto,2024-02-13,Bronze
+CUST0469,Alex Martinez,alexmartinezpbd469@example.com,9728106322,UK,Birmingham,2023-06-10,Bronze
+CUST0470,Logan Garcia,logangarciamey470@example.com,7138756225,Germany,Cologne,2023-05-12,Bronze
+CUST0471,Reese Hernandez,reesehernandezev6471@example.com,1409634751,Germany,Munich,2023-08-03,Bronze
+CUST0472,Reese Jones,reesejones614472@example.com,8479049505,Australia,Brisbane,2023-08-07,Bronze
+CUST0473,Hayden Smith,haydensmith2y0473@example.com,6891737421,Canada,Calgary,2023-10-09,Bronze
+CUST0474,Reese Smith,reesesmith52q474@example.com,2822125269,Germany,Cologne,2024-06-05,Bronze
+CUST0475,Sawyer Smith,sawyersmithxi3475@example.com,0363075746,Australia,Sydney,2024-09-09,Silver
+CUST0476,Alex Garcia,alexgarciah8g476@example.com,6895769266,United States,Seattle,2024-01-12,Bronze
+CUST0477,Casey Brown,caseybrownu31477@example.com,2739011814,India,Hyderabad,2023-11-20,Bronze
+CUST0478,Casey Williams,caseywilliams53y478@example.com,1446471700,India,Mumbai,2025-01-09,Bronze
+CUST0479,Alex Wilson,alexwilson37e479@example.com,1609917372,United States,Chicago,2025-07-26,Gold
+CUST0480,Skyler Williams,skylerwilliamslri480@example.com,6181258190,Australia,Brisbane,2025-04-08,Bronze
+CUST0481,Quinn Jones,quinnjonesi5n481@example.com,4929203390,Germany,Berlin,2023-02-12,Bronze
+CUST0482,Jamie Martinez,jamiemartinezmgp482@example.com,6282432977,Germany,Hamburg,2023-09-16,Bronze
+CUST0483,Taylor Miller,taylormillerq29483@example.com,5920913346,United States,New York,2025-03-12,Gold
+CUST0484,Riley Williams,rileywilliams2xi484@example.com,4558354567,Canada,Ottawa,2023-05-13,Bronze
+CUST0485,Morgan Smith,morgansmithnre485@example.com,9387148594,United States,New York,2024-01-21,Bronze
+CUST0486,Taylor Johnson,taylorjohnson8zn486@example.com,3760880300,United States,Austin,2025-03-16,Gold
+CUST0487,Logan Gonzalez,logangonzalezfs8487@example.com,7460106611,Canada,Calgary,2025-02-04,Silver
+CUST0488,Emerson Davis,emersondavist37488@example.com,7419591262,Australia,Brisbane,2023-11-27,Silver
+CUST0489,Jordan Gonzalez,jordangonzalezqlx489@example.com,0342137321,Canada,Vancouver,2023-06-21,Bronze
+CUST0490,Alex Wilson,alexwilson6gh490@example.com,2955703903,United States,San Francisco,2024-06-16,Silver
+CUST0491,Riley Wilson,rileywilsonome491@example.com,3855707480,Germany,Berlin,2023-10-11,Silver
+CUST0492,Jordan Lopez,jordanlopezdz5492@example.com,7195769373,Germany,Munich,2024-11-22,Gold
+CUST0493,Jamie Smith,jamiesmith61n493@example.com,6959007387,India,Chennai,2023-05-13,Bronze
+CUST0494,Riley Williams,rileywilliams7fk494@example.com,0172428611,UK,Birmingham,2025-08-10,Bronze
+CUST0495,Casey Miller,caseymillerowy495@example.com,5630448909,Canada,Montreal,2023-03-12,Silver
+CUST0496,Avery Smith,averysmithfdn496@example.com,8286345811,Australia,Perth,2023-06-25,Gold
+CUST0497,Morgan Miller,morganmillerll9497@example.com,7420146306,Canada,Vancouver,2025-01-01,Gold
+CUST0498,Riley Wilson,rileywilsonprb498@example.com,2600427856,United States,Austin,2024-04-29,Gold
+CUST0499,Jordan Miller,jordanmillerm1f499@example.com,4579495858,UK,Leeds,2023-12-26,Silver
+CUST0500,Hayden Hernandez,haydenhernandezfx3500@example.com,0894376279,Germany,Hamburg,2023-07-31,Bronze
+CUST0501,Hayden Johnson,haydenjohnsonb0g501@example.com,7622169333,Germany,Cologne,2024-08-05,Gold
+CUST0502,Jordan Gonzalez,jordangonzalezr9o502@example.com,8493943514,UK,Birmingham,2024-06-21,Silver
+CUST0503,Reese Hernandez,reesehernandez76d503@example.com,0091765658,United States,New York,2024-07-01,Bronze
+CUST0504,Sawyer Davis,sawyerdaviste4504@example.com,9948770322,United States,Chicago,2024-05-10,Gold
+CUST0505,Sawyer Miller,sawyermillerya6505@example.com,0785731545,United States,New York,2025-01-24,Silver
+CUST0506,Jamie Smith,jamiesmith2ue506@example.com,9195408567,Germany,Frankfurt,2024-05-01,Bronze
+CUST0507,Riley Brown,rileybrowndaa507@example.com,0790371463,Australia,Melbourne,2024-03-20,Gold
+CUST0508,Casey Brown,caseybrownti2508@example.com,6296651451,Canada,Montreal,2024-06-16,Gold
+CUST0509,Jordan Johnson,jordanjohnsonrn4509@example.com,4009063398,Canada,Toronto,2023-11-19,Bronze
+CUST0510,Taylor Lopez,taylorlopezuvb510@example.com,4651791005,UK,Birmingham,2023-09-23,Gold
+CUST0511,Jordan Brown,jordanbrownbed511@example.com,2493527453,Germany,Munich,2023-12-16,Bronze
+CUST0512,Quinn Gonzalez,quinngonzalezkov512@example.com,1274452313,Australia,Brisbane,2023-12-30,Bronze
+CUST0513,Emerson Lopez,emersonlopez3q6513@example.com,5286930137,Australia,Brisbane,2024-11-17,Bronze
+CUST0514,Quinn Garcia,quinngarcian2e514@example.com,7253202225,UK,London,2023-04-18,Gold
+CUST0515,Jamie Lopez,jamielopez1ll515@example.com,8494113352,India,Mumbai,2022-11-25,Bronze
+CUST0516,Skyler Miller,skylermillerbts516@example.com,0087274536,UK,London,2025-01-29,Silver
+CUST0517,Logan Davis,logandavis48e517@example.com,1281987207,UK,Bristol,2024-12-10,Platinum
+CUST0518,Emerson Gonzalez,emersongonzalez5j2518@example.com,9036821141,United States,New York,2023-09-15,Gold
+CUST0519,Emerson Miller,emersonmillerwys519@example.com,4427407738,India,Chennai,2024-03-26,Silver
+CUST0520,Morgan Gonzalez,morgangonzalezc8c520@example.com,4343875397,United States,San Francisco,2023-09-27,Bronze
+CUST0521,Taylor Brown,taylorbrown7nq521@example.com,2404695141,Australia,Adelaide,2023-06-29,Bronze
+CUST0522,Logan Williams,loganwilliamsjrt522@example.com,1532343430,UK,Birmingham,2025-01-07,Bronze
+CUST0523,Morgan Miller,morganmillergjv523@example.com,1021185252,Australia,Perth,2025-02-21,Bronze
+CUST0524,Morgan Gonzalez,morgangonzalez3yr524@example.com,3257057439,India,Bengaluru,2024-03-17,Bronze
+CUST0525,Jordan Williams,jordanwilliamsg6f525@example.com,4098170340,United States,Austin,2024-04-05,Bronze
+CUST0526,Skyler Smith,skylersmithu94526@example.com,1103747924,Australia,Adelaide,2024-12-01,Bronze
+CUST0527,Riley Jones,rileyjonesz61527@example.com,1670986142,Australia,Perth,2025-04-16,Bronze
+CUST0528,Jordan Brown,jordanbrown7nd528@example.com,8495268349,UK,Bristol,2024-08-09,Bronze
+CUST0529,Avery Gonzalez,averygonzalezmwp529@example.com,9729464196,Canada,Ottawa,2023-10-15,Silver
+CUST0530,Jordan Wilson,jordanwilsonkqh530@example.com,0346023286,Australia,Sydney,2023-09-28,Silver
+CUST0531,Taylor Gonzalez,taylorgonzalezhvc531@example.com,4386490233,India,Mumbai,2025-04-26,Gold
+CUST0532,Taylor Lopez,taylorlopez1jo532@example.com,3294178056,India,Delhi,2025-09-12,Silver
+CUST0533,Jamie Davis,jamiedavispoa533@example.com,9476325155,Australia,Sydney,2024-07-07,Gold
+CUST0534,Jamie Williams,jamiewilliamsoa3534@example.com,8029158568,Australia,Perth,2023-07-22,Silver
+CUST0535,Reese Gonzalez,reesegonzalezbhf535@example.com,1861679862,Germany,Frankfurt,2023-04-01,Bronze
+CUST0536,Emerson Johnson,emersonjohnsonsid536@example.com,4014988586,United States,Seattle,2023-07-26,Bronze
+CUST0537,Alex Williams,alexwilliamsf0i537@example.com,2421532374,Australia,Adelaide,2025-04-03,Bronze
+CUST0538,Logan Johnson,loganjohnsonuak538@example.com,4931840158,Germany,Cologne,2024-01-21,Gold
+CUST0539,Avery Miller,averymillersgf539@example.com,3772733963,Germany,Cologne,2025-07-09,Silver
+CUST0540,Hayden Gonzalez,haydengonzalez71s540@example.com,5558007264,India,Delhi,2025-07-18,Gold
+CUST0541,Sawyer Wilson,sawyerwilson72d541@example.com,7406180768,India,Hyderabad,2023-11-07,Bronze
+CUST0542,Logan Miller,loganmillerewu542@example.com,4627457009,India,Delhi,2023-05-31,Bronze
+CUST0543,Taylor Smith,taylorsmithmot543@example.com,1796485436,United States,Chicago,2023-08-24,Bronze
+CUST0544,Quinn Miller,quinnmiller5ue544@example.com,1405082833,Australia,Brisbane,2023-10-05,Bronze
+CUST0545,Hayden Brown,haydenbrown47s545@example.com,0614920323,Canada,Ottawa,2023-03-16,Bronze
+CUST0546,Skyler Gonzalez,skylergonzalezl16546@example.com,4856883047,United States,San Francisco,2023-04-30,Silver
+CUST0547,Taylor Jones,taylorjones0dr547@example.com,4389007858,India,Delhi,2022-12-23,Silver
+CUST0548,Jamie Wilson,jamiewilsonnez548@example.com,1169339200,Australia,Melbourne,2025-03-10,Silver
+CUST0549,Sawyer Smith,sawyersmith5ic549@example.com,4236891366,United States,San Francisco,2023-04-21,Gold
+CUST0550,Morgan Davis,morgandavisz36550@example.com,7972652650,India,Hyderabad,2025-03-06,Silver
+CUST0551,Jordan Brown,jordanbrown64s551@example.com,2381966414,UK,Bristol,2023-01-24,Bronze
+CUST0552,Jamie Jones,jamiejones3dk552@example.com,4830214035,Australia,Perth,2024-10-27,Gold
+CUST0553,Sawyer Garcia,sawyergarcia763553@example.com,7384477013,Australia,Melbourne,2024-06-26,Silver
+CUST0554,Hayden Gonzalez,haydengonzalezusf554@example.com,7910790253,Canada,Calgary,2025-01-31,Silver
+CUST0555,Riley Jones,rileyjonesx23555@example.com,1532144494,Australia,Sydney,2024-02-05,Bronze
+CUST0556,Jordan Jones,jordanjones6t8556@example.com,2724218626,Canada,Vancouver,2023-11-28,Gold
+CUST0557,Hayden Garcia,haydengarciabzc557@example.com,9088502151,Germany,Hamburg,2023-04-23,Bronze
+CUST0558,Hayden Garcia,haydengarcia3yc558@example.com,1373464961,Canada,Montreal,2023-02-15,Gold
+CUST0559,Emerson Hernandez,emersonhernandezav3559@example.com,7793561769,Australia,Adelaide,2024-02-18,Silver
+CUST0560,Hayden Lopez,haydenlopeztp0560@example.com,6653159379,Australia,Sydney,2024-03-02,Bronze
+CUST0561,Jordan Gonzalez,jordangonzalezi05561@example.com,3596644581,UK,London,2024-03-31,Silver
+CUST0562,Quinn Williams,quinnwilliamsv2m562@example.com,4514811414,United States,New York,2025-07-04,Bronze
+CUST0563,Alex Miller,alexmilleragc563@example.com,9934571885,Australia,Adelaide,2023-06-23,Bronze
+CUST0564,Emerson Garcia,emersongarcia86w564@example.com,2411799085,Germany,Frankfurt,2024-12-12,Silver
+CUST0565,Riley Davis,rileydavisg0k565@example.com,2358584331,United States,San Francisco,2023-09-04,Gold
+CUST0566,Reese Gonzalez,reesegonzalezhsu566@example.com,0212482997,Australia,Brisbane,2024-03-04,Bronze
+CUST0567,Morgan Martinez,morganmartinez41a567@example.com,5148329441,United States,Seattle,2025-06-02,Gold
+CUST0568,Reese Gonzalez,reesegonzalez7e5568@example.com,0126987201,Canada,Montreal,2024-10-02,Silver
+CUST0569,Reese Martinez,reesemartinezycy569@example.com,1751586962,United States,Austin,2024-12-24,Silver
+CUST0570,Casey Davis,caseydavisf30570@example.com,1898700521,UK,Manchester,2025-03-21,Silver
+CUST0571,Quinn Hernandez,quinnhernandezimt571@example.com,8864655229,India,Delhi,2024-06-26,Platinum
+CUST0572,Riley Brown,rileybrownxeq572@example.com,3318886602,UK,London,2024-01-30,Bronze
+CUST0573,Sawyer Garcia,sawyergarciajlo573@example.com,3927383451,Canada,Calgary,2024-01-12,Bronze
+CUST0574,Hayden Hernandez,haydenhernandezlva574@example.com,8079756531,Germany,Berlin,2023-10-03,Bronze
+CUST0575,Reese Brown,reesebrownkfn575@example.com,5208755702,Canada,Vancouver,2023-01-04,Silver
+CUST0576,Reese Brown,reesebrownb03576@example.com,1720077408,Canada,Calgary,2023-09-21,Silver
+CUST0577,Sawyer Miller,sawyermillergvl577@example.com,5022264209,UK,Leeds,2024-06-08,Bronze
+CUST0578,Reese Martinez,reesemartinezsn9578@example.com,9774507441,Germany,Frankfurt,2024-08-13,Bronze
+CUST0579,Quinn Johnson,quinnjohnsondg5579@example.com,2164752723,Canada,Ottawa,2024-10-06,Bronze
+CUST0580,Reese Hernandez,reesehernandezv5j580@example.com,7536375890,India,Chennai,2023-06-19,Silver
+CUST0581,Jamie Williams,jamiewilliams1f0581@example.com,4904184753,India,Bengaluru,2024-07-14,Bronze
+CUST0582,Casey Gonzalez,caseygonzalez7ys582@example.com,5126893642,Australia,Brisbane,2024-09-21,Bronze
+CUST0583,Reese Davis,reesedavisaof583@example.com,3165304135,United States,New York,2024-02-21,Silver
+CUST0584,Emerson Brown,emersonbrownj35584@example.com,3795625121,Australia,Brisbane,2023-06-12,Gold
+CUST0585,Hayden Lopez,haydenlopez1l1585@example.com,2886417908,Australia,Adelaide,2023-09-11,Bronze
+CUST0586,Skyler Smith,skylersmithl6b586@example.com,4437237738,Australia,Perth,2024-08-26,Bronze
+CUST0587,Hayden Brown,haydenbrown884587@example.com,8547654303,Germany,Munich,2025-06-27,Silver
+CUST0588,Morgan Hernandez,morganhernandezu97588@example.com,1704503032,Canada,Montreal,2022-12-12,Bronze
+CUST0589,Quinn Jones,quinnjonesxo9589@example.com,2050746417,Germany,Hamburg,2023-06-15,Bronze
+CUST0590,Hayden Gonzalez,haydengonzalezf05590@example.com,4806005916,India,Mumbai,2022-12-20,Gold
+CUST0591,Skyler Garcia,skylergarcia6g9591@example.com,5948608570,Germany,Hamburg,2025-05-11,Bronze
+CUST0592,Morgan Gonzalez,morgangonzalezsg0592@example.com,2335654107,United States,Chicago,2023-12-01,Silver
+CUST0593,Alex Wilson,alexwilsongaw593@example.com,8936987733,Canada,Toronto,2024-06-24,Bronze
+CUST0594,Hayden Garcia,haydengarciao4j594@example.com,9240337586,India,Bengaluru,2023-10-30,Gold
+CUST0595,Hayden Miller,haydenmillerfu9595@example.com,6623957252,Canada,Montreal,2024-02-05,Bronze
+CUST0596,Emerson Johnson,emersonjohnsonswr596@example.com,3569313914,Canada,Ottawa,2024-10-05,Gold
+CUST0597,Taylor Garcia,taylorgarcialqg597@example.com,8454382336,United States,Austin,2024-07-21,Platinum
+CUST0598,Emerson Brown,emersonbrown16s598@example.com,7940598991,Canada,Calgary,2023-08-27,Silver
+CUST0599,Sawyer Smith,sawyersmith8l1599@example.com,3462131847,UK,Leeds,2023-09-27,Gold
+CUST0600,Riley Smith,rileysmithrmq600@example.com,6968770171,Germany,Frankfurt,2024-09-15,Gold
+CUST0601,Reese Miller,reesemillervtm601@example.com,0812350530,Germany,Cologne,2024-02-29,Silver
+CUST0602,Alex Brown,alexbrownkdn602@example.com,1364291351,India,Hyderabad,2023-05-04,Silver
+CUST0603,Jordan Lopez,jordanlopez52a603@example.com,5344947326,UK,Manchester,2025-05-26,Bronze
+CUST0604,Logan Gonzalez,logangonzalezmtn604@example.com,5361395187,India,Hyderabad,2025-06-04,Bronze
+CUST0605,Casey Smith,caseysmithern605@example.com,2328513036,Australia,Brisbane,2023-07-02,Silver
+CUST0606,Avery Gonzalez,averygonzalezogt606@example.com,6429628875,India,Bengaluru,2025-06-10,Bronze
+CUST0607,Riley Smith,rileysmithf9w607@example.com,5736341777,United States,Austin,2023-04-27,Platinum
+CUST0608,Sawyer Brown,sawyerbrownu9w608@example.com,6052926150,Australia,Melbourne,2025-02-08,Silver
+CUST0609,Casey Smith,caseysmithoao609@example.com,2593203027,India,Delhi,2025-06-16,Bronze
+CUST0610,Hayden Garcia,haydengarciatru610@example.com,3818451346,UK,Birmingham,2023-04-25,Silver
+CUST0611,Riley Johnson,rileyjohnsonh9n611@example.com,4415654772,UK,Birmingham,2025-08-17,Bronze
+CUST0612,Avery Williams,averywilliamsn8e612@example.com,2128799532,Canada,Vancouver,2024-06-09,Gold
+CUST0613,Quinn Johnson,quinnjohnsonxyw613@example.com,5524729184,Germany,Hamburg,2022-11-22,Gold
+CUST0614,Sawyer Davis,sawyerdavisxyd614@example.com,9466169579,Australia,Perth,2024-09-11,Bronze
+CUST0615,Hayden Lopez,haydenlopezqdn615@example.com,8658813819,Germany,Cologne,2023-12-30,Bronze
+CUST0616,Jordan Smith,jordansmithhqi616@example.com,9795163914,Australia,Perth,2023-04-07,Silver
+CUST0617,Quinn Lopez,quinnlopezosq617@example.com,7985769748,Canada,Toronto,2023-03-18,Gold
+CUST0618,Skyler Gonzalez,skylergonzalez1nz618@example.com,4112871143,Australia,Perth,2024-03-27,Bronze
+CUST0619,Jordan Garcia,jordangarciaxc6619@example.com,7363422015,Canada,Vancouver,2023-01-08,Gold
+CUST0620,Hayden Garcia,haydengarciazlz620@example.com,4427612360,Australia,Brisbane,2024-01-23,Bronze
+CUST0621,Hayden Smith,haydensmithjz0621@example.com,4996555396,Australia,Perth,2025-10-26,Bronze
+CUST0622,Emerson Miller,emersonmillera8m622@example.com,2277634998,UK,Manchester,2025-10-24,Silver
+CUST0623,Riley Lopez,rileylopezbw8623@example.com,2985074527,Australia,Sydney,2023-11-25,Gold
+CUST0624,Morgan Gonzalez,morgangonzalezzg9624@example.com,2779913227,UK,Bristol,2025-07-20,Bronze
+CUST0625,Emerson Wilson,emersonwilsonb2c625@example.com,4405520497,Canada,Toronto,2025-05-10,Bronze
+CUST0626,Sawyer Lopez,sawyerlopezwqa626@example.com,2634262536,Canada,Ottawa,2025-09-11,Silver
+CUST0627,Jordan Wilson,jordanwilson8rl627@example.com,4176083681,Australia,Perth,2023-06-26,Bronze
+CUST0628,Avery Jones,averyjonesltd628@example.com,2631311635,UK,Bristol,2025-07-13,Silver
+CUST0629,Jamie Wilson,jamiewilson0ij629@example.com,1337443474,UK,Birmingham,2025-03-02,Silver
+CUST0630,Taylor Davis,taylordavis1az630@example.com,2337351258,India,Delhi,2023-06-21,Bronze
+CUST0631,Riley Gonzalez,rileygonzalezrzq631@example.com,6942631623,United States,Austin,2024-06-19,Silver
+CUST0632,Emerson Gonzalez,emersongonzalezc90632@example.com,5554356586,India,Bengaluru,2023-08-29,Gold
+CUST0633,Reese Gonzalez,reesegonzalez08n633@example.com,1443672701,Canada,Vancouver,2025-03-06,Bronze
+CUST0634,Logan Wilson,loganwilsonbt6634@example.com,0405774567,Australia,Brisbane,2023-05-23,Gold
+CUST0635,Avery Williams,averywilliams24d635@example.com,6106848913,Canada,Ottawa,2023-11-23,Silver
+CUST0636,Logan Martinez,loganmartinez208636@example.com,5080242263,United States,Austin,2025-06-10,Silver
+CUST0637,Sawyer Hernandez,sawyerhernandez76z637@example.com,1131590130,Australia,Melbourne,2024-08-22,Silver
+CUST0638,Morgan Jones,morganjonesf9i638@example.com,0891908820,India,Delhi,2025-05-02,Bronze
+CUST0639,Sawyer Miller,sawyermillerve8639@example.com,7171467319,Australia,Adelaide,2025-09-19,Silver
+CUST0640,Avery Johnson,averyjohnson8an640@example.com,9133096276,Canada,Calgary,2025-01-22,Bronze
+CUST0641,Casey Gonzalez,caseygonzalezxlf641@example.com,5116708863,India,Bengaluru,2025-03-13,Bronze
+CUST0642,Taylor Martinez,taylormartinez803642@example.com,8114369237,India,Delhi,2024-09-24,Gold
+CUST0643,Alex Gonzalez,alexgonzalez56b643@example.com,7113240944,Canada,Ottawa,2025-05-04,Gold
+CUST0644,Sawyer Lopez,sawyerlopezar6644@example.com,3596048515,UK,Manchester,2023-09-04,Silver
+CUST0645,Reese Johnson,reesejohnsonzkw645@example.com,2737455928,India,Bengaluru,2024-09-17,Bronze
+CUST0646,Taylor Hernandez,taylorhernandez040646@example.com,7906823048,Canada,Toronto,2023-12-05,Gold
+CUST0647,Hayden Miller,haydenmillerqhw647@example.com,1279382845,Australia,Perth,2023-06-01,Gold
+CUST0648,Casey Johnson,caseyjohnson2pa648@example.com,0981713459,Australia,Melbourne,2025-09-13,Bronze
+CUST0649,Emerson Martinez,emersonmartinezh4h649@example.com,7361858329,United States,San Francisco,2025-11-06,Bronze
+CUST0650,Jordan Lopez,jordanlopezfww650@example.com,5942094354,Germany,Munich,2025-07-18,Bronze
+CUST0651,Reese Jones,reesejonesaju651@example.com,9690418789,UK,Manchester,2024-03-26,Gold
+CUST0652,Quinn Miller,quinnmillerog4652@example.com,9281791467,United States,San Francisco,2022-12-08,Bronze
+CUST0653,Casey Martinez,caseymartinezdwq653@example.com,2174099329,Germany,Frankfurt,2025-01-05,Bronze
+CUST0654,Logan Miller,loganmillerv5y654@example.com,2196538689,Canada,Montreal,2025-03-27,Silver
+CUST0655,Skyler Wilson,skylerwilsonk0j655@example.com,3623074524,UK,Bristol,2024-05-12,Platinum
+CUST0656,Skyler Gonzalez,skylergonzalezrvu656@example.com,8601860092,Australia,Adelaide,2025-03-28,Silver
+CUST0657,Alex Garcia,alexgarciaxpq657@example.com,9867605090,Australia,Sydney,2025-03-08,Silver
+CUST0658,Skyler Jones,skylerjonesmym658@example.com,4049272753,India,Delhi,2025-02-14,Gold
+CUST0659,Taylor Davis,taylordavis4mw659@example.com,3390466728,Germany,Munich,2025-08-06,Bronze
+CUST0660,Logan Garcia,logangarcia18l660@example.com,5975753610,United States,San Francisco,2025-02-21,Bronze
+CUST0661,Riley Martinez,rileymartinezmen661@example.com,6932821902,Germany,Hamburg,2024-02-07,Gold
+CUST0662,Logan Lopez,loganlopez3fk662@example.com,4459115359,United States,Seattle,2025-01-16,Silver
+CUST0663,Riley Wilson,rileywilson2pn663@example.com,5063877509,India,Delhi,2025-09-20,Silver
+CUST0664,Jordan Wilson,jordanwilson3im664@example.com,8228445090,Germany,Cologne,2025-05-22,Silver
+CUST0665,Emerson Garcia,emersongarciarzc665@example.com,9228054713,UK,London,2025-05-29,Silver
+CUST0666,Quinn Jones,quinnjoneslu5666@example.com,7958907570,Canada,Vancouver,2023-03-26,Bronze
+CUST0667,Taylor Gonzalez,taylorgonzalezh91667@example.com,0973047683,India,Bengaluru,2025-07-13,Gold
+CUST0668,Taylor Johnson,taylorjohnsonlgp668@example.com,0223604028,UK,Leeds,2023-03-20,Bronze
+CUST0669,Riley Johnson,rileyjohnsong8t669@example.com,3095891612,United States,Chicago,2024-10-22,Gold
+CUST0670,Emerson Williams,emersonwilliamsvu6670@example.com,5846987199,Germany,Munich,2023-06-24,Silver
+CUST0671,Hayden Martinez,haydenmartinezgdg671@example.com,9995341533,India,Chennai,2024-03-20,Bronze
+CUST0672,Jamie Smith,jamiesmithm67672@example.com,0563555352,Germany,Cologne,2024-09-01,Bronze
+CUST0673,Morgan Jones,morganjones7pp673@example.com,0156397765,United States,Austin,2023-02-08,Gold
+CUST0674,Casey Hernandez,caseyhernandez0ug674@example.com,5031908875,UK,London,2023-11-16,Bronze
+CUST0675,Reese Smith,reesesmith6d8675@example.com,0226092690,India,Delhi,2024-03-22,Platinum
+CUST0676,Jamie Brown,jamiebrownn4b676@example.com,2684586287,India,Chennai,2024-05-27,Silver
+CUST0677,Jamie Miller,jamiemillern4g677@example.com,6636462619,Canada,Montreal,2025-08-11,Bronze
+CUST0678,Riley Williams,rileywilliams7jy678@example.com,2282738208,Germany,Frankfurt,2023-12-31,Silver
+CUST0679,Alex Davis,alexdavisreb679@example.com,0604374765,Canada,Vancouver,2023-12-07,Silver
+CUST0680,Alex Hernandez,alexhernandezaf4680@example.com,3263120116,UK,Manchester,2025-05-01,Gold
+CUST0681,Jordan Brown,jordanbrownvkf681@example.com,0645619311,Australia,Brisbane,2024-03-07,Bronze
+CUST0682,Hayden Smith,haydensmith31e682@example.com,5069962647,India,Mumbai,2025-08-16,Bronze
+CUST0683,Quinn Davis,quinndavisr6q683@example.com,1619983081,UK,Manchester,2025-06-14,Silver
+CUST0684,Avery Brown,averybrown9ew684@example.com,4474333372,India,Hyderabad,2024-02-02,Silver
+CUST0685,Skyler Gonzalez,skylergonzalezxw6685@example.com,3334549984,Australia,Perth,2023-12-28,Bronze
+CUST0686,Emerson Williams,emersonwilliamsx7p686@example.com,6362751471,Canada,Toronto,2025-03-07,Silver
+CUST0687,Skyler Gonzalez,skylergonzaleze7l687@example.com,7867008083,Australia,Adelaide,2024-11-14,Silver
+CUST0688,Morgan Jones,morganjones4n6688@example.com,4721591456,Australia,Perth,2023-10-06,Silver
+CUST0689,Logan Gonzalez,logangonzalez9y6689@example.com,9008447593,United States,San Francisco,2025-05-07,Silver
+CUST0690,Logan Smith,logansmith88u690@example.com,8013319769,UK,London,2024-09-02,Silver
+CUST0691,Sawyer Johnson,sawyerjohnsonm9r691@example.com,4181259490,Australia,Adelaide,2024-03-19,Bronze
+CUST0692,Jamie Garcia,jamiegarciab01692@example.com,3089053143,Canada,Toronto,2024-05-22,Bronze
+CUST0693,Sawyer Martinez,sawyermartinez42o693@example.com,9754299063,UK,Manchester,2025-09-22,Bronze
+CUST0694,Taylor Wilson,taylorwilson1ig694@example.com,5200773905,United States,San Francisco,2025-06-16,Gold
+CUST0695,Sawyer Lopez,sawyerlopezdez695@example.com,1704627361,India,Mumbai,2023-12-25,Silver
+CUST0696,Taylor Davis,taylordavisky5696@example.com,1011159670,United States,Austin,2023-12-04,Gold
+CUST0697,Morgan Williams,morganwilliamso4k697@example.com,6223208621,Canada,Ottawa,2023-03-21,Silver
+CUST0698,Emerson Gonzalez,emersongonzalezc1p698@example.com,0705936602,Germany,Frankfurt,2024-08-30,Bronze
+CUST0699,Sawyer Davis,sawyerdavisnkr699@example.com,2164837948,Australia,Melbourne,2025-06-24,Bronze
+CUST0700,Reese Wilson,reesewilsonn85700@example.com,9630761510,UK,Leeds,2025-01-25,Bronze
+CUST0701,Riley Brown,rileybrownaok701@example.com,2474919090,Australia,Brisbane,2024-09-08,Silver
+CUST0702,Taylor Brown,taylorbrownsrh702@example.com,9633665533,Canada,Toronto,2023-08-05,Silver
+CUST0703,Logan Johnson,loganjohnsonani703@example.com,9969423769,UK,Manchester,2024-09-05,Silver
+CUST0704,Emerson Brown,emersonbrownzv3704@example.com,5838313549,India,Hyderabad,2024-05-12,Bronze
+CUST0705,Sawyer Brown,sawyerbrown2jf705@example.com,2638412396,United States,Austin,2023-12-30,Bronze
+CUST0706,Emerson Hernandez,emersonhernandezvkc706@example.com,7274802106,India,Chennai,2025-03-27,Bronze
+CUST0707,Sawyer Williams,sawyerwilliamsqnf707@example.com,1227411918,Canada,Montreal,2025-07-20,Bronze
+CUST0708,Skyler Gonzalez,skylergonzaleznap708@example.com,1676370577,UK,Leeds,2025-08-28,Gold
+CUST0709,Taylor Williams,taylorwilliamsdfz709@example.com,9347455631,United States,Chicago,2023-05-17,Bronze
+CUST0710,Jordan Wilson,jordanwilson6ji710@example.com,0664079913,Germany,Cologne,2025-01-17,Silver
+CUST0711,Alex Martinez,alexmartinez1ry711@example.com,5052507538,Germany,Frankfurt,2023-10-18,Bronze
+CUST0712,Avery Smith,averysmith60k712@example.com,5126332120,Australia,Brisbane,2025-09-29,Bronze
+CUST0713,Jordan Smith,jordansmithnd7713@example.com,7726253462,India,Bengaluru,2024-04-14,Silver
+CUST0714,Casey Smith,caseysmithhgm714@example.com,7437945769,Canada,Calgary,2023-04-24,Bronze
+CUST0715,Alex Smith,alexsmithw48715@example.com,4790369732,United States,Chicago,2022-12-31,Gold
+CUST0716,Emerson Johnson,emersonjohnsonkj7716@example.com,9760940028,India,Mumbai,2024-05-28,Bronze
+CUST0717,Hayden Davis,haydendaviscyh717@example.com,0484950072,Canada,Calgary,2024-06-14,Bronze
+CUST0718,Casey Smith,caseysmithy8g718@example.com,8905857777,Germany,Frankfurt,2024-06-24,Bronze
+CUST0719,Riley Davis,rileydavis3tn719@example.com,5364539716,UK,Bristol,2025-08-24,Bronze
+CUST0720,Jamie Johnson,jamiejohnsonv5l720@example.com,4568399136,UK,Leeds,2023-10-08,Bronze
+CUST0721,Skyler Wilson,skylerwilsonhyc721@example.com,9555259767,Canada,Toronto,2025-08-12,Bronze
+CUST0722,Skyler Wilson,skylerwilsonn7s722@example.com,5769261677,Canada,Vancouver,2025-09-13,Silver
+CUST0723,Emerson Johnson,emersonjohnsonzl1723@example.com,5080011702,UK,Manchester,2023-07-17,Gold
+CUST0724,Quinn Miller,quinnmilleravm724@example.com,3696569432,UK,Manchester,2025-07-12,Gold
+CUST0725,Sawyer Johnson,sawyerjohnsonpv5725@example.com,9397020286,Germany,Frankfurt,2023-05-27,Bronze
+CUST0726,Riley Brown,rileybrownvql726@example.com,2401879454,Australia,Perth,2025-01-18,Silver
+CUST0727,Alex Jones,alexjonesvzr727@example.com,8064690423,Canada,Montreal,2023-11-12,Bronze
+CUST0728,Taylor Brown,taylorbrownmy4728@example.com,8911196047,India,Hyderabad,2025-04-13,Silver
+CUST0729,Emerson Gonzalez,emersongonzalezntp729@example.com,4700864529,United States,Chicago,2023-08-23,Bronze
+CUST0730,Jordan Hernandez,jordanhernandezghx730@example.com,5496510237,Australia,Brisbane,2025-01-23,Bronze
+CUST0731,Avery Wilson,averywilsonasj731@example.com,3832426421,Australia,Sydney,2023-04-09,Silver
+CUST0732,Skyler Martinez,skylermartinezf1r732@example.com,1646984703,United States,Seattle,2025-01-31,Bronze
+CUST0733,Reese Garcia,reesegarciaov5733@example.com,4954862540,Germany,Munich,2023-01-18,Bronze
+CUST0734,Jordan Gonzalez,jordangonzalez6fx734@example.com,3489353395,UK,Birmingham,2025-01-14,Silver
+CUST0735,Emerson Lopez,emersonlopezvxu735@example.com,0435622225,Canada,Montreal,2024-08-18,Gold
+CUST0736,Hayden Brown,haydenbrownml3736@example.com,2561678616,Australia,Perth,2024-09-02,Gold
+CUST0737,Hayden Martinez,haydenmartinezg05737@example.com,2781642425,Germany,Munich,2024-10-14,Bronze
+CUST0738,Jordan Jones,jordanjonesent738@example.com,0824958542,Canada,Toronto,2025-04-09,Platinum
+CUST0739,Hayden Johnson,haydenjohnsonrne739@example.com,3808252796,India,Mumbai,2024-01-08,Gold
+CUST0740,Hayden Smith,haydensmithamw740@example.com,4265258153,UK,Birmingham,2024-02-08,Gold
+CUST0741,Skyler Miller,skylermillerhw8741@example.com,7924082411,United States,Seattle,2024-02-10,Bronze
+CUST0742,Morgan Lopez,morganlopezluv742@example.com,2107473635,Canada,Calgary,2024-05-24,Gold
+CUST0743,Logan Miller,loganmiller2sl743@example.com,6863766372,Canada,Ottawa,2024-08-20,Bronze
+CUST0744,Morgan Gonzalez,morgangonzalezkiv744@example.com,6560705304,Canada,Toronto,2025-05-16,Bronze
+CUST0745,Casey Garcia,caseygarciain9745@example.com,1865889370,Canada,Vancouver,2023-10-06,Silver
+CUST0746,Avery Smith,averysmithjsj746@example.com,1481410865,India,Delhi,2023-11-11,Silver
+CUST0747,Jamie Williams,jamiewilliamsi3h747@example.com,0181147719,Germany,Berlin,2024-04-01,Bronze
+CUST0748,Taylor Wilson,taylorwilsonj3s748@example.com,1011885221,United States,Austin,2023-06-29,Bronze
+CUST0749,Hayden Wilson,haydenwilsonb9e749@example.com,5475784657,UK,Leeds,2025-02-22,Silver
+CUST0750,Jamie Williams,jamiewilliamssr2750@example.com,5326433310,India,Mumbai,2025-04-25,Gold
+CUST0751,Logan Hernandez,loganhernandez20x751@example.com,2024444844,UK,Leeds,2023-03-01,Gold
+CUST0752,Emerson Lopez,emersonlopez7kb752@example.com,8802850980,Canada,Calgary,2024-09-23,Bronze
+CUST0753,Avery Williams,averywilliamsad0753@example.com,0563436333,Australia,Brisbane,2025-10-09,Bronze
+CUST0754,Logan Wilson,loganwilsonr1b754@example.com,5918377617,Australia,Adelaide,2023-12-22,Silver
+CUST0755,Casey Miller,caseymillerhba755@example.com,4178459291,India,Bengaluru,2023-01-31,Silver
+CUST0756,Sawyer Johnson,sawyerjohnsonh6f756@example.com,1683734955,Germany,Frankfurt,2024-09-23,Silver
+CUST0757,Avery Williams,averywilliamsy4v757@example.com,8728429399,Germany,Hamburg,2023-03-01,Bronze
+CUST0758,Skyler Jones,skylerjonesdfi758@example.com,4105374301,India,Bengaluru,2025-07-27,Gold
+CUST0759,Emerson Smith,emersonsmithp3f759@example.com,3334993242,Canada,Toronto,2024-03-28,Gold
+CUST0760,Riley Williams,rileywilliamsvv4760@example.com,0714897610,United States,New York,2025-07-07,Bronze
+CUST0761,Casey Garcia,caseygarciay7z761@example.com,0130900097,Germany,Cologne,2025-01-24,Bronze
+CUST0762,Hayden Jones,haydenjonesws3762@example.com,0626606608,UK,Manchester,2023-10-15,Gold
+CUST0763,Riley Martinez,rileymartinezlx3763@example.com,7862470081,Canada,Vancouver,2025-05-22,Bronze
+CUST0764,Jordan Jones,jordanjones1yu764@example.com,4169559240,Germany,Frankfurt,2023-10-02,Bronze
+CUST0765,Jordan Smith,jordansmithb4j765@example.com,4978487769,India,Hyderabad,2023-11-26,Gold
+CUST0766,Taylor Jones,taylorjonesor9766@example.com,8269974767,India,Mumbai,2024-12-18,Bronze
+CUST0767,Logan Wilson,loganwilson3sh767@example.com,2355917709,UK,Bristol,2024-07-02,Platinum
+CUST0768,Logan Smith,logansmithkav768@example.com,8448598228,United States,Austin,2023-02-03,Silver
+CUST0769,Hayden Jones,haydenjonesoai769@example.com,2000858908,India,Hyderabad,2024-08-04,Silver
+CUST0770,Logan Hernandez,loganhernandezhxk770@example.com,9371604324,United States,San Francisco,2023-06-06,Gold
+CUST0771,Reese Jones,reesejonesgkj771@example.com,2109355098,India,Hyderabad,2022-11-22,Bronze
+CUST0772,Sawyer Wilson,sawyerwilson1jg772@example.com,1774162073,Canada,Montreal,2025-01-17,Silver
+CUST0773,Casey Gonzalez,caseygonzaleza62773@example.com,1356197333,United States,New York,2025-04-18,Gold
+CUST0774,Sawyer Wilson,sawyerwilsonogw774@example.com,7092694736,Canada,Ottawa,2023-12-27,Bronze
+CUST0775,Morgan Smith,morgansmithuax775@example.com,4898085511,UK,Birmingham,2025-08-24,Platinum
+CUST0776,Reese Wilson,reesewilsonmwb776@example.com,2540196968,Germany,Hamburg,2023-09-25,Bronze
+CUST0777,Jamie Johnson,jamiejohnson9nr777@example.com,4021015511,Germany,Hamburg,2024-05-10,Bronze
+CUST0778,Jordan Williams,jordanwilliamsuuc778@example.com,3779079859,United States,Chicago,2024-07-16,Gold
+CUST0779,Sawyer Smith,sawyersmithl5d779@example.com,7109080841,UK,Birmingham,2023-10-07,Gold
+CUST0780,Emerson Wilson,emersonwilsonimg780@example.com,6027198590,Australia,Sydney,2025-10-22,Silver
+CUST0781,Reese Wilson,reesewilson4ri781@example.com,6382194526,Canada,Vancouver,2023-07-29,Bronze
+CUST0782,Hayden Davis,haydendavisaev782@example.com,6585927220,Germany,Hamburg,2023-04-12,Bronze
+CUST0783,Morgan Jones,morganjones8ux783@example.com,8012177834,Germany,Berlin,2025-10-13,Bronze
+CUST0784,Morgan Lopez,morganlopezfog784@example.com,4942417875,Germany,Munich,2024-01-07,Bronze
+CUST0785,Casey Williams,caseywilliamskg1785@example.com,0432288924,Canada,Ottawa,2025-04-30,Bronze
+CUST0786,Morgan Lopez,morganlopezrh8786@example.com,1756267705,Australia,Melbourne,2023-06-23,Gold
+CUST0787,Casey Wilson,caseywilsoni87787@example.com,7514510774,Australia,Adelaide,2024-10-13,Silver
+CUST0788,Taylor Johnson,taylorjohnson0zp788@example.com,5669533683,Germany,Hamburg,2024-10-04,Silver
+CUST0789,Morgan Martinez,morganmartinezmi8789@example.com,1828249069,United States,New York,2025-05-06,Bronze
+CUST0790,Morgan Brown,morganbrownnba790@example.com,1254232187,Australia,Perth,2024-03-22,Silver
+CUST0791,Casey Martinez,caseymartinezg10791@example.com,7815250697,Canada,Vancouver,2023-10-17,Silver
+CUST0792,Quinn Hernandez,quinnhernandezajg792@example.com,7712146211,India,Bengaluru,2024-01-08,Silver
+CUST0793,Emerson Wilson,emersonwilsonkyf793@example.com,4035681721,United States,San Francisco,2023-06-26,Bronze
+CUST0794,Skyler Williams,skylerwilliamsjst794@example.com,9989981955,Germany,Cologne,2025-05-23,Bronze
+CUST0795,Skyler Wilson,skylerwilsonqlv795@example.com,1274057107,Germany,Berlin,2025-11-11,Silver
+CUST0796,Jamie Lopez,jamielopezu0e796@example.com,5219568253,Australia,Melbourne,2023-05-26,Bronze
+CUST0797,Avery Williams,averywilliams3br797@example.com,8265607573,India,Bengaluru,2023-10-19,Platinum
+CUST0798,Riley Smith,rileysmithbaa798@example.com,8701760648,Germany,Berlin,2025-05-03,Silver
+CUST0799,Alex Wilson,alexwilsonw8a799@example.com,3675221516,India,Delhi,2025-07-19,Silver
+CUST0800,Emerson Wilson,emersonwilsoncg1800@example.com,7345400683,Australia,Adelaide,2024-10-14,Bronze
+CUST0801,Avery Jones,averyjonestou801@example.com,1223638730,India,Hyderabad,2023-02-04,Silver
+CUST0802,Jamie Brown,jamiebrownivw802@example.com,3977985108,Canada,Ottawa,2023-07-24,Bronze
+CUST0803,Avery Johnson,averyjohnson660803@example.com,9654821716,UK,Birmingham,2025-02-11,Bronze
+CUST0804,Quinn Johnson,quinnjohnsonfoy804@example.com,5663208717,Germany,Munich,2025-11-02,Bronze
+CUST0805,Casey Wilson,caseywilsonjqb805@example.com,9619328177,Canada,Montreal,2024-12-10,Silver
+CUST0806,Taylor Jones,taylorjonesg50806@example.com,4378595902,Germany,Berlin,2023-06-27,Bronze
+CUST0807,Reese Martinez,reesemartinezs3j807@example.com,4806060829,Germany,Munich,2024-01-17,Bronze
+CUST0808,Avery Jones,averyjonesv5e808@example.com,8807448109,Germany,Munich,2024-03-23,Bronze
+CUST0809,Quinn Brown,quinnbrownrex809@example.com,8879965733,India,Mumbai,2025-06-18,Gold
+CUST0810,Sawyer Martinez,sawyermartinezzsa810@example.com,8901711592,India,Bengaluru,2024-12-27,Silver
+CUST0811,Reese Davis,reesedavisjk9811@example.com,9863638068,United States,Austin,2025-10-28,Gold
+CUST0812,Casey Johnson,caseyjohnsontio812@example.com,8574179650,Canada,Montreal,2025-05-28,Bronze
+CUST0813,Jamie Johnson,jamiejohnsond7z813@example.com,1590307294,Germany,Hamburg,2023-02-18,Silver
+CUST0814,Jordan Gonzalez,jordangonzaleze2a814@example.com,8083368736,United States,San Francisco,2023-04-13,Gold
+CUST0815,Morgan Johnson,morganjohnson81j815@example.com,0454164761,UK,Birmingham,2024-01-21,Gold
+CUST0816,Casey Gonzalez,caseygonzalez8ek816@example.com,7973289754,Australia,Sydney,2024-01-24,Silver
+CUST0817,Hayden Gonzalez,haydengonzalezedn817@example.com,6035782109,Germany,Berlin,2024-04-21,Gold
+CUST0818,Jamie Wilson,jamiewilsonvu7818@example.com,5372566769,Canada,Ottawa,2025-06-06,Gold
+CUST0819,Casey Williams,caseywilliamstnn819@example.com,1527857898,Australia,Melbourne,2023-06-24,Gold
+CUST0820,Sawyer Brown,sawyerbrownkf8820@example.com,5946943179,Canada,Ottawa,2023-01-17,Bronze
+CUST0821,Reese Brown,reesebrownl70821@example.com,2663291878,Australia,Adelaide,2024-06-20,Gold
+CUST0822,Jamie Lopez,jamielopezefz822@example.com,3581536427,Australia,Perth,2025-01-07,Bronze
+CUST0823,Jamie Lopez,jamielopezc3a823@example.com,0887833918,Canada,Calgary,2024-05-15,Silver
+CUST0824,Morgan Hernandez,morganhernandez2ls824@example.com,8817065693,Germany,Berlin,2023-03-07,Gold
+CUST0825,Sawyer Miller,sawyermillerscy825@example.com,8809306060,Australia,Brisbane,2024-09-03,Silver
+CUST0826,Sawyer Williams,sawyerwilliams5s5826@example.com,6036284530,Canada,Calgary,2025-05-22,Silver
+CUST0827,Sawyer Miller,sawyermilleryvm827@example.com,7464301667,Australia,Sydney,2024-05-07,Bronze
+CUST0828,Avery Lopez,averylopeztch828@example.com,2993713915,India,Hyderabad,2023-04-27,Bronze
+CUST0829,Skyler Williams,skylerwilliamsycf829@example.com,2489345931,Canada,Toronto,2025-05-19,Gold
+CUST0830,Avery Jones,averyjoneslv0830@example.com,3135902922,India,Chennai,2024-04-10,Bronze
+CUST0831,Avery Johnson,averyjohnson760831@example.com,1101048516,Canada,Ottawa,2024-05-03,Gold
+CUST0832,Jamie Williams,jamiewilliamsum3832@example.com,4782821559,Germany,Cologne,2025-02-28,Bronze
+CUST0833,Hayden Wilson,haydenwilsonq0r833@example.com,5649140849,Germany,Cologne,2025-10-11,Gold
+CUST0834,Alex Garcia,alexgarcia1nf834@example.com,1631966039,Germany,Munich,2023-06-18,Bronze
+CUST0835,Taylor Gonzalez,taylorgonzalezcx7835@example.com,1597955626,United States,Seattle,2024-06-29,Gold
+CUST0836,Taylor Williams,taylorwilliams6bl836@example.com,6284772962,United States,Seattle,2024-10-07,Silver
+CUST0837,Quinn Johnson,quinnjohnsonxkq837@example.com,4896431843,Australia,Adelaide,2023-12-22,Gold
+CUST0838,Quinn Williams,quinnwilliamsawj838@example.com,0694531695,United States,Seattle,2023-09-26,Bronze
+CUST0839,Hayden Brown,haydenbrownr02839@example.com,6066736868,Australia,Brisbane,2025-01-23,Silver
+CUST0840,Riley Lopez,rileylopezqby840@example.com,8178215431,India,Delhi,2024-07-09,Silver
+CUST0841,Quinn Williams,quinnwilliamsy04841@example.com,8199931063,Canada,Vancouver,2025-11-11,Silver
+CUST0842,Emerson Davis,emersondavisg8o842@example.com,4582573295,Australia,Melbourne,2025-01-25,Bronze
+CUST0843,Quinn Davis,quinndaviss88843@example.com,0346821616,Australia,Brisbane,2025-09-30,Bronze
+CUST0844,Skyler Johnson,skylerjohnson6vf844@example.com,8327033021,India,Chennai,2024-09-16,Bronze
+CUST0845,Reese Williams,reesewilliamsn53845@example.com,0743069188,Canada,Ottawa,2024-06-17,Bronze
+CUST0846,Riley Williams,rileywilliamsqw8846@example.com,5568703255,United States,Seattle,2024-10-29,Bronze
+CUST0847,Taylor Garcia,taylorgarciau61847@example.com,9854752817,Canada,Toronto,2025-09-25,Platinum
+CUST0848,Emerson Lopez,emersonlopezkw0848@example.com,7376119998,Canada,Montreal,2025-04-10,Bronze
+CUST0849,Emerson Smith,emersonsmith5b2849@example.com,5802689133,UK,Manchester,2024-01-15,Bronze
+CUST0850,Logan Smith,logansmithswp850@example.com,6225636719,Germany,Munich,2024-02-13,Bronze
+CUST0851,Quinn Wilson,quinnwilsonp8x851@example.com,1897929028,India,Mumbai,2023-06-19,Bronze
+CUST0852,Jordan Williams,jordanwilliamshf4852@example.com,6078544253,United States,Chicago,2025-11-09,Gold
+CUST0853,Jamie Martinez,jamiemartinezzxg853@example.com,4373643893,India,Delhi,2023-05-19,Gold
+CUST0854,Skyler Lopez,skylerlopez0nx854@example.com,3514140617,India,Mumbai,2024-02-03,Silver
+CUST0855,Taylor Smith,taylorsmithlgu855@example.com,2411438035,Australia,Adelaide,2023-09-06,Gold
+CUST0856,Riley Lopez,rileylopezn82856@example.com,3921747413,Australia,Melbourne,2024-04-04,Silver
+CUST0857,Casey Jones,caseyjonesu8r857@example.com,1488411002,Germany,Berlin,2025-07-02,Gold
+CUST0858,Reese Johnson,reesejohnsonhz3858@example.com,9951069137,India,Chennai,2023-03-07,Bronze
+CUST0859,Alex Smith,alexsmithjtv859@example.com,5553277351,Germany,Frankfurt,2025-11-15,Gold
+CUST0860,Sawyer Wilson,sawyerwilson23b860@example.com,9230573438,United States,Chicago,2024-01-20,Gold
+CUST0861,Skyler Johnson,skylerjohnsonafu861@example.com,7601285089,Germany,Cologne,2025-03-16,Bronze
+CUST0862,Quinn Hernandez,quinnhernandezrve862@example.com,6711899471,Canada,Toronto,2023-07-09,Gold
+CUST0863,Quinn Johnson,quinnjohnsonend863@example.com,1747697916,India,Mumbai,2024-01-27,Bronze
+CUST0864,Morgan Miller,morganmillernha864@example.com,6635171005,India,Hyderabad,2025-02-01,Silver
+CUST0865,Emerson Garcia,emersongarcia4ul865@example.com,5308189337,India,Bengaluru,2022-11-17,Silver
+CUST0866,Hayden Hernandez,haydenhernandezm2v866@example.com,2411955371,United States,New York,2023-01-10,Gold
+CUST0867,Emerson Gonzalez,emersongonzalez2a9867@example.com,1645216470,United States,Austin,2025-04-06,Bronze
+CUST0868,Morgan Williams,morganwilliamsekx868@example.com,3918607800,United States,Chicago,2022-12-20,Bronze
+CUST0869,Emerson Miller,emersonmiller8u1869@example.com,4763573289,Canada,Montreal,2024-04-13,Gold
+CUST0870,Taylor Wilson,taylorwilsonjpd870@example.com,7750097513,Australia,Sydney,2023-05-19,Bronze
+CUST0871,Avery Smith,averysmithts3871@example.com,4107974104,Germany,Hamburg,2024-04-02,Silver
+CUST0872,Morgan Garcia,morgangarciacb5872@example.com,9414110438,UK,Bristol,2024-11-12,Bronze
+CUST0873,Jamie Hernandez,jamiehernandezjbe873@example.com,1682489424,United States,Chicago,2025-01-30,Gold
+CUST0874,Jordan Garcia,jordangarciavs3874@example.com,0024196001,Germany,Frankfurt,2025-05-19,Silver
+CUST0875,Logan Johnson,loganjohnson6b0875@example.com,2758567653,UK,Bristol,2023-03-30,Gold
+CUST0876,Alex Jones,alexjonesvs3876@example.com,8936966156,UK,Bristol,2025-03-14,Silver
+CUST0877,Reese Jones,reesejonesd68877@example.com,4945287426,India,Bengaluru,2025-10-06,Silver
+CUST0878,Hayden Hernandez,haydenhernandez69q878@example.com,7914960458,United States,New York,2023-11-01,Bronze
+CUST0879,Alex Williams,alexwilliamsxxw879@example.com,0999726755,Germany,Hamburg,2025-05-21,Gold
+CUST0880,Jordan Davis,jordandavis80t880@example.com,9958899831,Germany,Cologne,2023-07-20,Gold
+CUST0881,Emerson Garcia,emersongarcias0i881@example.com,3950054368,Canada,Ottawa,2023-11-18,Bronze
+CUST0882,Jordan Jones,jordanjonesvdx882@example.com,5482165547,United States,San Francisco,2025-07-20,Bronze
+CUST0883,Alex Hernandez,alexhernandezmzj883@example.com,4308612865,United States,Seattle,2024-09-28,Bronze
+CUST0884,Sawyer Davis,sawyerdavisu4x884@example.com,1689726322,Germany,Frankfurt,2025-04-12,Bronze
+CUST0885,Avery Jones,averyjonesfpf885@example.com,3195262509,UK,London,2024-02-13,Silver
+CUST0886,Avery Gonzalez,averygonzalezsw5886@example.com,3195600800,India,Delhi,2023-07-05,Gold
+CUST0887,Reese Brown,reesebrownm1v887@example.com,7127839025,India,Bengaluru,2023-05-28,Bronze
+CUST0888,Skyler Gonzalez,skylergonzalezaf6888@example.com,4264686274,UK,Birmingham,2023-03-25,Gold
+CUST0889,Logan Gonzalez,logangonzalezcsz889@example.com,5505904812,Australia,Adelaide,2025-05-10,Bronze
+CUST0890,Skyler Johnson,skylerjohnson24w890@example.com,9565829364,Canada,Calgary,2025-09-18,Silver
+CUST0891,Reese Johnson,reesejohnsonlv9891@example.com,1676064363,Germany,Berlin,2023-02-15,Bronze
+CUST0892,Logan Johnson,loganjohnsonp0i892@example.com,7534296153,Australia,Adelaide,2023-03-10,Silver
+CUST0893,Alex Smith,alexsmithvxk893@example.com,5512338775,India,Delhi,2025-04-24,Silver
+CUST0894,Alex Garcia,alexgarcia2ja894@example.com,4373857332,UK,Birmingham,2025-09-18,Bronze
+CUST0895,Taylor Brown,taylorbrown4n2895@example.com,8147033620,Canada,Vancouver,2025-04-04,Gold
+CUST0896,Jordan Williams,jordanwilliamsfg1896@example.com,9463130002,Canada,Calgary,2023-06-07,Bronze
+CUST0897,Skyler Martinez,skylermartinez3j2897@example.com,9095159445,Germany,Frankfurt,2023-12-21,Bronze
+CUST0898,Hayden Garcia,haydengarciap2a898@example.com,1778641112,UK,Leeds,2024-04-13,Silver
+CUST0899,Emerson Davis,emersondavismpz899@example.com,8543819911,Germany,Frankfurt,2024-03-06,Bronze
+CUST0900,Casey Garcia,caseygarcia29j900@example.com,2624788011,United States,Austin,2025-05-20,Gold
+CUST0901,Hayden Wilson,haydenwilson09y901@example.com,4932666111,Australia,Sydney,2024-12-31,Gold
+CUST0902,Emerson Davis,emersondavismat902@example.com,7982713993,United States,Seattle,2025-09-10,Bronze
+CUST0903,Emerson Brown,emersonbrownlil903@example.com,5734298312,United States,New York,2024-11-21,Bronze
+CUST0904,Alex Martinez,alexmartinezhtn904@example.com,6275067862,United States,Austin,2023-07-25,Silver
+CUST0905,Avery Martinez,averymartinezx50905@example.com,5957875394,Australia,Adelaide,2023-08-15,Bronze
+CUST0906,Skyler Davis,skylerdavisyji906@example.com,5971125245,United States,Seattle,2024-03-17,Gold
+CUST0907,Taylor Johnson,taylorjohnson9xr907@example.com,9595505911,Canada,Vancouver,2023-07-12,Bronze
+CUST0908,Taylor Smith,taylorsmithayn908@example.com,1956658430,Canada,Calgary,2023-05-06,Bronze
+CUST0909,Jamie Wilson,jamiewilsondc0909@example.com,9660504478,Australia,Brisbane,2023-08-25,Bronze
+CUST0910,Jamie Hernandez,jamiehernandezlyd910@example.com,7947908237,United States,San Francisco,2024-12-31,Gold
+CUST0911,Riley Smith,rileysmith6bp911@example.com,4006920089,Germany,Frankfurt,2024-02-19,Bronze
+CUST0912,Logan Martinez,loganmartinezlo3912@example.com,7450774521,Australia,Brisbane,2025-11-14,Silver
+CUST0913,Jamie Williams,jamiewilliamsnqa913@example.com,4585496463,India,Chennai,2024-12-14,Bronze
+CUST0914,Riley Davis,rileydavis4u6914@example.com,2004794955,United States,Seattle,2023-12-03,Bronze
+CUST0915,Jordan Martinez,jordanmartinez419915@example.com,9973591420,Australia,Brisbane,2023-08-25,Bronze
+CUST0916,Hayden Williams,haydenwilliams2dy916@example.com,1074121645,Germany,Cologne,2023-04-17,Bronze
+CUST0917,Reese Jones,reesejoneszn6917@example.com,3248371818,United States,Seattle,2024-12-06,Gold
+CUST0918,Reese Hernandez,reesehernandeza0c918@example.com,9849421841,Canada,Vancouver,2023-10-15,Silver
+CUST0919,Emerson Gonzalez,emersongonzalez5kc919@example.com,6951240909,Canada,Ottawa,2024-12-18,Silver
+CUST0920,Alex Wilson,alexwilsonmuz920@example.com,1301489634,United States,New York,2023-02-13,Bronze
+CUST0921,Skyler Wilson,skylerwilsonp3e921@example.com,4856049868,United States,New York,2024-08-16,Silver
+CUST0922,Reese Jones,reesejonesix2922@example.com,4528352418,Australia,Perth,2023-05-15,Gold
+CUST0923,Avery Williams,averywilliams9hl923@example.com,2770317646,Australia,Sydney,2023-04-05,Gold
+CUST0924,Morgan Wilson,morganwilson2mj924@example.com,8154250415,India,Delhi,2024-04-13,Gold
+CUST0925,Avery Brown,averybrownt8l925@example.com,9768410344,India,Hyderabad,2024-06-03,Bronze
+CUST0926,Logan Hernandez,loganhernandezmc8926@example.com,5700993063,India,Bengaluru,2023-01-11,Bronze
+CUST0927,Morgan Johnson,morganjohnson89q927@example.com,0903296071,Australia,Perth,2023-01-03,Silver
+CUST0928,Riley Brown,rileybrownl7j928@example.com,9861979390,United States,San Francisco,2025-03-19,Bronze
+CUST0929,Jordan Garcia,jordangarciahzg929@example.com,2660294778,UK,Bristol,2025-06-22,Silver
+CUST0930,Emerson Garcia,emersongarciazvn930@example.com,6809262372,United States,San Francisco,2023-07-15,Bronze
+CUST0931,Taylor Smith,taylorsmith5ps931@example.com,0569993689,Germany,Hamburg,2024-11-20,Gold
+CUST0932,Morgan Garcia,morgangarciaymb932@example.com,0449005995,Canada,Toronto,2023-04-15,Bronze
+CUST0933,Logan Davis,logandavisj26933@example.com,2679652593,Canada,Ottawa,2024-02-18,Bronze
+CUST0934,Logan Davis,logandavisn4f934@example.com,2680232811,UK,London,2024-04-19,Silver
+CUST0935,Quinn Williams,quinnwilliamsxu2935@example.com,3807008463,India,Bengaluru,2022-11-27,Gold
+CUST0936,Avery Martinez,averymartinez6si936@example.com,0321926994,India,Mumbai,2025-05-27,Gold
+CUST0937,Skyler Williams,skylerwilliamsdvv937@example.com,1092687813,Canada,Montreal,2025-10-16,Bronze
+CUST0938,Logan Davis,logandavis6ze938@example.com,0317514907,Canada,Toronto,2023-10-31,Bronze
+CUST0939,Emerson Martinez,emersonmartinez2s6939@example.com,6547523505,Germany,Berlin,2024-08-17,Silver
+CUST0940,Reese Davis,reesedavisgyn940@example.com,7779476809,Australia,Sydney,2023-09-28,Gold
+CUST0941,Logan Williams,loganwilliams2j8941@example.com,6917401221,UK,London,2024-02-26,Silver
+CUST0942,Taylor Smith,taylorsmithjjr942@example.com,7987099577,UK,Manchester,2023-08-02,Silver
+CUST0943,Taylor Smith,taylorsmithw9j943@example.com,2174818270,Germany,Munich,2023-08-10,Bronze
+CUST0944,Riley Smith,rileysmithooa944@example.com,7594435627,United States,Chicago,2023-01-01,Bronze
+CUST0945,Hayden Johnson,haydenjohnsono5y945@example.com,4368175172,Germany,Berlin,2024-06-02,Silver
+CUST0946,Jamie Williams,jamiewilliamsfc5946@example.com,4535388947,United States,Austin,2023-02-07,Bronze
+CUST0947,Jamie Williams,jamiewilliamsdso947@example.com,3272644966,UK,London,2023-12-07,Silver
+CUST0948,Riley Smith,rileysmithkvg948@example.com,8348092769,India,Bengaluru,2024-10-19,Silver
+CUST0949,Riley Jones,rileyjonesyds949@example.com,5499679123,Australia,Sydney,2023-05-08,Silver
+CUST0950,Quinn Miller,quinnmillerjhm950@example.com,7924986322,India,Bengaluru,2024-01-03,Gold
+CUST0951,Morgan Johnson,morganjohnsonc44951@example.com,4373479523,Australia,Perth,2025-06-01,Silver
+CUST0952,Emerson Gonzalez,emersongonzalez2j1952@example.com,9323483955,Germany,Hamburg,2023-03-26,Bronze
+CUST0953,Casey Williams,caseywilliamscmn953@example.com,5999303753,Australia,Sydney,2024-12-15,Bronze
+CUST0954,Casey Davis,caseydavisg4i954@example.com,1379239299,Canada,Montreal,2023-12-21,Gold
+CUST0955,Taylor Miller,taylormiller3kl955@example.com,7052729605,UK,Manchester,2023-07-23,Gold
+CUST0956,Skyler Garcia,skylergarcia7fe956@example.com,4953286718,UK,Bristol,2025-09-16,Bronze
+CUST0957,Skyler Lopez,skylerlopezxyb957@example.com,6168057882,Canada,Vancouver,2025-05-14,Silver
+CUST0958,Hayden Miller,haydenmillerolg958@example.com,1960778890,Canada,Toronto,2024-12-07,Silver
+CUST0959,Quinn Smith,quinnsmithb7r959@example.com,7014814625,Germany,Munich,2023-07-25,Gold
+CUST0960,Avery Wilson,averywilsonwd9960@example.com,1337539065,United States,San Francisco,2025-08-04,Bronze
+CUST0961,Reese Garcia,reesegarcia8m6961@example.com,9116826861,Germany,Munich,2024-06-26,Gold
+CUST0962,Reese Gonzalez,reesegonzalez32h962@example.com,1403039545,UK,Manchester,2025-01-20,Silver
+CUST0963,Jordan Wilson,jordanwilsonsf4963@example.com,0410699296,Canada,Toronto,2023-11-24,Platinum
+CUST0964,Logan Lopez,loganlopez2w7964@example.com,8743712926,UK,Bristol,2023-09-23,Platinum
+CUST0965,Emerson Gonzalez,emersongonzalezsw1965@example.com,9398576681,UK,Birmingham,2024-11-09,Bronze
+CUST0966,Taylor Hernandez,taylorhernandez9mn966@example.com,2874706526,United States,Austin,2025-08-19,Bronze
+CUST0967,Morgan Smith,morgansmithrl4967@example.com,6306234076,UK,London,2024-02-28,Gold
+CUST0968,Logan Lopez,loganlopeznc0968@example.com,3201600920,Canada,Toronto,2024-10-16,Bronze
+CUST0969,Alex Hernandez,alexhernandez7dz969@example.com,5448088019,Australia,Melbourne,2022-12-15,Silver
+CUST0970,Quinn Davis,quinndavisd0d970@example.com,9574945645,UK,London,2025-10-22,Bronze
+CUST0971,Taylor Miller,taylormillerrrc971@example.com,1660969545,Australia,Melbourne,2024-11-06,Gold
+CUST0972,Emerson Brown,emersonbrown7y6972@example.com,2663305753,Germany,Hamburg,2024-03-06,Bronze
+CUST0973,Taylor Johnson,taylorjohnsonvma973@example.com,8226720019,UK,Leeds,2025-06-23,Bronze
+CUST0974,Avery Lopez,averylopez1rk974@example.com,4394284923,Canada,Ottawa,2023-01-02,Bronze
+CUST0975,Riley Gonzalez,rileygonzalezhhv975@example.com,5694166162,Canada,Montreal,2024-01-10,Silver
+CUST0976,Hayden Davis,haydendaviszgm976@example.com,1422986965,India,Chennai,2024-10-02,Bronze
+CUST0977,Emerson Jones,emersonjonesopk977@example.com,8922777315,UK,Birmingham,2024-03-30,Bronze
+CUST0978,Reese Jones,reesejonesjqi978@example.com,2566510346,UK,Leeds,2025-07-18,Platinum
+CUST0979,Quinn Martinez,quinnmartinezx5u979@example.com,2108516140,UK,London,2024-09-15,Gold
+CUST0980,Avery Garcia,averygarciagw2980@example.com,4581202439,UK,Birmingham,2023-09-15,Bronze
+CUST0981,Alex Smith,alexsmithf0m981@example.com,2833373336,India,Mumbai,2025-07-07,Silver
+CUST0982,Jamie Wilson,jamiewilsoncuh982@example.com,7516320950,United States,Chicago,2024-01-09,Gold
+CUST0983,Morgan Miller,morganmillerfye983@example.com,3222136747,India,Bengaluru,2025-02-04,Gold
+CUST0984,Alex Martinez,alexmartinez29x984@example.com,5279180648,Germany,Munich,2023-03-27,Bronze
+CUST0985,Alex Jones,alexjoneshlf985@example.com,9186231777,Australia,Brisbane,2023-10-07,Bronze
+CUST0986,Avery Williams,averywilliamswie986@example.com,4928222406,India,Delhi,2025-04-10,Bronze
+CUST0987,Skyler Smith,skylersmithpp1987@example.com,3827162099,Australia,Adelaide,2024-04-28,Bronze
+CUST0988,Alex Brown,alexbrownj72988@example.com,5497879041,United States,San Francisco,2023-10-15,Bronze
+CUST0989,Emerson Garcia,emersongarciac3z989@example.com,4719663217,UK,Bristol,2023-11-25,Bronze
+CUST0990,Riley Lopez,rileylopeztt7990@example.com,6380158563,India,Hyderabad,2025-11-13,Silver
+CUST0991,Emerson Martinez,emersonmartinez0fi991@example.com,4701100590,India,Bengaluru,2024-10-25,Bronze
+CUST0992,Emerson Gonzalez,emersongonzalezwy6992@example.com,8846795356,United States,Austin,2024-04-14,Bronze
+CUST0993,Riley Gonzalez,rileygonzalez51r993@example.com,1432241321,India,Bengaluru,2024-12-23,Bronze
+CUST0994,Riley Lopez,rileylopez3vx994@example.com,7051924905,India,Bengaluru,2025-10-13,Silver
+CUST0995,Hayden Garcia,haydengarciaaq2995@example.com,6353681646,United States,Chicago,2023-11-23,Bronze
+CUST0996,Quinn Brown,quinnbrownf50996@example.com,2443195003,Canada,Vancouver,2023-05-05,Gold
+CUST0997,Taylor Smith,taylorsmithxu7997@example.com,2099721377,India,Chennai,2025-02-16,Bronze
+CUST0998,Logan Lopez,loganlopezzfo998@example.com,6903325650,Australia,Brisbane,2024-01-08,Bronze
+CUST0999,Avery Wilson,averywilson4bu999@example.com,0611910759,India,Bengaluru,2023-07-04,Silver
+CUST1000,Skyler Miller,skylermillertt91000@example.com,1552539786,UK,London,2023-02-11,Bronze

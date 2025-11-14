@@ -1,0 +1,2001 @@
+review_id,customer_id,product_id,rating,review_text,review_date
+REV000001,CUST0133,PROD0377,3,Performs well for daily use.,2025-04-16
+REV000002,CUST0591,PROD0112,5,"Great quality and fast shipping. Exceeded expectations, would buy again.",2025-08-04
+REV000003,CUST0740,PROD0151,3,"Worth recommending to friends. Could be better, but works fine.",2024-02-27
+REV000004,CUST0540,PROD0453,2,Customer support was responsive and helpful. Customer support was responsive and helpful.,2025-10-21
+REV000005,CUST0618,PROD0387,1,"Exceeded expectations, would buy again.",2025-09-13
+REV000006,CUST0544,PROD0201,1,"Customer support was responsive and helpful. Could be better, but works fine.",2024-02-23
+REV000007,CUST0188,PROD0352,5,"Exactly as described, very satisfied.",2025-10-20
+REV000008,CUST0959,PROD0104,1,"Design looks sleek and modern. Exactly as described, very satisfied.",2024-11-27
+REV000009,CUST0633,PROD0022,3,Design looks sleek and modern. Great quality and fast shipping.,2025-09-03
+REV000010,CUST0078,PROD0184,1,"Could be better, but works fine. Could be better, but works fine.",2025-09-09
+REV000011,CUST0953,PROD0142,3,Worth recommending to friends. Worth recommending to friends.,2025-01-20
+REV000012,CUST0662,PROD0381,3,"Exactly as described, very satisfied. Could be better, but works fine.",2025-07-12
+REV000013,CUST0798,PROD0255,5,"Exceeded expectations, would buy again. Exceeded expectations, would buy again.",2025-09-13
+REV000014,CUST0149,PROD0453,3,"Exceeded expectations, would buy again.",2025-07-01
+REV000015,CUST0865,PROD0069,1,Packaging was neat and delivery was prompt. Great quality and fast shipping.,2024-01-01
+REV000016,CUST0666,PROD0365,1,Customer support was responsive and helpful.,2024-06-22
+REV000017,CUST0888,PROD0171,3,Packaging was neat and delivery was prompt.,2023-03-25
+REV000018,CUST0768,PROD0164,4,"Customer support was responsive and helpful. Could be better, but works fine.",2025-04-27
+REV000019,CUST0402,PROD0440,4,Customer support was responsive and helpful.,2024-11-22
+REV000020,CUST0186,PROD0498,3,"Exactly as described, very satisfied. Exactly as described, very satisfied.",2025-10-22
+REV000021,CUST0851,PROD0223,2,Packaging was neat and delivery was prompt.,2023-11-20
+REV000022,CUST0726,PROD0033,3,"Exceeded expectations, would buy again. Customer support was responsive and helpful.",2025-10-05
+REV000023,CUST0309,PROD0280,3,Performs well for daily use.,2025-01-31
+REV000024,CUST0461,PROD0349,3,"Could be better, but works fine.",2025-09-25
+REV000025,CUST0397,PROD0035,3,"Exactly as described, very satisfied.",2025-11-14
+REV000026,CUST0262,PROD0393,1,Great quality and fast shipping. Great quality and fast shipping.,2025-11-14
+REV000027,CUST0063,PROD0423,5,"Customer support was responsive and helpful. Could be better, but works fine.",2025-06-17
+REV000028,CUST0927,PROD0435,3,Design looks sleek and modern. Performs well for daily use.,2025-05-25
+REV000029,CUST0486,PROD0245,4,"Exceeded expectations, would buy again.",2025-06-22
+REV000030,CUST0230,PROD0153,4,Packaging was neat and delivery was prompt.,2025-06-27
+REV000031,CUST0198,PROD0232,3,Solid value for the price. Solid value for the price.,2025-11-13
+REV000032,CUST0429,PROD0420,3,Customer support was responsive and helpful. Solid value for the price.,2025-10-28
+REV000033,CUST0584,PROD0115,4,Customer support was responsive and helpful.,2024-10-15
+REV000034,CUST0379,PROD0390,3,Great quality and fast shipping.,2024-04-20
+REV000035,CUST0313,PROD0300,5,Design looks sleek and modern.,2025-08-24
+REV000036,CUST0367,PROD0169,2,"Exceeded expectations, would buy again. Solid value for the price.",2024-08-03
+REV000037,CUST0186,PROD0352,1,Design looks sleek and modern.,2025-11-05
+REV000038,CUST0264,PROD0454,3,"Packaging was neat and delivery was prompt. Could be better, but works fine.",2025-09-24
+REV000039,CUST0625,PROD0339,1,Design looks sleek and modern.,2025-05-28
+REV000040,CUST0708,PROD0448,5,Great quality and fast shipping.,2025-09-19
+REV000041,CUST0246,PROD0262,5,Performs well for daily use.,2025-11-01
+REV000042,CUST0872,PROD0449,3,"Could be better, but works fine.",2025-11-01
+REV000043,CUST0996,PROD0333,3,Solid value for the price. Worth recommending to friends.,2023-12-21
+REV000044,CUST0706,PROD0340,4,Performs well for daily use.,2025-11-13
+REV000045,CUST0277,PROD0447,2,Great quality and fast shipping.,2025-05-02
+REV000046,CUST0919,PROD0394,3,"Exceeded expectations, would buy again. Performs well for daily use.",2025-09-18
+REV000047,CUST0538,PROD0198,5,Worth recommending to friends.,2025-08-15
+REV000048,CUST0730,PROD0232,4,Solid value for the price.,2025-05-06
+REV000049,CUST0315,PROD0225,4,Packaging was neat and delivery was prompt.,2023-10-20
+REV000050,CUST0468,PROD0100,4,"Packaging was neat and delivery was prompt. Exactly as described, very satisfied.",2025-08-15
+REV000051,CUST0860,PROD0453,4,Design looks sleek and modern.,2024-06-28
+REV000052,CUST0955,PROD0243,1,Design looks sleek and modern.,2024-03-20
+REV000053,CUST0299,PROD0011,2,"Exactly as described, very satisfied.",2025-09-09
+REV000054,CUST0426,PROD0444,1,"Exceeded expectations, would buy again. Customer support was responsive and helpful.",2025-05-14
+REV000055,CUST0633,PROD0371,5,Customer support was responsive and helpful.,2025-07-18
+REV000056,CUST0945,PROD0202,2,Solid value for the price.,2024-08-19
+REV000057,CUST0476,PROD0292,2,Design looks sleek and modern.,2024-05-19
+REV000058,CUST0999,PROD0456,5,Great quality and fast shipping. Design looks sleek and modern.,2024-09-09
+REV000059,CUST0105,PROD0201,4,"Exceeded expectations, would buy again. Worth recommending to friends.",2023-06-12
+REV000060,CUST0368,PROD0236,5,Design looks sleek and modern. Solid value for the price.,2024-10-07
+REV000061,CUST0197,PROD0490,3,Performs well for daily use.,2025-11-14
+REV000062,CUST0027,PROD0402,5,"Exactly as described, very satisfied.",2024-08-21
+REV000063,CUST0453,PROD0123,3,Solid value for the price. Design looks sleek and modern.,2024-12-30
+REV000064,CUST0853,PROD0447,1,Packaging was neat and delivery was prompt. Solid value for the price.,2023-07-25
+REV000065,CUST0879,PROD0093,1,Worth recommending to friends.,2025-10-11
+REV000066,CUST0456,PROD0048,5,Great quality and fast shipping.,2024-05-29
+REV000067,CUST0484,PROD0335,4,"Could be better, but works fine. Exactly as described, very satisfied.",2025-03-26
+REV000068,CUST0215,PROD0050,4,"Could be better, but works fine. Could be better, but works fine.",2024-05-05
+REV000069,CUST0410,PROD0456,3,"Packaging was neat and delivery was prompt. Could be better, but works fine.",2024-10-02
+REV000070,CUST0985,PROD0185,2,"Exactly as described, very satisfied.",2024-06-12
+REV000071,CUST0165,PROD0173,3,Design looks sleek and modern.,2025-02-08
+REV000072,CUST0877,PROD0306,1,Worth recommending to friends. Packaging was neat and delivery was prompt.,2025-10-25
+REV000073,CUST0870,PROD0293,4,"Could be better, but works fine.",2024-09-12
+REV000074,CUST0825,PROD0246,1,Performs well for daily use. Solid value for the price.,2025-03-07
+REV000075,CUST0379,PROD0283,2,"Exactly as described, very satisfied. Could be better, but works fine.",2023-11-13
+REV000076,CUST0338,PROD0157,3,Customer support was responsive and helpful. Worth recommending to friends.,2025-09-21
+REV000077,CUST0523,PROD0264,2,Customer support was responsive and helpful.,2025-10-03
+REV000078,CUST0648,PROD0437,3,"Exceeded expectations, would buy again. Performs well for daily use.",2025-10-26
+REV000079,CUST0898,PROD0060,1,Solid value for the price. Design looks sleek and modern.,2025-05-31
+REV000080,CUST0780,PROD0099,5,Great quality and fast shipping.,2025-10-27
+REV000081,CUST0727,PROD0402,1,Worth recommending to friends.,2024-08-19
+REV000082,CUST0631,PROD0313,2,"Worth recommending to friends. Exceeded expectations, would buy again.",2024-09-05
+REV000083,CUST0458,PROD0135,2,Customer support was responsive and helpful. Design looks sleek and modern.,2025-04-29
+REV000084,CUST0555,PROD0461,2,Worth recommending to friends. Performs well for daily use.,2024-04-07
+REV000085,CUST0492,PROD0069,1,Great quality and fast shipping.,2025-01-09
+REV000086,CUST0155,PROD0371,5,"Could be better, but works fine. Worth recommending to friends.",2025-10-16
+REV000087,CUST0902,PROD0428,1,Great quality and fast shipping. Packaging was neat and delivery was prompt.,2025-09-24
+REV000088,CUST0637,PROD0179,3,"Exactly as described, very satisfied.",2025-04-29
+REV000089,CUST0771,PROD0032,4,"Could be better, but works fine.",2025-10-07
+REV000090,CUST0745,PROD0496,1,"Exceeded expectations, would buy again. Performs well for daily use.",2023-10-13
+REV000091,CUST0018,PROD0041,2,"Could be better, but works fine. Customer support was responsive and helpful.",2024-03-13
+REV000092,CUST0001,PROD0469,3,"Could be better, but works fine.",2025-07-28
+REV000093,CUST0754,PROD0452,1,"Exceeded expectations, would buy again. Worth recommending to friends.",2024-04-23
+REV000094,CUST0647,PROD0379,5,"Exactly as described, very satisfied. Design looks sleek and modern.",2023-10-13
+REV000095,CUST0610,PROD0377,1,Worth recommending to friends. Great quality and fast shipping.,2024-12-26
+REV000096,CUST0617,PROD0443,1,"Exceeded expectations, would buy again.",2023-11-13
+REV000097,CUST0659,PROD0214,3,Solid value for the price.,2025-11-04
+REV000098,CUST0862,PROD0424,3,Performs well for daily use. Customer support was responsive and helpful.,2025-02-16
+REV000099,CUST0026,PROD0462,5,Customer support was responsive and helpful. Great quality and fast shipping.,2024-02-23
+REV000100,CUST0110,PROD0388,1,Customer support was responsive and helpful.,2025-06-27
+REV000101,CUST0395,PROD0150,2,"Could be better, but works fine. Worth recommending to friends.",2025-04-15
+REV000102,CUST0505,PROD0107,2,Worth recommending to friends.,2025-02-23
+REV000103,CUST0969,PROD0060,3,"Could be better, but works fine. Great quality and fast shipping.",2024-01-22
+REV000104,CUST0368,PROD0113,2,"Customer support was responsive and helpful. Exceeded expectations, would buy again.",2025-09-06
+REV000105,CUST0694,PROD0288,5,Performs well for daily use.,2025-11-07
+REV000106,CUST0819,PROD0154,5,"Exceeded expectations, would buy again.",2024-11-13
+REV000107,CUST0565,PROD0453,3,"Exactly as described, very satisfied. Worth recommending to friends.",2024-07-31
+REV000108,CUST0750,PROD0108,2,Great quality and fast shipping. Design looks sleek and modern.,2025-10-26
+REV000109,CUST0775,PROD0406,3,Worth recommending to friends.,2025-09-05
+REV000110,CUST0204,PROD0291,1,"Could be better, but works fine. Worth recommending to friends.",2025-10-02
+REV000111,CUST0076,PROD0356,4,Design looks sleek and modern. Worth recommending to friends.,2025-02-22
+REV000112,CUST0889,PROD0348,3,Performs well for daily use. Packaging was neat and delivery was prompt.,2025-06-18
+REV000113,CUST0693,PROD0259,4,"Exceeded expectations, would buy again. Could be better, but works fine.",2025-10-25
+REV000114,CUST0621,PROD0134,2,Great quality and fast shipping. Performs well for daily use.,2025-11-13
+REV000115,CUST0694,PROD0339,5,Packaging was neat and delivery was prompt. Performs well for daily use.,2025-11-13
+REV000116,CUST0849,PROD0325,3,"Could be better, but works fine. Performs well for daily use.",2025-05-25
+REV000117,CUST0047,PROD0099,4,Design looks sleek and modern.,2023-06-13
+REV000118,CUST0770,PROD0043,2,Performs well for daily use. Customer support was responsive and helpful.,2023-07-29
+REV000119,CUST0581,PROD0329,3,"Could be better, but works fine. Design looks sleek and modern.",2025-04-06
+REV000120,CUST0259,PROD0267,4,"Could be better, but works fine.",2025-06-18
+REV000121,CUST0023,PROD0371,5,"Exactly as described, very satisfied. Great quality and fast shipping.",2025-03-04
+REV000122,CUST0328,PROD0030,1,"Could be better, but works fine. Customer support was responsive and helpful.",2025-09-05
+REV000123,CUST0077,PROD0254,1,"Exceeded expectations, would buy again. Packaging was neat and delivery was prompt.",2024-03-26
+REV000124,CUST0312,PROD0373,1,"Could be better, but works fine. Performs well for daily use.",2025-06-14
+REV000125,CUST0948,PROD0054,1,"Exceeded expectations, would buy again. Solid value for the price.",2025-10-26
+REV000126,CUST0326,PROD0168,2,Solid value for the price.,2025-09-14
+REV000127,CUST0370,PROD0221,1,"Exactly as described, very satisfied. Worth recommending to friends.",2024-11-19
+REV000128,CUST0556,PROD0229,1,Worth recommending to friends.,2024-01-31
+REV000129,CUST0133,PROD0063,3,"Exceeded expectations, would buy again.",2024-07-09
+REV000130,CUST0826,PROD0221,1,"Exceeded expectations, would buy again. Could be better, but works fine.",2025-06-20
+REV000131,CUST0162,PROD0129,1,Packaging was neat and delivery was prompt. Solid value for the price.,2025-02-20
+REV000132,CUST0954,PROD0347,4,"Exactly as described, very satisfied.",2024-03-08
+REV000133,CUST0807,PROD0212,5,"Exactly as described, very satisfied. Great quality and fast shipping.",2024-11-17
+REV000134,CUST0002,PROD0040,1,"Could be better, but works fine. Great quality and fast shipping.",2024-01-13
+REV000135,CUST0126,PROD0215,4,Packaging was neat and delivery was prompt. Customer support was responsive and helpful.,2025-10-07
+REV000136,CUST0667,PROD0238,2,"Performs well for daily use. Could be better, but works fine.",2025-08-06
+REV000137,CUST0398,PROD0259,3,"Could be better, but works fine.",2023-06-01
+REV000138,CUST0403,PROD0457,2,"Great quality and fast shipping. Exceeded expectations, would buy again.",2025-03-09
+REV000139,CUST0679,PROD0309,1,Performs well for daily use. Worth recommending to friends.,2024-10-24
+REV000140,CUST0798,PROD0329,1,Packaging was neat and delivery was prompt.,2025-07-30
+REV000141,CUST0782,PROD0463,3,"Exactly as described, very satisfied.",2023-09-25
+REV000142,CUST0237,PROD0204,2,Design looks sleek and modern.,2024-10-15
+REV000143,CUST0027,PROD0359,5,Design looks sleek and modern.,2025-06-26
+REV000144,CUST0947,PROD0063,1,"Exactly as described, very satisfied. Packaging was neat and delivery was prompt.",2024-12-22
+REV000145,CUST0759,PROD0236,5,Packaging was neat and delivery was prompt.,2025-08-31
+REV000146,CUST0094,PROD0283,3,Packaging was neat and delivery was prompt.,2025-05-20
+REV000147,CUST0435,PROD0132,2,Solid value for the price.,2025-11-07
+REV000148,CUST0496,PROD0102,2,Solid value for the price.,2025-01-09
+REV000149,CUST0538,PROD0246,2,Great quality and fast shipping. Great quality and fast shipping.,2025-08-24
+REV000150,CUST0913,PROD0080,5,Design looks sleek and modern. Customer support was responsive and helpful.,2025-01-22
+REV000151,CUST0322,PROD0397,1,Solid value for the price.,2025-02-11
+REV000152,CUST0641,PROD0172,4,"Could be better, but works fine.",2025-07-24
+REV000153,CUST0372,PROD0491,4,"Could be better, but works fine.",2025-01-31
+REV000154,CUST0062,PROD0453,2,"Could be better, but works fine.",2024-08-12
+REV000155,CUST0119,PROD0058,2,Customer support was responsive and helpful.,2025-03-13
+REV000156,CUST0315,PROD0095,1,Design looks sleek and modern. Performs well for daily use.,2024-04-20
+REV000157,CUST0695,PROD0448,1,Worth recommending to friends.,2025-01-08
+REV000158,CUST0137,PROD0457,4,Solid value for the price.,2024-09-21
+REV000159,CUST0759,PROD0157,5,Worth recommending to friends. Design looks sleek and modern.,2025-07-19
+REV000160,CUST0628,PROD0299,5,Solid value for the price.,2025-11-10
+REV000161,CUST0688,PROD0303,4,"Exactly as described, very satisfied.",2025-07-30
+REV000162,CUST0357,PROD0008,4,"Exceeded expectations, would buy again. Customer support was responsive and helpful.",2025-01-16
+REV000163,CUST0463,PROD0086,4,"Could be better, but works fine. Performs well for daily use.",2025-01-17
+REV000164,CUST0027,PROD0485,1,"Exactly as described, very satisfied. Exceeded expectations, would buy again.",2025-05-08
+REV000165,CUST0512,PROD0161,1,Solid value for the price.,2025-11-03
+REV000166,CUST0098,PROD0034,2,Great quality and fast shipping. Solid value for the price.,2025-11-14
+REV000167,CUST0132,PROD0490,3,"Could be better, but works fine. Solid value for the price.",2025-10-25
+REV000168,CUST0216,PROD0392,5,"Could be better, but works fine.",2023-06-17
+REV000169,CUST0417,PROD0459,1,Worth recommending to friends. Design looks sleek and modern.,2025-09-08
+REV000170,CUST0315,PROD0348,3,Design looks sleek and modern.,2024-09-02
+REV000171,CUST0118,PROD0058,5,"Packaging was neat and delivery was prompt. Exactly as described, very satisfied.",2024-11-20
+REV000172,CUST0121,PROD0190,4,Solid value for the price.,2025-04-07
+REV000173,CUST0062,PROD0468,2,Packaging was neat and delivery was prompt. Performs well for daily use.,2025-10-25
+REV000174,CUST0411,PROD0006,2,Solid value for the price.,2025-10-29
+REV000175,CUST0891,PROD0092,3,"Performs well for daily use. Exceeded expectations, would buy again.",2024-01-28
+REV000176,CUST0729,PROD0193,5,"Exactly as described, very satisfied. Design looks sleek and modern.",2024-03-22
+REV000177,CUST0663,PROD0283,4,Performs well for daily use. Packaging was neat and delivery was prompt.,2025-10-12
+REV000178,CUST0662,PROD0356,4,"Design looks sleek and modern. Exceeded expectations, would buy again.",2025-02-18
+REV000179,CUST0286,PROD0026,1,"Exceeded expectations, would buy again. Worth recommending to friends.",2025-10-06
+REV000180,CUST0262,PROD0088,3,"Design looks sleek and modern. Could be better, but works fine.",2025-11-13
+REV000181,CUST0416,PROD0200,4,"Exceeded expectations, would buy again. Customer support was responsive and helpful.",2024-04-29
+REV000182,CUST0805,PROD0377,4,Performs well for daily use. Customer support was responsive and helpful.,2025-02-07
+REV000183,CUST0070,PROD0270,2,"Could be better, but works fine.",2025-09-22
+REV000184,CUST0457,PROD0238,3,Performs well for daily use. Packaging was neat and delivery was prompt.,2025-07-26
+REV000185,CUST0718,PROD0065,4,"Could be better, but works fine. Exactly as described, very satisfied.",2025-09-25
+REV000186,CUST0656,PROD0265,5,Customer support was responsive and helpful.,2025-04-23
+REV000187,CUST0876,PROD0146,1,Packaging was neat and delivery was prompt.,2025-10-09
+REV000188,CUST0786,PROD0448,3,Worth recommending to friends.,2024-06-08
+REV000189,CUST0827,PROD0016,4,"Design looks sleek and modern. Exceeded expectations, would buy again.",2024-07-09
+REV000190,CUST0647,PROD0328,3,"Great quality and fast shipping. Exactly as described, very satisfied.",2024-05-11
+REV000191,CUST0497,PROD0101,1,Solid value for the price.,2025-05-15
+REV000192,CUST0985,PROD0180,5,Solid value for the price. Performs well for daily use.,2024-04-04
+REV000193,CUST0366,PROD0196,4,"Exceeded expectations, would buy again.",2025-10-25
+REV000194,CUST0375,PROD0176,2,Design looks sleek and modern.,2024-12-20
+REV000195,CUST0650,PROD0273,3,Solid value for the price. Customer support was responsive and helpful.,2025-09-11
+REV000196,CUST0316,PROD0468,2,Design looks sleek and modern.,2025-11-13
+REV000197,CUST0518,PROD0382,2,Solid value for the price.,2024-02-19
+REV000198,CUST0282,PROD0038,1,Worth recommending to friends.,2025-01-27
+REV000199,CUST0469,PROD0083,4,"Great quality and fast shipping. Exactly as described, very satisfied.",2024-05-23
+REV000200,CUST0742,PROD0143,5,Great quality and fast shipping. Design looks sleek and modern.,2025-09-09
+REV000201,CUST0974,PROD0119,4,Great quality and fast shipping.,2023-12-16
+REV000202,CUST0245,PROD0083,1,Packaging was neat and delivery was prompt.,2025-11-04
+REV000203,CUST0860,PROD0319,2,Packaging was neat and delivery was prompt. Customer support was responsive and helpful.,2024-07-21
+REV000204,CUST0746,PROD0178,1,"Customer support was responsive and helpful. Exactly as described, very satisfied.",2024-12-21
+REV000205,CUST0690,PROD0370,3,"Exceeded expectations, would buy again.",2025-06-05
+REV000206,CUST0360,PROD0065,2,"Worth recommending to friends. Exactly as described, very satisfied.",2025-03-05
+REV000207,CUST0106,PROD0464,1,Great quality and fast shipping. Customer support was responsive and helpful.,2025-07-16
+REV000208,CUST0504,PROD0207,1,Customer support was responsive and helpful.,2025-03-10
+REV000209,CUST0969,PROD0096,1,Design looks sleek and modern.,2024-12-26
+REV000210,CUST0617,PROD0193,4,Worth recommending to friends.,2024-11-11
+REV000211,CUST0346,PROD0268,4,"Exactly as described, very satisfied. Could be better, but works fine.",2025-06-04
+REV000212,CUST0277,PROD0461,2,"Design looks sleek and modern. Exceeded expectations, would buy again.",2023-08-02
+REV000213,CUST0223,PROD0041,1,Solid value for the price.,2025-02-06
+REV000214,CUST0575,PROD0239,3,Worth recommending to friends.,2024-11-14
+REV000215,CUST0410,PROD0250,3,Customer support was responsive and helpful.,2024-10-05
+REV000216,CUST0498,PROD0397,4,Design looks sleek and modern. Performs well for daily use.,2025-08-25
+REV000217,CUST0782,PROD0449,5,"Exactly as described, very satisfied.",2023-06-09
+REV000218,CUST0212,PROD0017,3,Solid value for the price. Performs well for daily use.,2025-06-30
+REV000219,CUST0228,PROD0187,2,Design looks sleek and modern.,2024-10-29
+REV000220,CUST0046,PROD0139,3,Customer support was responsive and helpful. Solid value for the price.,2025-03-16
+REV000221,CUST0271,PROD0143,5,Customer support was responsive and helpful. Customer support was responsive and helpful.,2025-11-05
+REV000222,CUST0036,PROD0143,1,Customer support was responsive and helpful.,2025-10-04
+REV000223,CUST0742,PROD0381,3,"Exceeded expectations, would buy again.",2025-04-22
+REV000224,CUST0600,PROD0127,2,Worth recommending to friends.,2025-08-18
+REV000225,CUST0136,PROD0062,3,"Exactly as described, very satisfied. Worth recommending to friends.",2025-08-25
+REV000226,CUST0850,PROD0382,1,Customer support was responsive and helpful.,2024-12-29
+REV000227,CUST0153,PROD0495,5,Packaging was neat and delivery was prompt.,2024-12-15
+REV000228,CUST0085,PROD0301,1,Design looks sleek and modern.,2024-11-15
+REV000229,CUST0034,PROD0086,5,Design looks sleek and modern. Great quality and fast shipping.,2025-09-22
+REV000230,CUST0339,PROD0006,2,Solid value for the price.,2025-10-08
+REV000231,CUST0462,PROD0419,2,Customer support was responsive and helpful. Packaging was neat and delivery was prompt.,2025-07-22
+REV000232,CUST0828,PROD0204,1,"Packaging was neat and delivery was prompt. Exactly as described, very satisfied.",2024-02-23
+REV000233,CUST0600,PROD0304,1,Customer support was responsive and helpful. Solid value for the price.,2025-04-10
+REV000234,CUST0883,PROD0096,4,"Exactly as described, very satisfied. Exactly as described, very satisfied.",2025-06-04
+REV000235,CUST0834,PROD0252,5,Solid value for the price.,2024-05-27
+REV000236,CUST0729,PROD0088,4,"Exactly as described, very satisfied.",2024-02-22
+REV000237,CUST0299,PROD0484,2,Worth recommending to friends.,2025-09-18
+REV000238,CUST0357,PROD0127,5,Performs well for daily use.,2023-10-29
+REV000239,CUST0810,PROD0441,4,Design looks sleek and modern.,2025-07-14
+REV000240,CUST0696,PROD0249,2,Packaging was neat and delivery was prompt. Performs well for daily use.,2024-05-15
+REV000241,CUST0884,PROD0449,2,Great quality and fast shipping.,2025-08-02
+REV000242,CUST0574,PROD0111,2,"Great quality and fast shipping. Could be better, but works fine.",2025-08-11
+REV000243,CUST0484,PROD0262,2,"Exactly as described, very satisfied.",2024-06-17
+REV000244,CUST0650,PROD0296,2,Customer support was responsive and helpful. Customer support was responsive and helpful.,2025-11-04
+REV000245,CUST0660,PROD0266,1,Worth recommending to friends.,2025-03-04
+REV000246,CUST0344,PROD0123,1,Solid value for the price. Design looks sleek and modern.,2025-11-11
+REV000247,CUST0374,PROD0007,5,Great quality and fast shipping.,2025-10-19
+REV000248,CUST0895,PROD0003,5,Great quality and fast shipping.,2025-05-14
+REV000249,CUST0228,PROD0232,1,"Exactly as described, very satisfied.",2025-02-26
+REV000250,CUST0484,PROD0148,4,"Design looks sleek and modern. Could be better, but works fine.",2025-09-02
+REV000251,CUST0593,PROD0090,2,Performs well for daily use. Worth recommending to friends.,2025-06-10
+REV000252,CUST0336,PROD0134,2,"Solid value for the price. Could be better, but works fine.",2025-11-04
+REV000253,CUST0963,PROD0203,5,Solid value for the price. Great quality and fast shipping.,2025-05-01
+REV000254,CUST0696,PROD0242,2,Worth recommending to friends. Worth recommending to friends.,2025-05-14
+REV000255,CUST0515,PROD0054,4,Great quality and fast shipping. Performs well for daily use.,2023-04-29
+REV000256,CUST0839,PROD0385,1,Great quality and fast shipping.,2025-10-24
+REV000257,CUST0640,PROD0107,2,Design looks sleek and modern.,2025-08-11
+REV000258,CUST0276,PROD0399,3,Solid value for the price.,2025-06-09
+REV000259,CUST0617,PROD0133,2,"Could be better, but works fine. Design looks sleek and modern.",2024-04-20
+REV000260,CUST0184,PROD0095,2,Packaging was neat and delivery was prompt.,2025-02-23
+REV000261,CUST0328,PROD0026,1,Worth recommending to friends.,2025-06-15
+REV000262,CUST0895,PROD0096,5,Packaging was neat and delivery was prompt.,2025-07-27
+REV000263,CUST0722,PROD0341,4,Customer support was responsive and helpful.,2025-10-04
+REV000264,CUST0409,PROD0089,3,"Exactly as described, very satisfied.",2025-11-08
+REV000265,CUST0596,PROD0218,4,Packaging was neat and delivery was prompt. Packaging was neat and delivery was prompt.,2025-10-09
+REV000266,CUST0865,PROD0077,5,"Exceeded expectations, would buy again. Design looks sleek and modern.",2025-02-26
+REV000267,CUST0068,PROD0500,1,"Could be better, but works fine. Solid value for the price.",2024-10-24
+REV000268,CUST0675,PROD0002,4,Worth recommending to friends.,2024-08-27
+REV000269,CUST0727,PROD0045,5,Packaging was neat and delivery was prompt. Great quality and fast shipping.,2024-08-07
+REV000270,CUST0794,PROD0211,2,Performs well for daily use.,2025-09-11
+REV000271,CUST0928,PROD0404,1,Customer support was responsive and helpful. Packaging was neat and delivery was prompt.,2025-06-24
+REV000272,CUST0364,PROD0318,5,"Exactly as described, very satisfied. Worth recommending to friends.",2025-11-02
+REV000273,CUST0389,PROD0423,4,Customer support was responsive and helpful.,2024-11-03
+REV000274,CUST0189,PROD0071,2,"Exceeded expectations, would buy again. Worth recommending to friends.",2024-08-31
+REV000275,CUST0813,PROD0409,3,"Exceeded expectations, would buy again.",2025-01-20
+REV000276,CUST0683,PROD0003,3,Solid value for the price.,2025-08-03
+REV000277,CUST0107,PROD0437,4,"Could be better, but works fine.",2024-04-24
+REV000278,CUST0480,PROD0241,3,Solid value for the price.,2025-10-06
+REV000279,CUST0102,PROD0440,2,"Solid value for the price. Exactly as described, very satisfied.",2025-04-25
+REV000280,CUST0830,PROD0367,5,Performs well for daily use.,2025-08-15
+REV000281,CUST0751,PROD0448,5,"Exceeded expectations, would buy again.",2023-03-29
+REV000282,CUST0107,PROD0233,3,Solid value for the price. Packaging was neat and delivery was prompt.,2024-02-27
+REV000283,CUST0554,PROD0122,5,"Performs well for daily use. Could be better, but works fine.",2025-07-17
+REV000284,CUST0173,PROD0243,1,Packaging was neat and delivery was prompt.,2024-01-21
+REV000285,CUST0979,PROD0166,1,"Customer support was responsive and helpful. Exceeded expectations, would buy again.",2025-01-04
+REV000286,CUST0231,PROD0034,4,"Exactly as described, very satisfied. Customer support was responsive and helpful.",2025-10-14
+REV000287,CUST0236,PROD0477,2,Design looks sleek and modern. Packaging was neat and delivery was prompt.,2025-08-12
+REV000288,CUST0893,PROD0134,2,Performs well for daily use. Solid value for the price.,2025-06-26
+REV000289,CUST0332,PROD0155,1,Performs well for daily use. Solid value for the price.,2025-08-04
+REV000290,CUST0706,PROD0346,2,Performs well for daily use.,2025-04-05
+REV000291,CUST0970,PROD0331,5,Packaging was neat and delivery was prompt. Great quality and fast shipping.,2025-11-14
+REV000292,CUST0178,PROD0476,5,Packaging was neat and delivery was prompt.,2025-11-10
+REV000293,CUST0691,PROD0286,4,Worth recommending to friends. Performs well for daily use.,2025-10-26
+REV000294,CUST0996,PROD0044,4,Packaging was neat and delivery was prompt. Worth recommending to friends.,2025-06-05
+REV000295,CUST0620,PROD0101,1,"Could be better, but works fine. Packaging was neat and delivery was prompt.",2024-11-28
+REV000296,CUST0103,PROD0103,2,"Could be better, but works fine.",2025-11-04
+REV000297,CUST0709,PROD0149,4,"Exactly as described, very satisfied.",2023-08-09
+REV000298,CUST0012,PROD0164,3,Design looks sleek and modern. Design looks sleek and modern.,2025-08-04
+REV000299,CUST0771,PROD0343,2,"Exactly as described, very satisfied.",2025-01-13
+REV000300,CUST0718,PROD0133,4,Worth recommending to friends. Packaging was neat and delivery was prompt.,2024-06-26
+REV000301,CUST0987,PROD0123,1,Design looks sleek and modern. Worth recommending to friends.,2024-10-23
+REV000302,CUST0310,PROD0439,1,Worth recommending to friends. Solid value for the price.,2025-05-09
+REV000303,CUST0609,PROD0219,4,"Exceeded expectations, would buy again.",2025-07-22
+REV000304,CUST0441,PROD0087,5,"Worth recommending to friends. Exactly as described, very satisfied.",2024-10-09
+REV000305,CUST0661,PROD0194,4,Design looks sleek and modern.,2025-08-25
+REV000306,CUST0707,PROD0480,5,Design looks sleek and modern. Great quality and fast shipping.,2025-09-07
+REV000307,CUST0910,PROD0399,1,Packaging was neat and delivery was prompt.,2025-11-07
+REV000308,CUST0899,PROD0062,4,Great quality and fast shipping.,2025-02-11
+REV000309,CUST0859,PROD0053,4,"Exactly as described, very satisfied.",2025-11-15
+REV000310,CUST0240,PROD0278,3,Worth recommending to friends. Solid value for the price.,2023-04-29
+REV000311,CUST0866,PROD0194,4,Packaging was neat and delivery was prompt.,2024-11-28
+REV000312,CUST0839,PROD0302,1,"Exceeded expectations, would buy again.",2025-06-22
+REV000313,CUST0957,PROD0338,1,Customer support was responsive and helpful.,2025-10-18
+REV000314,CUST0694,PROD0375,1,Packaging was neat and delivery was prompt. Solid value for the price.,2025-08-11
+REV000315,CUST0520,PROD0387,5,"Exactly as described, very satisfied. Solid value for the price.",2024-04-04
+REV000316,CUST0633,PROD0318,4,"Could be better, but works fine. Exceeded expectations, would buy again.",2025-07-09
+REV000317,CUST0208,PROD0478,3,Worth recommending to friends. Worth recommending to friends.,2025-11-02
+REV000318,CUST0475,PROD0452,4,Performs well for daily use.,2025-04-07
+REV000319,CUST0954,PROD0201,5,"Packaging was neat and delivery was prompt. Exceeded expectations, would buy again.",2024-05-20
+REV000320,CUST0233,PROD0250,4,Customer support was responsive and helpful.,2024-03-26
+REV000321,CUST0510,PROD0050,1,Customer support was responsive and helpful.,2025-01-08
+REV000322,CUST0218,PROD0495,3,"Could be better, but works fine. Packaging was neat and delivery was prompt.",2024-09-30
+REV000323,CUST0827,PROD0025,4,Packaging was neat and delivery was prompt. Solid value for the price.,2025-10-23
+REV000324,CUST0622,PROD0135,5,Great quality and fast shipping. Design looks sleek and modern.,2025-11-06
+REV000325,CUST0721,PROD0078,5,"Exceeded expectations, would buy again.",2025-09-24
+REV000326,CUST0595,PROD0105,5,"Exactly as described, very satisfied.",2024-12-07
+REV000327,CUST0580,PROD0361,1,"Exactly as described, very satisfied.",2024-03-14
+REV000328,CUST0318,PROD0370,1,Design looks sleek and modern. Solid value for the price.,2025-07-08
+REV000329,CUST0319,PROD0466,2,Design looks sleek and modern.,2025-03-30
+REV000330,CUST0317,PROD0012,3,Design looks sleek and modern. Great quality and fast shipping.,2024-06-19
+REV000331,CUST0206,PROD0189,3,"Customer support was responsive and helpful. Could be better, but works fine.",2025-01-17
+REV000332,CUST0052,PROD0494,4,Worth recommending to friends.,2025-09-21
+REV000333,CUST0079,PROD0342,1,Customer support was responsive and helpful. Packaging was neat and delivery was prompt.,2025-04-05
+REV000334,CUST0785,PROD0419,1,Great quality and fast shipping.,2025-10-07
+REV000335,CUST0847,PROD0410,2,"Exactly as described, very satisfied.",2025-10-12
+REV000336,CUST0043,PROD0140,1,Design looks sleek and modern.,2025-07-04
+REV000337,CUST0157,PROD0289,2,Worth recommending to friends.,2024-12-30
+REV000338,CUST0326,PROD0046,2,Great quality and fast shipping.,2025-10-07
+REV000339,CUST0705,PROD0183,1,"Exceeded expectations, would buy again.",2024-03-04
+REV000340,CUST0925,PROD0346,4,Worth recommending to friends.,2024-12-01
+REV000341,CUST0356,PROD0190,3,Design looks sleek and modern. Worth recommending to friends.,2025-05-02
+REV000342,CUST0029,PROD0130,5,"Design looks sleek and modern. Exceeded expectations, would buy again.",2025-08-24
+REV000343,CUST0321,PROD0193,5,"Solid value for the price. Could be better, but works fine.",2024-06-28
+REV000344,CUST0201,PROD0108,2,Performs well for daily use. Customer support was responsive and helpful.,2025-10-08
+REV000345,CUST0351,PROD0034,5,"Exceeded expectations, would buy again. Great quality and fast shipping.",2025-04-09
+REV000346,CUST0573,PROD0071,3,Great quality and fast shipping.,2024-04-12
+REV000347,CUST0814,PROD0026,4,"Exceeded expectations, would buy again. Great quality and fast shipping.",2025-02-18
+REV000348,CUST0207,PROD0188,5,"Exactly as described, very satisfied. Design looks sleek and modern.",2025-06-04
+REV000349,CUST0758,PROD0453,2,"Could be better, but works fine. Great quality and fast shipping.",2025-08-23
+REV000350,CUST0981,PROD0389,4,"Solid value for the price. Exactly as described, very satisfied.",2025-08-05
+REV000351,CUST0641,PROD0436,5,Customer support was responsive and helpful. Customer support was responsive and helpful.,2025-04-23
+REV000352,CUST0682,PROD0097,5,"Exactly as described, very satisfied. Customer support was responsive and helpful.",2025-09-06
+REV000353,CUST0473,PROD0326,5,Great quality and fast shipping. Great quality and fast shipping.,2024-02-02
+REV000354,CUST0158,PROD0474,2,Performs well for daily use.,2025-10-05
+REV000355,CUST0409,PROD0296,4,Packaging was neat and delivery was prompt.,2025-08-25
+REV000356,CUST0904,PROD0163,2,Customer support was responsive and helpful.,2025-10-04
+REV000357,CUST0676,PROD0033,1,"Exceeded expectations, would buy again. Design looks sleek and modern.",2024-12-06
+REV000358,CUST0711,PROD0095,5,Worth recommending to friends. Customer support was responsive and helpful.,2024-11-21
+REV000359,CUST0167,PROD0157,1,Performs well for daily use. Worth recommending to friends.,2024-08-02
+REV000360,CUST0148,PROD0030,2,"Packaging was neat and delivery was prompt. Exceeded expectations, would buy again.",2024-01-28
+REV000361,CUST0329,PROD0006,5,Great quality and fast shipping. Worth recommending to friends.,2025-11-10
+REV000362,CUST0692,PROD0187,4,Customer support was responsive and helpful. Worth recommending to friends.,2024-10-11
+REV000363,CUST0349,PROD0121,5,Great quality and fast shipping.,2025-06-30
+REV000364,CUST0736,PROD0247,2,Performs well for daily use.,2024-12-24
+REV000365,CUST0394,PROD0497,3,"Exceeded expectations, would buy again. Great quality and fast shipping.",2025-08-09
+REV000366,CUST0880,PROD0092,3,Customer support was responsive and helpful. Worth recommending to friends.,2025-03-01
+REV000367,CUST0722,PROD0088,2,Packaging was neat and delivery was prompt. Packaging was neat and delivery was prompt.,2025-11-14
+REV000368,CUST0757,PROD0094,1,"Exactly as described, very satisfied. Packaging was neat and delivery was prompt.",2023-05-15
+REV000369,CUST0695,PROD0159,3,"Exceeded expectations, would buy again.",2024-11-05
+REV000370,CUST0145,PROD0003,4,Packaging was neat and delivery was prompt.,2024-02-07
+REV000371,CUST0746,PROD0422,5,"Could be better, but works fine. Solid value for the price.",2025-03-02
+REV000372,CUST0106,PROD0370,4,Worth recommending to friends. Solid value for the price.,2025-11-02
+REV000373,CUST0353,PROD0399,3,Performs well for daily use.,2025-08-27
+REV000374,CUST0077,PROD0014,2,"Exceeded expectations, would buy again.",2024-09-20
+REV000375,CUST0054,PROD0118,4,"Exactly as described, very satisfied.",2024-02-10
+REV000376,CUST0154,PROD0466,5,Worth recommending to friends.,2024-09-03
+REV000377,CUST0853,PROD0230,3,Solid value for the price.,2024-05-18
+REV000378,CUST0475,PROD0029,1,"Customer support was responsive and helpful. Could be better, but works fine.",2025-05-20
+REV000379,CUST0213,PROD0360,1,Solid value for the price.,2025-05-13
+REV000380,CUST0479,PROD0199,4,"Worth recommending to friends. Exactly as described, very satisfied.",2025-09-20
+REV000381,CUST0928,PROD0085,4,Solid value for the price.,2025-06-01
+REV000382,CUST0213,PROD0110,3,Packaging was neat and delivery was prompt. Worth recommending to friends.,2024-02-27
+REV000383,CUST0970,PROD0189,4,Solid value for the price.,2025-11-02
+REV000384,CUST0978,PROD0088,5,Worth recommending to friends.,2025-10-19
+REV000385,CUST0918,PROD0376,5,"Exactly as described, very satisfied. Design looks sleek and modern.",2024-08-21
+REV000386,CUST0374,PROD0471,2,"Could be better, but works fine. Performs well for daily use.",2025-11-04
+REV000387,CUST0929,PROD0364,2,"Exceeded expectations, would buy again. Packaging was neat and delivery was prompt.",2025-09-20
+REV000388,CUST0557,PROD0220,3,Customer support was responsive and helpful. Packaging was neat and delivery was prompt.,2024-09-13
+REV000389,CUST0694,PROD0255,4,"Exactly as described, very satisfied. Packaging was neat and delivery was prompt.",2025-06-18
+REV000390,CUST0964,PROD0426,1,Worth recommending to friends. Worth recommending to friends.,2024-11-02
+REV000391,CUST0424,PROD0473,3,"Exactly as described, very satisfied.",2025-02-13
+REV000392,CUST0657,PROD0003,3,Packaging was neat and delivery was prompt.,2025-08-12
+REV000393,CUST0468,PROD0002,3,"Exceeded expectations, would buy again.",2024-07-31
+REV000394,CUST0626,PROD0256,5,Performs well for daily use.,2025-10-26
+REV000395,CUST0796,PROD0154,4,Customer support was responsive and helpful.,2024-07-16
+REV000396,CUST0722,PROD0401,2,"Great quality and fast shipping. Exactly as described, very satisfied.",2025-10-16
+REV000397,CUST0428,PROD0073,4,Solid value for the price.,2025-01-17
+REV000398,CUST0630,PROD0081,2,"Exactly as described, very satisfied.",2024-05-29
+REV000399,CUST0795,PROD0417,2,"Solid value for the price. Exceeded expectations, would buy again.",2025-11-13
+REV000400,CUST0272,PROD0359,4,Customer support was responsive and helpful.,2025-11-05
+REV000401,CUST0980,PROD0369,1,Design looks sleek and modern.,2024-07-12
+REV000402,CUST0874,PROD0242,1,Solid value for the price. Packaging was neat and delivery was prompt.,2025-08-07
+REV000403,CUST0283,PROD0190,5,Performs well for daily use.,2025-05-28
+REV000404,CUST0920,PROD0324,2,"Exceeded expectations, would buy again. Worth recommending to friends.",2024-01-18
+REV000405,CUST0699,PROD0315,1,Packaging was neat and delivery was prompt.,2025-10-13
+REV000406,CUST0357,PROD0473,5,Solid value for the price.,2025-02-07
+REV000407,CUST0733,PROD0243,3,Great quality and fast shipping. Great quality and fast shipping.,2023-06-29
+REV000408,CUST0068,PROD0281,1,Worth recommending to friends.,2024-10-09
+REV000409,CUST0785,PROD0033,1,Worth recommending to friends.,2025-05-21
+REV000410,CUST0215,PROD0217,1,Worth recommending to friends. Great quality and fast shipping.,2025-02-04
+REV000411,CUST0323,PROD0343,1,"Worth recommending to friends. Exactly as described, very satisfied.",2025-03-15
+REV000412,CUST0634,PROD0336,4,Great quality and fast shipping.,2025-03-17
+REV000413,CUST0722,PROD0186,5,Performs well for daily use.,2025-10-15
+REV000414,CUST0933,PROD0345,3,"Exceeded expectations, would buy again.",2025-02-19
+REV000415,CUST0017,PROD0367,3,"Performs well for daily use. Exactly as described, very satisfied.",2024-02-28
+REV000416,CUST0898,PROD0264,2,Customer support was responsive and helpful.,2025-10-23
+REV000417,CUST0584,PROD0019,4,Solid value for the price.,2024-12-24
+REV000418,CUST0036,PROD0362,3,"Packaging was neat and delivery was prompt. Exactly as described, very satisfied.",2024-01-13
+REV000419,CUST0621,PROD0025,5,Packaging was neat and delivery was prompt. Design looks sleek and modern.,2025-11-02
+REV000420,CUST0003,PROD0429,4,Great quality and fast shipping. Customer support was responsive and helpful.,2025-09-03
+REV000421,CUST0095,PROD0465,4,"Exactly as described, very satisfied.",2025-10-29
+REV000422,CUST0374,PROD0418,1,"Exceeded expectations, would buy again. Performs well for daily use.",2025-10-17
+REV000423,CUST0210,PROD0195,5,Worth recommending to friends. Performs well for daily use.,2024-03-17
+REV000424,CUST0993,PROD0082,4,Customer support was responsive and helpful. Solid value for the price.,2025-08-18
+REV000425,CUST0908,PROD0070,4,"Exactly as described, very satisfied. Customer support was responsive and helpful.",2025-01-09
+REV000426,CUST0577,PROD0345,3,Great quality and fast shipping. Solid value for the price.,2024-07-08
+REV000427,CUST0510,PROD0218,1,Solid value for the price. Packaging was neat and delivery was prompt.,2023-10-13
+REV000428,CUST0834,PROD0040,2,"Exceeded expectations, would buy again.",2023-07-16
+REV000429,CUST0601,PROD0363,4,Packaging was neat and delivery was prompt. Design looks sleek and modern.,2025-10-19
+REV000430,CUST0211,PROD0361,3,Performs well for daily use.,2025-09-13
+REV000431,CUST0651,PROD0339,4,Design looks sleek and modern.,2024-10-17
+REV000432,CUST0888,PROD0263,3,"Could be better, but works fine. Design looks sleek and modern.",2024-11-20
+REV000433,CUST0912,PROD0362,5,"Design looks sleek and modern. Exactly as described, very satisfied.",2025-11-14
+REV000434,CUST0575,PROD0265,1,"Could be better, but works fine.",2023-07-02
+REV000435,CUST0485,PROD0313,3,"Could be better, but works fine.",2024-07-02
+REV000436,CUST0241,PROD0086,3,Design looks sleek and modern.,2023-07-08
+REV000437,CUST0477,PROD0450,1,Performs well for daily use.,2024-04-17
+REV000438,CUST0617,PROD0214,2,Design looks sleek and modern. Worth recommending to friends.,2023-11-24
+REV000439,CUST0662,PROD0021,5,Solid value for the price.,2025-02-20
+REV000440,CUST0052,PROD0426,5,Great quality and fast shipping.,2025-04-19
+REV000441,CUST0532,PROD0151,2,Worth recommending to friends.,2025-10-22
+REV000442,CUST0795,PROD0449,5,"Exceeded expectations, would buy again. Design looks sleek and modern.",2025-11-12
+REV000443,CUST0115,PROD0412,1,Solid value for the price. Packaging was neat and delivery was prompt.,2025-07-15
+REV000444,CUST0638,PROD0303,1,Solid value for the price. Solid value for the price.,2025-05-06
+REV000445,CUST0137,PROD0141,1,"Exactly as described, very satisfied. Could be better, but works fine.",2024-10-16
+REV000446,CUST0873,PROD0321,1,"Design looks sleek and modern. Could be better, but works fine.",2025-06-02
+REV000447,CUST0264,PROD0018,2,Design looks sleek and modern. Packaging was neat and delivery was prompt.,2023-04-16
+REV000448,CUST0725,PROD0414,1,"Could be better, but works fine.",2024-10-17
+REV000449,CUST0356,PROD0267,1,Performs well for daily use.,2025-05-30
+REV000450,CUST0167,PROD0025,1,Worth recommending to friends. Design looks sleek and modern.,2025-01-31
+REV000451,CUST0632,PROD0215,5,Customer support was responsive and helpful.,2024-09-09
+REV000452,CUST0095,PROD0198,4,Great quality and fast shipping.,2025-01-06
+REV000453,CUST0045,PROD0264,2,Solid value for the price.,2025-11-08
+REV000454,CUST0469,PROD0430,4,"Packaging was neat and delivery was prompt. Could be better, but works fine.",2024-08-26
+REV000455,CUST0399,PROD0079,5,"Could be better, but works fine. Packaging was neat and delivery was prompt.",2025-05-19
+REV000456,CUST0045,PROD0325,1,"Exceeded expectations, would buy again.",2025-07-24
+REV000457,CUST0621,PROD0194,5,Great quality and fast shipping. Worth recommending to friends.,2025-11-13
+REV000458,CUST0085,PROD0432,5,"Worth recommending to friends. Exceeded expectations, would buy again.",2024-12-06
+REV000459,CUST0365,PROD0140,5,Design looks sleek and modern.,2024-12-12
+REV000460,CUST0302,PROD0239,2,"Exceeded expectations, would buy again.",2025-11-07
+REV000461,CUST0806,PROD0428,3,Design looks sleek and modern. Customer support was responsive and helpful.,2023-11-02
+REV000462,CUST0237,PROD0292,3,Customer support was responsive and helpful.,2022-12-10
+REV000463,CUST0894,PROD0146,3,Customer support was responsive and helpful. Packaging was neat and delivery was prompt.,2025-10-05
+REV000464,CUST0497,PROD0159,5,Packaging was neat and delivery was prompt.,2025-02-05
+REV000465,CUST0138,PROD0361,5,Performs well for daily use. Customer support was responsive and helpful.,2025-10-23
+REV000466,CUST0306,PROD0195,3,Worth recommending to friends.,2024-04-05
+REV000467,CUST0026,PROD0129,2,Performs well for daily use.,2024-04-21
+REV000468,CUST0079,PROD0122,5,Customer support was responsive and helpful. Worth recommending to friends.,2023-11-27
+REV000469,CUST0972,PROD0256,3,"Could be better, but works fine. Design looks sleek and modern.",2024-11-28
+REV000470,CUST0497,PROD0248,2,Packaging was neat and delivery was prompt.,2025-08-14
+REV000471,CUST0156,PROD0084,3,Packaging was neat and delivery was prompt. Great quality and fast shipping.,2024-07-29
+REV000472,CUST0734,PROD0105,5,"Exactly as described, very satisfied.",2025-05-01
+REV000473,CUST0487,PROD0071,2,Solid value for the price.,2025-06-01
+REV000474,CUST0305,PROD0468,1,Packaging was neat and delivery was prompt.,2025-02-11
+REV000475,CUST0489,PROD0026,1,"Could be better, but works fine.",2025-11-14
+REV000476,CUST0611,PROD0470,5,Performs well for daily use. Design looks sleek and modern.,2025-10-27
+REV000477,CUST0215,PROD0116,3,Great quality and fast shipping. Performs well for daily use.,2023-12-16
+REV000478,CUST0194,PROD0496,4,Performs well for daily use. Solid value for the price.,2024-08-03
+REV000479,CUST0993,PROD0213,2,Performs well for daily use. Packaging was neat and delivery was prompt.,2025-03-15
+REV000480,CUST0901,PROD0052,1,Packaging was neat and delivery was prompt. Worth recommending to friends.,2025-10-13
+REV000481,CUST0723,PROD0353,5,Performs well for daily use.,2024-12-26
+REV000482,CUST0103,PROD0410,5,Performs well for daily use.,2025-10-14
+REV000483,CUST0838,PROD0456,5,Solid value for the price. Great quality and fast shipping.,2024-05-24
+REV000484,CUST0422,PROD0131,2,Worth recommending to friends. Packaging was neat and delivery was prompt.,2025-11-11
+REV000485,CUST0348,PROD0097,3,"Exceeded expectations, would buy again. Design looks sleek and modern.",2024-08-23
+REV000486,CUST0730,PROD0051,5,Great quality and fast shipping.,2025-09-07
+REV000487,CUST0849,PROD0474,5,"Exceeded expectations, would buy again.",2024-08-22
+REV000488,CUST0794,PROD0101,1,"Exactly as described, very satisfied. Design looks sleek and modern.",2025-05-30
+REV000489,CUST0231,PROD0058,4,Solid value for the price.,2025-10-21
+REV000490,CUST0233,PROD0002,5,Solid value for the price.,2025-07-10
+REV000491,CUST0492,PROD0258,2,Design looks sleek and modern.,2025-09-11
+REV000492,CUST0139,PROD0043,2,Worth recommending to friends. Worth recommending to friends.,2025-07-12
+REV000493,CUST0443,PROD0479,5,Solid value for the price.,2023-07-31
+REV000494,CUST0115,PROD0292,5,Solid value for the price.,2025-08-20
+REV000495,CUST0167,PROD0144,3,Great quality and fast shipping.,2025-02-26
+REV000496,CUST0585,PROD0299,1,Performs well for daily use.,2024-09-10
+REV000497,CUST0093,PROD0479,5,"Performs well for daily use. Exactly as described, very satisfied.",2024-06-04
+REV000498,CUST0437,PROD0208,3,Performs well for daily use.,2023-03-25
+REV000499,CUST0382,PROD0142,3,Design looks sleek and modern.,2023-04-13
+REV000500,CUST0061,PROD0060,2,Customer support was responsive and helpful.,2024-10-06
+REV000501,CUST0864,PROD0242,3,Great quality and fast shipping.,2025-03-20
+REV000502,CUST0396,PROD0441,4,"Design looks sleek and modern. Could be better, but works fine.",2025-05-04
+REV000503,CUST0600,PROD0399,4,Performs well for daily use.,2025-08-10
+REV000504,CUST0818,PROD0231,1,Packaging was neat and delivery was prompt. Customer support was responsive and helpful.,2025-10-24
+REV000505,CUST0233,PROD0441,1,"Solid value for the price. Exactly as described, very satisfied.",2024-03-06
+REV000506,CUST0549,PROD0082,2,Design looks sleek and modern. Packaging was neat and delivery was prompt.,2024-06-10
+REV000507,CUST0846,PROD0058,1,"Performs well for daily use. Could be better, but works fine.",2025-01-09
+REV000508,CUST0978,PROD0387,1,Customer support was responsive and helpful.,2025-07-25
+REV000509,CUST0452,PROD0013,3,Design looks sleek and modern. Performs well for daily use.,2024-09-07
+REV000510,CUST0741,PROD0478,2,Solid value for the price. Packaging was neat and delivery was prompt.,2025-02-02
+REV000511,CUST0289,PROD0435,4,Design looks sleek and modern.,2025-05-27
+REV000512,CUST0832,PROD0040,4,Packaging was neat and delivery was prompt.,2025-04-17
+REV000513,CUST0610,PROD0488,1,Packaging was neat and delivery was prompt.,2023-11-23
+REV000514,CUST0766,PROD0474,3,Design looks sleek and modern.,2025-03-09
+REV000515,CUST0262,PROD0224,4,Solid value for the price.,2025-11-14
+REV000516,CUST0934,PROD0358,4,Design looks sleek and modern.,2025-05-24
+REV000517,CUST0451,PROD0302,1,Packaging was neat and delivery was prompt. Solid value for the price.,2024-07-16
+REV000518,CUST0302,PROD0371,2,"Worth recommending to friends. Exceeded expectations, would buy again.",2025-06-04
+REV000519,CUST0994,PROD0076,3,Design looks sleek and modern. Customer support was responsive and helpful.,2025-11-01
+REV000520,CUST0279,PROD0118,4,Customer support was responsive and helpful.,2024-08-06
+REV000521,CUST0663,PROD0097,3,Worth recommending to friends.,2025-11-14
+REV000522,CUST0969,PROD0114,1,Great quality and fast shipping.,2023-07-26
+REV000523,CUST0390,PROD0434,3,Worth recommending to friends.,2025-09-02
+REV000524,CUST0950,PROD0048,1,"Exceeded expectations, would buy again. Exceeded expectations, would buy again.",2025-10-19
+REV000525,CUST0005,PROD0048,3,"Could be better, but works fine. Design looks sleek and modern.",2025-08-24
+REV000526,CUST0626,PROD0500,1,Great quality and fast shipping. Performs well for daily use.,2025-11-03
+REV000527,CUST0247,PROD0174,5,"Performs well for daily use. Could be better, but works fine.",2025-01-30
+REV000528,CUST0438,PROD0134,3,Performs well for daily use.,2025-05-14
+REV000529,CUST0784,PROD0314,4,Design looks sleek and modern.,2025-08-18
+REV000530,CUST0358,PROD0376,3,Worth recommending to friends. Great quality and fast shipping.,2024-10-21
+REV000531,CUST0749,PROD0394,3,Performs well for daily use.,2025-06-11
+REV000532,CUST0489,PROD0168,4,Worth recommending to friends. Performs well for daily use.,2024-11-30
+REV000533,CUST0336,PROD0032,4,"Solid value for the price. Could be better, but works fine.",2025-09-30
+REV000534,CUST0059,PROD0389,5,Performs well for daily use.,2025-06-24
+REV000535,CUST0880,PROD0207,4,"Exceeded expectations, would buy again.",2025-01-05
+REV000536,CUST0111,PROD0434,5,"Exceeded expectations, would buy again.",2024-08-20
+REV000537,CUST0073,PROD0331,5,Solid value for the price.,2025-10-18
+REV000538,CUST0176,PROD0111,4,Great quality and fast shipping. Worth recommending to friends.,2024-10-02
+REV000539,CUST0985,PROD0406,3,Customer support was responsive and helpful.,2025-06-26
+REV000540,CUST0076,PROD0411,5,Design looks sleek and modern.,2025-08-17
+REV000541,CUST0209,PROD0418,2,"Could be better, but works fine.",2023-11-06
+REV000542,CUST0227,PROD0351,1,"Exceeded expectations, would buy again. Exceeded expectations, would buy again.",2024-07-17
+REV000543,CUST0810,PROD0495,1,"Solid value for the price. Exceeded expectations, would buy again.",2025-11-10
+REV000544,CUST0073,PROD0337,1,Design looks sleek and modern.,2025-07-07
+REV000545,CUST0976,PROD0008,4,Solid value for the price. Performs well for daily use.,2025-07-19
+REV000546,CUST0914,PROD0303,3,"Exactly as described, very satisfied.",2024-01-12
+REV000547,CUST0853,PROD0098,1,Design looks sleek and modern.,2025-06-25
+REV000548,CUST0471,PROD0052,5,Design looks sleek and modern. Performs well for daily use.,2024-04-30
+REV000549,CUST0477,PROD0244,2,"Exactly as described, very satisfied. Worth recommending to friends.",2025-03-21
+REV000550,CUST0814,PROD0074,4,Solid value for the price.,2024-04-01
+REV000551,CUST0424,PROD0475,1,Great quality and fast shipping. Worth recommending to friends.,2024-05-30
+REV000552,CUST0934,PROD0334,4,Great quality and fast shipping.,2025-08-14
+REV000553,CUST0706,PROD0237,1,"Could be better, but works fine.",2025-04-13
+REV000554,CUST0645,PROD0346,4,Performs well for daily use.,2025-03-31
+REV000555,CUST0097,PROD0002,5,Design looks sleek and modern.,2025-02-15
+REV000556,CUST0512,PROD0032,1,Solid value for the price. Solid value for the price.,2024-04-10
+REV000557,CUST0743,PROD0060,2,Performs well for daily use. Worth recommending to friends.,2025-08-14
+REV000558,CUST0043,PROD0164,1,"Exactly as described, very satisfied. Exactly as described, very satisfied.",2025-09-10
+REV000559,CUST0780,PROD0469,5,Worth recommending to friends.,2025-10-24
+REV000560,CUST0276,PROD0372,5,Customer support was responsive and helpful. Customer support was responsive and helpful.,2025-02-18
+REV000561,CUST0631,PROD0266,4,"Exactly as described, very satisfied.",2024-08-24
+REV000562,CUST0313,PROD0041,1,Solid value for the price. Solid value for the price.,2025-10-08
+REV000563,CUST0372,PROD0058,5,Solid value for the price. Worth recommending to friends.,2025-06-05
+REV000564,CUST0960,PROD0169,5,"Exactly as described, very satisfied.",2025-10-23
+REV000565,CUST0150,PROD0056,1,"Solid value for the price. Exceeded expectations, would buy again.",2025-01-27
+REV000566,CUST0875,PROD0155,5,Packaging was neat and delivery was prompt.,2024-05-02
+REV000567,CUST0161,PROD0362,3,Performs well for daily use. Solid value for the price.,2025-02-03
+REV000568,CUST0938,PROD0167,3,Great quality and fast shipping.,2025-08-13
+REV000569,CUST0478,PROD0486,3,Solid value for the price.,2025-06-26
+REV000570,CUST0992,PROD0129,2,"Could be better, but works fine. Solid value for the price.",2025-06-16
+REV000571,CUST0233,PROD0060,4,"Exceeded expectations, would buy again. Design looks sleek and modern.",2025-06-13
+REV000572,CUST0966,PROD0064,2,Solid value for the price.,2025-09-07
+REV000573,CUST0093,PROD0354,2,Solid value for the price.,2024-11-07
+REV000574,CUST0109,PROD0399,5,Customer support was responsive and helpful. Design looks sleek and modern.,2025-05-09
+REV000575,CUST0287,PROD0158,5,Performs well for daily use. Performs well for daily use.,2024-07-11
+REV000576,CUST0012,PROD0256,2,"Great quality and fast shipping. Exceeded expectations, would buy again.",2025-11-08
+REV000577,CUST0627,PROD0222,2,Customer support was responsive and helpful.,2023-07-28
+REV000578,CUST0888,PROD0230,4,Customer support was responsive and helpful.,2023-09-20
+REV000579,CUST0161,PROD0486,5,"Exceeded expectations, would buy again. Worth recommending to friends.",2025-06-25
+REV000580,CUST0072,PROD0465,1,"Exactly as described, very satisfied. Exceeded expectations, would buy again.",2024-03-01
+REV000581,CUST0842,PROD0305,3,"Performs well for daily use. Exceeded expectations, would buy again.",2025-06-05
+REV000582,CUST0932,PROD0209,3,"Exactly as described, very satisfied.",2024-08-07
+REV000583,CUST0835,PROD0461,4,"Could be better, but works fine.",2024-08-25
+REV000584,CUST0477,PROD0258,5,Solid value for the price. Design looks sleek and modern.,2024-06-24
+REV000585,CUST0789,PROD0111,2,Customer support was responsive and helpful.,2025-06-20
+REV000586,CUST0329,PROD0132,5,Solid value for the price.,2025-11-14
+REV000587,CUST0313,PROD0394,5,"Exceeded expectations, would buy again.",2025-09-04
+REV000588,CUST0282,PROD0332,1,Great quality and fast shipping.,2024-06-06
+REV000589,CUST0103,PROD0436,3,Customer support was responsive and helpful.,2025-10-09
+REV000590,CUST0872,PROD0457,5,"Could be better, but works fine. Performs well for daily use.",2025-04-11
+REV000591,CUST0177,PROD0111,2,"Packaging was neat and delivery was prompt. Could be better, but works fine.",2025-01-05
+REV000592,CUST0358,PROD0199,4,Solid value for the price. Performs well for daily use.,2025-10-17
+REV000593,CUST0614,PROD0494,4,"Design looks sleek and modern. Exceeded expectations, would buy again.",2025-11-03
+REV000594,CUST0620,PROD0462,2,"Worth recommending to friends. Exactly as described, very satisfied.",2024-01-28
+REV000595,CUST0207,PROD0120,4,Worth recommending to friends.,2025-08-22
+REV000596,CUST0375,PROD0345,4,"Exactly as described, very satisfied. Exactly as described, very satisfied.",2025-03-09
+REV000597,CUST0118,PROD0474,1,"Exactly as described, very satisfied. Solid value for the price.",2024-05-29
+REV000598,CUST0217,PROD0036,3,"Exceeded expectations, would buy again.",2024-11-05
+REV000599,CUST0076,PROD0058,3,Packaging was neat and delivery was prompt.,2025-06-30
+REV000600,CUST0795,PROD0033,4,Design looks sleek and modern. Packaging was neat and delivery was prompt.,2025-11-12
+REV000601,CUST0024,PROD0189,4,Solid value for the price.,2025-10-09
+REV000602,CUST0822,PROD0190,1,"Worth recommending to friends. Exactly as described, very satisfied.",2025-01-27
+REV000603,CUST0064,PROD0016,5,"Could be better, but works fine.",2025-01-30
+REV000604,CUST0143,PROD0236,4,Great quality and fast shipping. Packaging was neat and delivery was prompt.,2024-07-24
+REV000605,CUST0407,PROD0290,3,Customer support was responsive and helpful. Performs well for daily use.,2023-08-25
+REV000606,CUST0009,PROD0428,5,"Could be better, but works fine. Customer support was responsive and helpful.",2024-08-05
+REV000607,CUST0830,PROD0228,4,"Exactly as described, very satisfied.",2024-11-28
+REV000608,CUST0253,PROD0041,1,"Could be better, but works fine. Performs well for daily use.",2025-07-06
+REV000609,CUST0886,PROD0437,4,"Exactly as described, very satisfied.",2023-09-23
+REV000610,CUST0988,PROD0096,4,Solid value for the price. Great quality and fast shipping.,2025-10-23
+REV000611,CUST0814,PROD0193,3,"Exactly as described, very satisfied.",2025-04-30
+REV000612,CUST0204,PROD0260,2,"Exactly as described, very satisfied.",2025-10-29
+REV000613,CUST0308,PROD0363,2,"Worth recommending to friends. Exceeded expectations, would buy again.",2025-02-08
+REV000614,CUST0894,PROD0027,3,Design looks sleek and modern.,2025-10-23
+REV000615,CUST0572,PROD0405,5,Packaging was neat and delivery was prompt.,2024-11-25
+REV000616,CUST0521,PROD0486,5,"Exceeded expectations, would buy again.",2024-11-05
+REV000617,CUST0622,PROD0235,5,Performs well for daily use.,2025-11-10
+REV000618,CUST0948,PROD0409,3,"Exceeded expectations, would buy again.",2025-04-12
+REV000619,CUST0667,PROD0481,3,Great quality and fast shipping.,2025-08-02
+REV000620,CUST0308,PROD0326,5,"Exactly as described, very satisfied.",2024-11-18
+REV000621,CUST0850,PROD0429,4,Packaging was neat and delivery was prompt. Packaging was neat and delivery was prompt.,2025-05-15
+REV000622,CUST0214,PROD0290,1,Worth recommending to friends. Customer support was responsive and helpful.,2025-08-20
+REV000623,CUST0956,PROD0066,4,"Could be better, but works fine.",2025-10-24
+REV000624,CUST0347,PROD0411,2,Great quality and fast shipping. Solid value for the price.,2025-07-20
+REV000625,CUST0671,PROD0178,3,Packaging was neat and delivery was prompt. Solid value for the price.,2024-10-07
+REV000626,CUST0888,PROD0328,3,Design looks sleek and modern. Design looks sleek and modern.,2024-05-07
+REV000627,CUST0685,PROD0383,2,Packaging was neat and delivery was prompt.,2024-04-15
+REV000628,CUST0371,PROD0272,4,"Could be better, but works fine. Exactly as described, very satisfied.",2024-11-11
+REV000629,CUST0065,PROD0228,3,"Could be better, but works fine. Packaging was neat and delivery was prompt.",2025-04-20
+REV000630,CUST0571,PROD0101,4,"Worth recommending to friends. Exactly as described, very satisfied.",2024-09-06
+REV000631,CUST0345,PROD0045,3,"Exceeded expectations, would buy again.",2025-07-28
+REV000632,CUST0567,PROD0254,5,"Design looks sleek and modern. Could be better, but works fine.",2025-10-01
+REV000633,CUST0332,PROD0487,5,"Performs well for daily use. Exactly as described, very satisfied.",2024-10-31
+REV000634,CUST0935,PROD0029,3,Solid value for the price.,2024-06-20
+REV000635,CUST0163,PROD0370,4,"Customer support was responsive and helpful. Could be better, but works fine.",2025-05-06
+REV000636,CUST0690,PROD0399,2,Customer support was responsive and helpful.,2025-11-14
+REV000637,CUST0158,PROD0001,5,Performs well for daily use.,2024-11-30
+REV000638,CUST0547,PROD0339,4,Design looks sleek and modern.,2024-08-14
+REV000639,CUST0106,PROD0162,2,Design looks sleek and modern. Great quality and fast shipping.,2025-10-18
+REV000640,CUST0710,PROD0303,4,Customer support was responsive and helpful.,2025-07-17
+REV000641,CUST0608,PROD0054,2,Performs well for daily use.,2025-07-19
+REV000642,CUST0882,PROD0141,3,"Exceeded expectations, would buy again. Could be better, but works fine.",2025-07-31
+REV000643,CUST0211,PROD0051,1,Customer support was responsive and helpful. Performs well for daily use.,2025-08-01
+REV000644,CUST0326,PROD0160,1,Solid value for the price.,2025-02-21
+REV000645,CUST0043,PROD0202,1,Customer support was responsive and helpful.,2025-07-06
+REV000646,CUST0237,PROD0351,3,Packaging was neat and delivery was prompt. Solid value for the price.,2023-08-14
+REV000647,CUST0609,PROD0338,1,Customer support was responsive and helpful.,2025-10-04
+REV000648,CUST0712,PROD0459,1,Worth recommending to friends. Design looks sleek and modern.,2025-10-27
+REV000649,CUST0081,PROD0332,3,"Packaging was neat and delivery was prompt. Exceeded expectations, would buy again.",2025-03-27
+REV000650,CUST0946,PROD0446,2,Design looks sleek and modern. Packaging was neat and delivery was prompt.,2023-03-09
+REV000651,CUST0835,PROD0346,4,"Design looks sleek and modern. Exactly as described, very satisfied.",2025-07-12
+REV000652,CUST0664,PROD0455,3,"Exactly as described, very satisfied. Exactly as described, very satisfied.",2025-09-07
+REV000653,CUST0412,PROD0126,2,"Could be better, but works fine. Could be better, but works fine.",2024-10-29
+REV000654,CUST0723,PROD0222,2,Design looks sleek and modern. Design looks sleek and modern.,2023-08-26
+REV000655,CUST0705,PROD0259,4,Design looks sleek and modern. Solid value for the price.,2025-02-15
+REV000656,CUST0848,PROD0465,3,Customer support was responsive and helpful.,2025-04-15
+REV000657,CUST0046,PROD0480,4,Packaging was neat and delivery was prompt.,2025-05-09
+REV000658,CUST0959,PROD0185,2,Great quality and fast shipping.,2024-10-04
+REV000659,CUST0632,PROD0210,3,Solid value for the price.,2024-08-18
+REV000660,CUST0261,PROD0255,3,"Exceeded expectations, would buy again.",2024-11-14
+REV000661,CUST0689,PROD0140,1,"Could be better, but works fine. Performs well for daily use.",2025-10-26
+REV000662,CUST0291,PROD0264,2,Customer support was responsive and helpful.,2025-01-09
+REV000663,CUST0006,PROD0452,1,Great quality and fast shipping. Design looks sleek and modern.,2025-07-21
+REV000664,CUST0109,PROD0199,2,"Exactly as described, very satisfied. Worth recommending to friends.",2025-09-04
+REV000665,CUST0647,PROD0329,2,Worth recommending to friends.,2024-10-01
+REV000666,CUST0607,PROD0295,2,Worth recommending to friends. Worth recommending to friends.,2024-11-19
+REV000667,CUST0132,PROD0050,4,"Exactly as described, very satisfied. Exactly as described, very satisfied.",2025-09-25
+REV000668,CUST0477,PROD0378,3,Great quality and fast shipping.,2025-03-02
+REV000669,CUST0033,PROD0495,5,Packaging was neat and delivery was prompt. Solid value for the price.,2025-05-07
+REV000670,CUST0422,PROD0068,3,Packaging was neat and delivery was prompt.,2025-11-14
+REV000671,CUST0531,PROD0315,2,"Exactly as described, very satisfied. Customer support was responsive and helpful.",2025-06-08
+REV000672,CUST0894,PROD0224,3,"Design looks sleek and modern. Could be better, but works fine.",2025-11-07
+REV000673,CUST0080,PROD0106,1,"Exceeded expectations, would buy again. Exactly as described, very satisfied.",2025-08-05
+REV000674,CUST0246,PROD0167,2,Customer support was responsive and helpful. Packaging was neat and delivery was prompt.,2025-11-14
+REV000675,CUST0351,PROD0316,2,Packaging was neat and delivery was prompt.,2025-08-02
+REV000676,CUST0883,PROD0266,2,Customer support was responsive and helpful. Packaging was neat and delivery was prompt.,2025-03-11
+REV000677,CUST0113,PROD0197,2,Design looks sleek and modern.,2025-11-14
+REV000678,CUST0098,PROD0393,3,"Could be better, but works fine.",2025-08-25
+REV000679,CUST0548,PROD0048,2,"Could be better, but works fine. Great quality and fast shipping.",2025-05-22
+REV000680,CUST0193,PROD0104,3,Design looks sleek and modern.,2025-01-26
+REV000681,CUST0607,PROD0213,5,Design looks sleek and modern.,2024-07-21
+REV000682,CUST0763,PROD0152,4,"Exceeded expectations, would buy again. Exactly as described, very satisfied.",2025-08-11
+REV000683,CUST0528,PROD0434,4,"Performs well for daily use. Exactly as described, very satisfied.",2024-11-29
+REV000684,CUST0777,PROD0066,3,Performs well for daily use. Design looks sleek and modern.,2025-04-08
+REV000685,CUST0287,PROD0421,1,"Could be better, but works fine. Packaging was neat and delivery was prompt.",2025-01-15
+REV000686,CUST0068,PROD0107,3,Packaging was neat and delivery was prompt.,2025-07-10
+REV000687,CUST0722,PROD0340,4,Worth recommending to friends. Customer support was responsive and helpful.,2025-10-04
+REV000688,CUST0707,PROD0382,2,"Exceeded expectations, would buy again.",2025-09-27
+REV000689,CUST0906,PROD0252,1,"Exactly as described, very satisfied.",2024-11-05
+REV000690,CUST0763,PROD0123,5,"Exceeded expectations, would buy again. Exactly as described, very satisfied.",2025-11-02
+REV000691,CUST0027,PROD0218,3,Worth recommending to friends. Worth recommending to friends.,2025-05-24
+REV000692,CUST0967,PROD0229,4,Customer support was responsive and helpful. Great quality and fast shipping.,2025-03-26
+REV000693,CUST0898,PROD0216,4,Worth recommending to friends.,2024-06-02
+REV000694,CUST0385,PROD0226,4,"Exceeded expectations, would buy again. Great quality and fast shipping.",2025-09-24
+REV000695,CUST0884,PROD0377,5,Worth recommending to friends.,2025-06-16
+REV000696,CUST0125,PROD0384,1,"Great quality and fast shipping. Could be better, but works fine.",2025-05-04
+REV000697,CUST0688,PROD0470,3,"Could be better, but works fine.",2023-11-12
+REV000698,CUST0774,PROD0262,2,Design looks sleek and modern.,2025-04-28
+REV000699,CUST0748,PROD0472,2,"Could be better, but works fine.",2025-10-11
+REV000700,CUST0012,PROD0224,4,"Customer support was responsive and helpful. Exactly as described, very satisfied.",2025-09-13
+REV000701,CUST0863,PROD0485,5,Performs well for daily use. Design looks sleek and modern.,2024-10-27
+REV000702,CUST0734,PROD0464,5,"Performs well for daily use. Exceeded expectations, would buy again.",2025-09-11
+REV000703,CUST0359,PROD0438,5,Packaging was neat and delivery was prompt.,2025-11-02
+REV000704,CUST0595,PROD0245,1,Worth recommending to friends.,2024-05-16
+REV000705,CUST0940,PROD0493,5,"Exactly as described, very satisfied. Worth recommending to friends.",2024-07-25
+REV000706,CUST0056,PROD0477,4,"Worth recommending to friends. Exactly as described, very satisfied.",2023-11-18
+REV000707,CUST0022,PROD0276,2,Performs well for daily use. Customer support was responsive and helpful.,2023-08-15
+REV000708,CUST0533,PROD0439,4,Worth recommending to friends. Solid value for the price.,2025-04-11
+REV000709,CUST0019,PROD0011,2,Packaging was neat and delivery was prompt.,2024-09-03
+REV000710,CUST0234,PROD0026,3,"Exactly as described, very satisfied.",2025-10-21
+REV000711,CUST0774,PROD0087,1,"Packaging was neat and delivery was prompt. Could be better, but works fine.",2025-03-25
+REV000712,CUST0222,PROD0173,2,"Exceeded expectations, would buy again. Design looks sleek and modern.",2025-06-10
+REV000713,CUST0448,PROD0028,2,Worth recommending to friends.,2025-06-10
+REV000714,CUST0706,PROD0037,1,Worth recommending to friends.,2025-08-13
+REV000715,CUST0736,PROD0303,4,Packaging was neat and delivery was prompt.,2024-09-30
+REV000716,CUST0980,PROD0218,5,"Exactly as described, very satisfied.",2024-12-13
+REV000717,CUST0770,PROD0291,4,Customer support was responsive and helpful.,2024-08-01
+REV000718,CUST0973,PROD0326,2,Packaging was neat and delivery was prompt.,2025-09-16
+REV000719,CUST0070,PROD0144,2,"Could be better, but works fine. Performs well for daily use.",2025-03-17
+REV000720,CUST0642,PROD0098,3,Worth recommending to friends. Packaging was neat and delivery was prompt.,2025-07-07
+REV000721,CUST0251,PROD0477,1,Great quality and fast shipping. Packaging was neat and delivery was prompt.,2025-10-09
+REV000722,CUST0591,PROD0473,1,"Great quality and fast shipping. Exceeded expectations, would buy again.",2025-07-29
+REV000723,CUST0107,PROD0347,4,Customer support was responsive and helpful. Solid value for the price.,2023-12-18
+REV000724,CUST0906,PROD0125,4,"Exactly as described, very satisfied.",2024-11-26
+REV000725,CUST0837,PROD0325,2,"Exceeded expectations, would buy again. Design looks sleek and modern.",2024-11-04
+REV000726,CUST0127,PROD0411,5,Customer support was responsive and helpful.,2025-07-16
+REV000727,CUST0077,PROD0389,4,"Exceeded expectations, would buy again. Worth recommending to friends.",2025-07-18
+REV000728,CUST0182,PROD0051,1,Design looks sleek and modern.,2025-09-24
+REV000729,CUST0914,PROD0137,5,Packaging was neat and delivery was prompt. Design looks sleek and modern.,2024-04-17
+REV000730,CUST0786,PROD0173,1,Worth recommending to friends.,2025-07-11
+REV000731,CUST0083,PROD0116,2,"Exceeded expectations, would buy again. Exactly as described, very satisfied.",2024-01-27
+REV000732,CUST0638,PROD0461,4,Packaging was neat and delivery was prompt.,2025-10-28
+REV000733,CUST0406,PROD0201,2,"Exceeded expectations, would buy again.",2025-08-07
+REV000734,CUST0053,PROD0218,3,Customer support was responsive and helpful. Customer support was responsive and helpful.,2025-10-29
+REV000735,CUST0167,PROD0428,2,Packaging was neat and delivery was prompt. Design looks sleek and modern.,2025-05-22
+REV000736,CUST0474,PROD0050,4,"Exactly as described, very satisfied. Worth recommending to friends.",2024-10-09
+REV000737,CUST0991,PROD0100,5,Customer support was responsive and helpful. Design looks sleek and modern.,2024-12-09
+REV000738,CUST0002,PROD0341,4,Great quality and fast shipping.,2025-05-11
+REV000739,CUST0663,PROD0225,5,"Solid value for the price. Exceeded expectations, would buy again.",2025-11-15
+REV000740,CUST0345,PROD0094,4,"Could be better, but works fine.",2025-10-14
+REV000741,CUST0993,PROD0006,2,Design looks sleek and modern. Great quality and fast shipping.,2025-10-30
+REV000742,CUST0431,PROD0401,3,Worth recommending to friends.,2025-02-26
+REV000743,CUST0612,PROD0045,5,"Exceeded expectations, would buy again. Performs well for daily use.",2025-08-07
+REV000744,CUST0499,PROD0357,3,Solid value for the price.,2025-09-03
+REV000745,CUST0740,PROD0298,2,Performs well for daily use. Customer support was responsive and helpful.,2024-07-28
+REV000746,CUST0514,PROD0242,1,Design looks sleek and modern.,2025-02-09
+REV000747,CUST0994,PROD0378,4,Packaging was neat and delivery was prompt.,2025-11-05
+REV000748,CUST0711,PROD0460,4,"Great quality and fast shipping. Exceeded expectations, would buy again.",2024-09-14
+REV000749,CUST0766,PROD0489,4,"Great quality and fast shipping. Exactly as described, very satisfied.",2025-05-14
+REV000750,CUST0228,PROD0067,2,Design looks sleek and modern.,2024-11-24
+REV000751,CUST0265,PROD0039,2,Customer support was responsive and helpful.,2025-11-01
+REV000752,CUST0245,PROD0355,3,Worth recommending to friends.,2025-11-02
+REV000753,CUST0928,PROD0162,3,Design looks sleek and modern.,2025-09-25
+REV000754,CUST0294,PROD0395,5,Customer support was responsive and helpful.,2025-08-02
+REV000755,CUST0828,PROD0337,3,Customer support was responsive and helpful.,2024-09-12
+REV000756,CUST0569,PROD0078,5,"Exactly as described, very satisfied.",2025-01-24
+REV000757,CUST0148,PROD0131,3,Customer support was responsive and helpful.,2025-05-08
+REV000758,CUST0645,PROD0236,5,Worth recommending to friends. Worth recommending to friends.,2025-01-18
+REV000759,CUST0490,PROD0309,2,"Could be better, but works fine.",2025-02-01
+REV000760,CUST0201,PROD0371,2,"Customer support was responsive and helpful. Could be better, but works fine.",2025-08-14
+REV000761,CUST0565,PROD0369,4,Performs well for daily use.,2025-02-20
+REV000762,CUST0526,PROD0063,4,"Customer support was responsive and helpful. Exactly as described, very satisfied.",2025-03-19
+REV000763,CUST0933,PROD0194,3,"Could be better, but works fine.",2024-08-20
+REV000764,CUST0503,PROD0414,5,Worth recommending to friends.,2025-09-01
+REV000765,CUST0557,PROD0500,4,Packaging was neat and delivery was prompt.,2023-12-17
+REV000766,CUST0594,PROD0310,5,Performs well for daily use.,2023-11-25
+REV000767,CUST0937,PROD0306,4,"Could be better, but works fine. Solid value for the price.",2025-10-17
+REV000768,CUST0609,PROD0466,5,Performs well for daily use.,2025-09-13
+REV000769,CUST0158,PROD0369,2,Customer support was responsive and helpful.,2024-05-01
+REV000770,CUST0091,PROD0460,1,Design looks sleek and modern.,2025-06-26
+REV000771,CUST0455,PROD0413,5,"Could be better, but works fine. Design looks sleek and modern.",2025-02-10
+REV000772,CUST0078,PROD0273,1,Packaging was neat and delivery was prompt. Design looks sleek and modern.,2025-10-26
+REV000773,CUST0272,PROD0465,4,Worth recommending to friends.,2025-11-11
+REV000774,CUST0034,PROD0186,2,"Exceeded expectations, would buy again.",2025-09-30
+REV000775,CUST0435,PROD0081,3,"Exactly as described, very satisfied.",2025-09-05
+REV000776,CUST0242,PROD0124,2,Design looks sleek and modern.,2024-11-17
+REV000777,CUST0399,PROD0180,1,"Exceeded expectations, would buy again. Exactly as described, very satisfied.",2025-08-31
+REV000778,CUST0629,PROD0275,4,"Could be better, but works fine.",2025-09-19
+REV000779,CUST0309,PROD0011,4,Design looks sleek and modern.,2025-04-24
+REV000780,CUST0479,PROD0207,2,Packaging was neat and delivery was prompt.,2025-10-11
+REV000781,CUST0151,PROD0414,4,Great quality and fast shipping.,2025-05-06
+REV000782,CUST0567,PROD0476,3,Packaging was neat and delivery was prompt. Great quality and fast shipping.,2025-07-30
+REV000783,CUST0028,PROD0297,5,Customer support was responsive and helpful.,2025-07-17
+REV000784,CUST0704,PROD0478,5,Packaging was neat and delivery was prompt. Packaging was neat and delivery was prompt.,2024-10-24
+REV000785,CUST0067,PROD0447,3,"Exceeded expectations, would buy again. Design looks sleek and modern.",2025-10-27
+REV000786,CUST0766,PROD0115,3,Packaging was neat and delivery was prompt.,2025-10-24
+REV000787,CUST0857,PROD0147,3,"Exceeded expectations, would buy again. Customer support was responsive and helpful.",2025-09-01
+REV000788,CUST0103,PROD0367,1,Worth recommending to friends. Design looks sleek and modern.,2025-11-11
+REV000789,CUST0468,PROD0073,2,Customer support was responsive and helpful.,2024-07-26
+REV000790,CUST0930,PROD0194,1,"Could be better, but works fine.",2025-08-28
+REV000791,CUST0035,PROD0006,2,Solid value for the price.,2024-10-28
+REV000792,CUST0373,PROD0380,1,Worth recommending to friends.,2025-09-02
+REV000793,CUST0915,PROD0355,4,"Could be better, but works fine. Great quality and fast shipping.",2025-08-05
+REV000794,CUST0919,PROD0164,1,"Could be better, but works fine. Customer support was responsive and helpful.",2025-04-27
+REV000795,CUST0665,PROD0305,1,"Performs well for daily use. Exactly as described, very satisfied.",2025-06-27
+REV000796,CUST0159,PROD0390,1,Great quality and fast shipping.,2025-10-23
+REV000797,CUST0413,PROD0314,5,Packaging was neat and delivery was prompt. Packaging was neat and delivery was prompt.,2025-07-22
+REV000798,CUST0951,PROD0292,2,"Solid value for the price. Exceeded expectations, would buy again.",2025-10-28
+REV000799,CUST0327,PROD0183,4,"Could be better, but works fine.",2025-06-18
+REV000800,CUST0099,PROD0156,5,"Exceeded expectations, would buy again. Could be better, but works fine.",2025-06-25
+REV000801,CUST0637,PROD0411,5,"Exactly as described, very satisfied. Customer support was responsive and helpful.",2025-06-12
+REV000802,CUST0578,PROD0308,2,"Could be better, but works fine. Packaging was neat and delivery was prompt.",2024-11-27
+REV000803,CUST0445,PROD0299,3,Design looks sleek and modern.,2025-06-28
+REV000804,CUST0756,PROD0338,4,"Exactly as described, very satisfied.",2025-07-27
+REV000805,CUST0442,PROD0421,2,"Exactly as described, very satisfied. Performs well for daily use.",2025-10-09
+REV000806,CUST0873,PROD0249,3,"Exactly as described, very satisfied.",2025-02-21
+REV000807,CUST0848,PROD0098,1,"Worth recommending to friends. Could be better, but works fine.",2025-10-02
+REV000808,CUST0853,PROD0272,2,Packaging was neat and delivery was prompt.,2023-07-28
+REV000809,CUST0452,PROD0456,5,Worth recommending to friends. Customer support was responsive and helpful.,2025-06-14
+REV000810,CUST0139,PROD0259,5,Solid value for the price. Great quality and fast shipping.,2025-06-08
+REV000811,CUST0370,PROD0074,1,Great quality and fast shipping.,2025-03-17
+REV000812,CUST0886,PROD0027,5,Worth recommending to friends.,2024-01-15
+REV000813,CUST0669,PROD0210,1,Packaging was neat and delivery was prompt. Performs well for daily use.,2025-03-06
+REV000814,CUST0581,PROD0216,3,Performs well for daily use.,2024-11-26
+REV000815,CUST0997,PROD0140,3,"Could be better, but works fine. Customer support was responsive and helpful.",2025-02-23
+REV000816,CUST0362,PROD0158,4,Solid value for the price. Great quality and fast shipping.,2024-08-28
+REV000817,CUST0704,PROD0488,3,Design looks sleek and modern.,2025-01-27
+REV000818,CUST0484,PROD0019,3,Solid value for the price.,2024-06-24
+REV000819,CUST0879,PROD0403,1,"Great quality and fast shipping. Exceeded expectations, would buy again.",2025-08-25
+REV000820,CUST0279,PROD0321,4,Packaging was neat and delivery was prompt.,2025-09-13
+REV000821,CUST0100,PROD0071,2,Customer support was responsive and helpful.,2024-10-17
+REV000822,CUST0384,PROD0441,4,Packaging was neat and delivery was prompt.,2025-11-02
+REV000823,CUST0358,PROD0317,1,Packaging was neat and delivery was prompt. Customer support was responsive and helpful.,2025-10-14
+REV000824,CUST0338,PROD0249,5,"Design looks sleek and modern. Could be better, but works fine.",2025-11-08
+REV000825,CUST0598,PROD0050,5,"Exceeded expectations, would buy again.",2024-07-08
+REV000826,CUST0156,PROD0449,5,"Packaging was neat and delivery was prompt. Exactly as described, very satisfied.",2024-05-14
+REV000827,CUST0711,PROD0405,5,Great quality and fast shipping. Great quality and fast shipping.,2025-11-05
+REV000828,CUST0142,PROD0234,4,Design looks sleek and modern.,2025-11-06
+REV000829,CUST0783,PROD0394,3,"Could be better, but works fine.",2025-10-24
+REV000830,CUST0104,PROD0039,5,Customer support was responsive and helpful. Solid value for the price.,2023-06-21
+REV000831,CUST0241,PROD0249,4,Performs well for daily use.,2024-02-20
+REV000832,CUST0225,PROD0486,2,Performs well for daily use.,2024-12-31
+REV000833,CUST0270,PROD0190,2,Performs well for daily use. Great quality and fast shipping.,2023-11-19
+REV000834,CUST0213,PROD0159,4,"Solid value for the price. Exceeded expectations, would buy again.",2023-09-29
+REV000835,CUST0649,PROD0079,3,Customer support was responsive and helpful. Performs well for daily use.,2025-11-13
+REV000836,CUST0403,PROD0212,5,Packaging was neat and delivery was prompt. Great quality and fast shipping.,2024-12-27
+REV000837,CUST0033,PROD0026,3,Performs well for daily use.,2024-11-21
+REV000838,CUST0481,PROD0427,3,"Exactly as described, very satisfied. Exceeded expectations, would buy again.",2025-07-16
+REV000839,CUST0227,PROD0351,5,Performs well for daily use.,2025-04-18
+REV000840,CUST0651,PROD0026,4,"Exceeded expectations, would buy again. Exactly as described, very satisfied.",2025-07-04
+REV000841,CUST0819,PROD0145,5,"Packaging was neat and delivery was prompt. Exactly as described, very satisfied.",2024-12-08
+REV000842,CUST0979,PROD0152,3,"Exactly as described, very satisfied. Worth recommending to friends.",2025-04-21
+REV000843,CUST0350,PROD0130,1,Great quality and fast shipping.,2025-09-17
+REV000844,CUST0856,PROD0209,3,Customer support was responsive and helpful.,2025-06-02
+REV000845,CUST0550,PROD0284,3,Packaging was neat and delivery was prompt.,2025-05-20
+REV000846,CUST0895,PROD0325,4,Design looks sleek and modern.,2025-05-31
+REV000847,CUST0370,PROD0310,5,Worth recommending to friends. Solid value for the price.,2025-10-01
+REV000848,CUST0679,PROD0118,3,"Could be better, but works fine. Performs well for daily use.",2024-09-21
+REV000849,CUST0105,PROD0428,4,Customer support was responsive and helpful.,2023-09-10
+REV000850,CUST0276,PROD0262,3,"Exactly as described, very satisfied. Customer support was responsive and helpful.",2025-11-03
+REV000851,CUST0100,PROD0160,4,Performs well for daily use.,2024-04-23
+REV000852,CUST0224,PROD0365,3,"Packaging was neat and delivery was prompt. Could be better, but works fine.",2025-07-29
+REV000853,CUST0089,PROD0338,3,"Could be better, but works fine.",2023-06-10
+REV000854,CUST0202,PROD0177,4,Design looks sleek and modern. Solid value for the price.,2023-07-24
+REV000855,CUST0497,PROD0260,3,"Exceeded expectations, would buy again.",2025-09-02
+REV000856,CUST0851,PROD0296,2,Solid value for the price.,2024-09-18
+REV000857,CUST0636,PROD0456,1,"Exactly as described, very satisfied. Customer support was responsive and helpful.",2025-10-12
+REV000858,CUST0571,PROD0083,2,Performs well for daily use.,2024-12-21
+REV000859,CUST0970,PROD0268,3,"Exactly as described, very satisfied.",2025-11-12
+REV000860,CUST0723,PROD0385,3,"Exceeded expectations, would buy again.",2025-06-29
+REV000861,CUST0459,PROD0158,4,Design looks sleek and modern.,2024-02-17
+REV000862,CUST0489,PROD0078,5,"Exactly as described, very satisfied. Packaging was neat and delivery was prompt.",2025-03-26
+REV000863,CUST0418,PROD0175,4,Worth recommending to friends. Great quality and fast shipping.,2024-09-28
+REV000864,CUST0395,PROD0064,5,"Exceeded expectations, would buy again.",2025-02-16
+REV000865,CUST0128,PROD0045,5,Packaging was neat and delivery was prompt.,2023-06-17
+REV000866,CUST0321,PROD0040,5,"Exceeded expectations, would buy again.",2025-07-22
+REV000867,CUST0945,PROD0067,5,"Exceeded expectations, would buy again. Great quality and fast shipping.",2025-08-19
+REV000868,CUST0069,PROD0493,4,Design looks sleek and modern.,2025-09-18
+REV000869,CUST0852,PROD0333,4,"Exactly as described, very satisfied.",2025-11-12
+REV000870,CUST0334,PROD0109,2,Solid value for the price.,2025-04-24
+REV000871,CUST0839,PROD0185,4,"Customer support was responsive and helpful. Exactly as described, very satisfied.",2025-03-12
+REV000872,CUST0389,PROD0351,3,Design looks sleek and modern.,2023-06-01
+REV000873,CUST0487,PROD0218,5,Worth recommending to friends.,2025-06-22
+REV000874,CUST0274,PROD0037,4,Great quality and fast shipping. Design looks sleek and modern.,2025-10-20
+REV000875,CUST0114,PROD0294,3,"Exactly as described, very satisfied. Exceeded expectations, would buy again.",2025-08-09
+REV000876,CUST0926,PROD0177,1,Packaging was neat and delivery was prompt.,2024-10-11
+REV000877,CUST0597,PROD0439,3,"Could be better, but works fine. Could be better, but works fine.",2025-01-05
+REV000878,CUST0393,PROD0282,1,Worth recommending to friends.,2025-09-27
+REV000879,CUST0744,PROD0040,5,"Exceeded expectations, would buy again.",2025-05-29
+REV000880,CUST0533,PROD0266,1,"Exceeded expectations, would buy again. Design looks sleek and modern.",2025-01-19
+REV000881,CUST0731,PROD0087,2,Worth recommending to friends. Design looks sleek and modern.,2025-02-04
+REV000882,CUST0951,PROD0009,3,"Exceeded expectations, would buy again.",2025-09-07
+REV000883,CUST0242,PROD0012,1,"Exceeded expectations, would buy again.",2025-02-24
+REV000884,CUST0742,PROD0064,5,"Exactly as described, very satisfied. Design looks sleek and modern.",2024-07-12
+REV000885,CUST0237,PROD0109,1,Design looks sleek and modern. Customer support was responsive and helpful.,2023-02-02
+REV000886,CUST0245,PROD0366,2,Solid value for the price.,2025-11-07
+REV000887,CUST0801,PROD0255,2,Worth recommending to friends. Great quality and fast shipping.,2025-06-06
+REV000888,CUST0269,PROD0426,2,Customer support was responsive and helpful. Packaging was neat and delivery was prompt.,2025-07-20
+REV000889,CUST0600,PROD0025,3,Packaging was neat and delivery was prompt.,2025-05-10
+REV000890,CUST0864,PROD0073,2,Packaging was neat and delivery was prompt.,2025-09-04
+REV000891,CUST0211,PROD0027,3,"Design looks sleek and modern. Exceeded expectations, would buy again.",2025-09-01
+REV000892,CUST0864,PROD0190,1,Packaging was neat and delivery was prompt. Worth recommending to friends.,2025-05-12
+REV000893,CUST0445,PROD0152,2,Customer support was responsive and helpful. Great quality and fast shipping.,2025-04-04
+REV000894,CUST0625,PROD0288,5,Solid value for the price.,2025-11-07
+REV000895,CUST0904,PROD0006,3,"Could be better, but works fine.",2023-10-25
+REV000896,CUST0873,PROD0199,3,"Worth recommending to friends. Exactly as described, very satisfied.",2025-03-17
+REV000897,CUST0719,PROD0103,4,"Exceeded expectations, would buy again. Solid value for the price.",2025-10-10
+REV000898,CUST0715,PROD0185,3,Great quality and fast shipping.,2023-12-20
+REV000899,CUST0131,PROD0277,5,Solid value for the price.,2025-06-19
+REV000900,CUST0266,PROD0105,3,"Worth recommending to friends. Could be better, but works fine.",2025-09-02
+REV000901,CUST0551,PROD0331,5,"Exceeded expectations, would buy again.",2024-11-07
+REV000902,CUST0927,PROD0288,5,Packaging was neat and delivery was prompt.,2023-12-11
+REV000903,CUST0495,PROD0143,4,Worth recommending to friends.,2024-02-04
+REV000904,CUST0456,PROD0235,3,Packaging was neat and delivery was prompt.,2025-07-09
+REV000905,CUST0528,PROD0434,5,"Packaging was neat and delivery was prompt. Could be better, but works fine.",2025-07-20
+REV000906,CUST0549,PROD0097,4,Customer support was responsive and helpful.,2024-09-04
+REV000907,CUST0465,PROD0030,2,"Exactly as described, very satisfied.",2023-10-07
+REV000908,CUST0643,PROD0037,2,Performs well for daily use.,2025-07-01
+REV000909,CUST0805,PROD0108,3,"Exceeded expectations, would buy again.",2025-03-11
+REV000910,CUST0524,PROD0110,3,Design looks sleek and modern.,2025-01-07
+REV000911,CUST0519,PROD0270,2,"Could be better, but works fine. Solid value for the price.",2025-06-05
+REV000912,CUST0371,PROD0078,3,"Great quality and fast shipping. Could be better, but works fine.",2025-03-21
+REV000913,CUST0961,PROD0175,2,Solid value for the price. Packaging was neat and delivery was prompt.,2025-10-16
+REV000914,CUST0065,PROD0251,2,Customer support was responsive and helpful.,2025-09-10
+REV000915,CUST0871,PROD0011,4,Worth recommending to friends. Solid value for the price.,2025-09-30
+REV000916,CUST0996,PROD0384,3,Packaging was neat and delivery was prompt.,2024-08-29
+REV000917,CUST0329,PROD0213,1,"Great quality and fast shipping. Exactly as described, very satisfied.",2025-11-10
+REV000918,CUST0040,PROD0411,2,Solid value for the price. Solid value for the price.,2024-06-09
+REV000919,CUST0215,PROD0299,3,Solid value for the price.,2024-07-12
+REV000920,CUST0833,PROD0214,5,Solid value for the price.,2025-11-13
+REV000921,CUST0569,PROD0182,3,Solid value for the price. Customer support was responsive and helpful.,2025-02-13
+REV000922,CUST0839,PROD0119,2,"Exactly as described, very satisfied.",2025-08-22
+REV000923,CUST0328,PROD0104,4,Great quality and fast shipping.,2025-01-20
+REV000924,CUST0128,PROD0428,5,Performs well for daily use. Design looks sleek and modern.,2024-06-15
+REV000925,CUST0564,PROD0257,1,"Packaging was neat and delivery was prompt. Exactly as described, very satisfied.",2025-01-21
+REV000926,CUST0214,PROD0092,4,"Could be better, but works fine. Customer support was responsive and helpful.",2025-07-26
+REV000927,CUST0195,PROD0173,3,Customer support was responsive and helpful. Great quality and fast shipping.,2025-10-16
+REV000928,CUST0213,PROD0099,4,"Could be better, but works fine.",2025-06-10
+REV000929,CUST0898,PROD0450,3,Worth recommending to friends.,2025-07-12
+REV000930,CUST0181,PROD0103,5,"Exceeded expectations, would buy again.",2025-05-08
+REV000931,CUST0141,PROD0233,5,Customer support was responsive and helpful. Solid value for the price.,2025-09-08
+REV000932,CUST0646,PROD0196,1,Packaging was neat and delivery was prompt.,2024-06-08
+REV000933,CUST0023,PROD0347,5,Worth recommending to friends. Worth recommending to friends.,2024-11-04
+REV000934,CUST0547,PROD0222,5,Packaging was neat and delivery was prompt.,2023-06-02
+REV000935,CUST0713,PROD0288,4,Customer support was responsive and helpful. Worth recommending to friends.,2025-09-04
+REV000936,CUST0580,PROD0112,5,"Exactly as described, very satisfied. Worth recommending to friends.",2023-10-08
+REV000937,CUST0298,PROD0288,4,"Exactly as described, very satisfied.",2025-02-14
+REV000938,CUST0987,PROD0338,1,Solid value for the price.,2024-05-06
+REV000939,CUST0371,PROD0173,1,"Performs well for daily use. Could be better, but works fine.",2025-07-06
+REV000940,CUST0921,PROD0473,4,"Could be better, but works fine.",2024-12-02
+REV000941,CUST0901,PROD0243,1,Worth recommending to friends. Customer support was responsive and helpful.,2025-03-08
+REV000942,CUST0986,PROD0223,5,"Packaging was neat and delivery was prompt. Exceeded expectations, would buy again.",2025-07-30
+REV000943,CUST0218,PROD0036,1,"Exactly as described, very satisfied.",2025-01-14
+REV000944,CUST0688,PROD0356,4,"Exceeded expectations, would buy again. Exceeded expectations, would buy again.",2024-10-03
+REV000945,CUST0863,PROD0237,2,"Packaging was neat and delivery was prompt. Exceeded expectations, would buy again.",2025-10-17
+REV000946,CUST0768,PROD0103,1,Packaging was neat and delivery was prompt.,2023-02-21
+REV000947,CUST0068,PROD0340,1,Solid value for the price.,2023-12-14
+REV000948,CUST0588,PROD0213,1,Customer support was responsive and helpful. Worth recommending to friends.,2024-10-20
+REV000949,CUST0194,PROD0170,5,"Exceeded expectations, would buy again. Could be better, but works fine.",2024-05-27
+REV000950,CUST0103,PROD0135,5,Solid value for the price. Solid value for the price.,2025-10-15
+REV000951,CUST0354,PROD0363,5,Customer support was responsive and helpful.,2025-07-16
+REV000952,CUST0993,PROD0390,1,"Exactly as described, very satisfied. Exceeded expectations, would buy again.",2025-11-08
+REV000953,CUST0049,PROD0335,5,"Exactly as described, very satisfied.",2025-11-14
+REV000954,CUST0818,PROD0494,3,Great quality and fast shipping.,2025-07-03
+REV000955,CUST0062,PROD0286,3,"Could be better, but works fine. Design looks sleek and modern.",2023-02-14
+REV000956,CUST0645,PROD0140,2,"Could be better, but works fine. Exceeded expectations, would buy again.",2025-07-21
+REV000957,CUST0074,PROD0456,2,"Exceeded expectations, would buy again.",2024-02-17
+REV000958,CUST0328,PROD0355,3,Worth recommending to friends. Solid value for the price.,2025-11-14
+REV000959,CUST0293,PROD0175,2,Great quality and fast shipping. Solid value for the price.,2025-11-11
+REV000960,CUST0260,PROD0014,5,"Exceeded expectations, would buy again. Exceeded expectations, would buy again.",2024-07-20
+REV000961,CUST0142,PROD0189,2,Performs well for daily use. Solid value for the price.,2025-04-04
+REV000962,CUST0464,PROD0407,4,Great quality and fast shipping. Performs well for daily use.,2024-11-22
+REV000963,CUST0664,PROD0282,1,"Exceeded expectations, would buy again. Customer support was responsive and helpful.",2025-07-03
+REV000964,CUST0400,PROD0063,3,Great quality and fast shipping. Design looks sleek and modern.,2023-12-16
+REV000965,CUST0002,PROD0083,1,Worth recommending to friends. Worth recommending to friends.,2025-04-11
+REV000966,CUST0446,PROD0346,2,"Packaging was neat and delivery was prompt. Exactly as described, very satisfied.",2024-03-03
+REV000967,CUST0481,PROD0175,2,Design looks sleek and modern.,2023-10-11
+REV000968,CUST0687,PROD0433,3,Design looks sleek and modern. Great quality and fast shipping.,2025-02-27
+REV000969,CUST0545,PROD0200,1,"Could be better, but works fine.",2024-01-26
+REV000970,CUST0491,PROD0472,3,"Solid value for the price. Could be better, but works fine.",2025-04-27
+REV000971,CUST0479,PROD0045,4,"Exactly as described, very satisfied.",2025-08-12
+REV000972,CUST0246,PROD0117,1,Solid value for the price.,2025-10-22
+REV000973,CUST0392,PROD0295,4,"Exceeded expectations, would buy again. Exactly as described, very satisfied.",2025-10-13
+REV000974,CUST0196,PROD0474,2,Packaging was neat and delivery was prompt.,2024-04-15
+REV000975,CUST0425,PROD0258,2,"Performs well for daily use. Exceeded expectations, would buy again.",2025-07-18
+REV000976,CUST0162,PROD0073,4,"Could be better, but works fine.",2025-04-19
+REV000977,CUST0310,PROD0453,2,Worth recommending to friends.,2023-07-20
+REV000978,CUST0212,PROD0329,3,"Exactly as described, very satisfied.",2025-11-10
+REV000979,CUST0365,PROD0421,4,"Could be better, but works fine. Customer support was responsive and helpful.",2025-06-15
+REV000980,CUST0443,PROD0255,1,"Exceeded expectations, would buy again.",2023-12-12
+REV000981,CUST0929,PROD0362,2,"Exceeded expectations, would buy again.",2025-09-14
+REV000982,CUST0189,PROD0264,2,"Packaging was neat and delivery was prompt. Exceeded expectations, would buy again.",2024-03-14
+REV000983,CUST0524,PROD0338,3,Design looks sleek and modern. Worth recommending to friends.,2024-09-25
+REV000984,CUST0217,PROD0365,3,Packaging was neat and delivery was prompt. Design looks sleek and modern.,2025-10-31
+REV000985,CUST0323,PROD0282,2,Packaging was neat and delivery was prompt.,2025-09-15
+REV000986,CUST0686,PROD0312,4,"Exceeded expectations, would buy again.",2025-03-07
+REV000987,CUST0444,PROD0148,1,"Exactly as described, very satisfied.",2023-12-26
+REV000988,CUST0042,PROD0080,3,Performs well for daily use.,2024-11-08
+REV000989,CUST0905,PROD0485,4,"Exactly as described, very satisfied.",2024-07-22
+REV000990,CUST0146,PROD0255,1,"Exceeded expectations, would buy again. Exceeded expectations, would buy again.",2024-05-22
+REV000991,CUST0105,PROD0444,1,Solid value for the price.,2025-01-28
+REV000992,CUST0620,PROD0322,4,"Exceeded expectations, would buy again.",2024-08-16
+REV000993,CUST0955,PROD0079,1,"Exceeded expectations, would buy again. Exceeded expectations, would buy again.",2024-01-31
+REV000994,CUST0208,PROD0199,4,Design looks sleek and modern. Customer support was responsive and helpful.,2025-10-03
+REV000995,CUST0491,PROD0338,3,Solid value for the price.,2024-11-14
+REV000996,CUST0527,PROD0210,2,"Could be better, but works fine.",2025-04-17
+REV000997,CUST0136,PROD0250,5,"Performs well for daily use. Exactly as described, very satisfied.",2025-09-21
+REV000998,CUST0850,PROD0232,1,Customer support was responsive and helpful. Design looks sleek and modern.,2024-08-07
+REV000999,CUST0124,PROD0309,5,"Exceeded expectations, would buy again. Exceeded expectations, would buy again.",2025-02-05
+REV001000,CUST0639,PROD0049,5,"Exceeded expectations, would buy again. Packaging was neat and delivery was prompt.",2025-10-11
+REV001001,CUST0433,PROD0487,1,"Could be better, but works fine. Worth recommending to friends.",2024-11-12
+REV001002,CUST0972,PROD0168,2,Customer support was responsive and helpful. Solid value for the price.,2025-04-17
+REV001003,CUST0861,PROD0081,5,"Packaging was neat and delivery was prompt. Exactly as described, very satisfied.",2025-07-12
+REV001004,CUST0315,PROD0399,1,Worth recommending to friends. Customer support was responsive and helpful.,2025-08-15
+REV001005,CUST0072,PROD0345,3,Worth recommending to friends. Solid value for the price.,2025-03-01
+REV001006,CUST0750,PROD0173,4,Great quality and fast shipping. Performs well for daily use.,2025-09-08
+REV001007,CUST0344,PROD0408,1,Great quality and fast shipping.,2025-11-15
+REV001008,CUST0834,PROD0361,2,"Exactly as described, very satisfied.",2024-04-05
+REV001009,CUST0051,PROD0071,4,Solid value for the price. Performs well for daily use.,2024-06-14
+REV001010,CUST0641,PROD0418,3,"Packaging was neat and delivery was prompt. Exactly as described, very satisfied.",2025-08-24
+REV001011,CUST0711,PROD0352,2,Solid value for the price. Great quality and fast shipping.,2025-06-16
+REV001012,CUST0476,PROD0079,2,"Could be better, but works fine.",2024-07-31
+REV001013,CUST0754,PROD0284,2,Worth recommending to friends. Packaging was neat and delivery was prompt.,2024-08-06
+REV001014,CUST0070,PROD0055,1,Worth recommending to friends. Design looks sleek and modern.,2025-05-19
+REV001015,CUST0942,PROD0408,2,Worth recommending to friends.,2025-02-07
+REV001016,CUST0565,PROD0240,4,Solid value for the price.,2024-11-26
+REV001017,CUST0008,PROD0326,5,Solid value for the price.,2025-10-20
+REV001018,CUST0789,PROD0197,4,"Exceeded expectations, would buy again.",2025-07-30
+REV001019,CUST0267,PROD0408,5,Design looks sleek and modern.,2025-01-22
+REV001020,CUST0025,PROD0460,4,"Customer support was responsive and helpful. Exceeded expectations, would buy again.",2025-06-24
+REV001021,CUST0693,PROD0347,5,"Worth recommending to friends. Exactly as described, very satisfied.",2025-11-02
+REV001022,CUST0602,PROD0259,4,Solid value for the price. Performs well for daily use.,2023-09-25
+REV001023,CUST0082,PROD0033,2,Performs well for daily use.,2024-12-04
+REV001024,CUST0945,PROD0332,2,"Exactly as described, very satisfied. Performs well for daily use.",2024-10-03
+REV001025,CUST0119,PROD0387,1,Customer support was responsive and helpful.,2025-09-20
+REV001026,CUST0200,PROD0011,3,"Exceeded expectations, would buy again. Packaging was neat and delivery was prompt.",2025-10-03
+REV001027,CUST0055,PROD0445,3,Solid value for the price.,2024-05-08
+REV001028,CUST0846,PROD0431,5,Performs well for daily use. Great quality and fast shipping.,2025-01-23
+REV001029,CUST0146,PROD0362,5,"Exceeded expectations, would buy again. Exactly as described, very satisfied.",2024-08-23
+REV001030,CUST0816,PROD0402,4,Worth recommending to friends.,2024-04-21
+REV001031,CUST0701,PROD0493,4,"Exceeded expectations, would buy again. Performs well for daily use.",2025-10-27
+REV001032,CUST0759,PROD0270,3,Customer support was responsive and helpful.,2024-07-24
+REV001033,CUST0247,PROD0260,1,Great quality and fast shipping. Packaging was neat and delivery was prompt.,2024-08-05
+REV001034,CUST0495,PROD0365,3,"Could be better, but works fine.",2023-05-29
+REV001035,CUST0950,PROD0082,2,Worth recommending to friends.,2025-03-03
+REV001036,CUST0736,PROD0168,2,"Could be better, but works fine. Exactly as described, very satisfied.",2025-03-06
+REV001037,CUST0822,PROD0221,2,Performs well for daily use.,2025-06-18
+REV001038,CUST0819,PROD0061,4,Customer support was responsive and helpful.,2024-04-09
+REV001039,CUST0513,PROD0141,4,Solid value for the price. Worth recommending to friends.,2025-01-10
+REV001040,CUST0061,PROD0406,1,Worth recommending to friends. Packaging was neat and delivery was prompt.,2024-04-22
+REV001041,CUST0534,PROD0396,3,"Exactly as described, very satisfied. Performs well for daily use.",2025-06-22
+REV001042,CUST0084,PROD0469,1,"Exceeded expectations, would buy again.",2023-09-17
+REV001043,CUST0135,PROD0098,3,Worth recommending to friends. Performs well for daily use.,2025-06-12
+REV001044,CUST0167,PROD0262,5,"Exceeded expectations, would buy again. Performs well for daily use.",2024-03-10
+REV001045,CUST0117,PROD0435,2,Customer support was responsive and helpful.,2024-12-01
+REV001046,CUST0084,PROD0205,4,Customer support was responsive and helpful.,2025-11-07
+REV001047,CUST0464,PROD0049,4,Solid value for the price.,2025-01-21
+REV001048,CUST0918,PROD0325,5,Design looks sleek and modern. Design looks sleek and modern.,2025-05-06
+REV001049,CUST0982,PROD0046,5,"Could be better, but works fine. Performs well for daily use.",2024-03-28
+REV001050,CUST0236,PROD0158,4,Great quality and fast shipping.,2025-11-02
+REV001051,CUST0091,PROD0007,3,Great quality and fast shipping. Performs well for daily use.,2025-07-21
+REV001052,CUST0032,PROD0095,5,"Could be better, but works fine.",2024-11-02
+REV001053,CUST0081,PROD0357,3,Solid value for the price.,2025-09-11
+REV001054,CUST0908,PROD0439,1,"Could be better, but works fine.",2025-09-02
+REV001055,CUST0779,PROD0152,3,Design looks sleek and modern. Worth recommending to friends.,2024-11-01
+REV001056,CUST0304,PROD0076,3,"Exceeded expectations, would buy again. Great quality and fast shipping.",2025-09-15
+REV001057,CUST0779,PROD0011,1,Customer support was responsive and helpful. Worth recommending to friends.,2025-06-03
+REV001058,CUST0232,PROD0127,3,Great quality and fast shipping.,2025-04-29
+REV001059,CUST0634,PROD0187,1,"Could be better, but works fine. Could be better, but works fine.",2025-04-04
+REV001060,CUST0027,PROD0227,4,Design looks sleek and modern.,2025-03-15
+REV001061,CUST0720,PROD0477,1,Performs well for daily use. Customer support was responsive and helpful.,2024-11-09
+REV001062,CUST0319,PROD0408,5,Great quality and fast shipping. Performs well for daily use.,2025-06-02
+REV001063,CUST0501,PROD0065,5,"Exactly as described, very satisfied. Performs well for daily use.",2025-01-11
+REV001064,CUST0399,PROD0294,4,"Could be better, but works fine. Exceeded expectations, would buy again.",2025-09-18
+REV001065,CUST0919,PROD0132,1,Design looks sleek and modern.,2025-06-04
+REV001066,CUST0947,PROD0159,4,"Exactly as described, very satisfied. Worth recommending to friends.",2025-03-23
+REV001067,CUST0420,PROD0437,2,Solid value for the price.,2025-11-10
+REV001068,CUST0996,PROD0299,1,"Exceeded expectations, would buy again. Exceeded expectations, would buy again.",2024-06-25
+REV001069,CUST0975,PROD0057,4,"Exactly as described, very satisfied. Great quality and fast shipping.",2024-06-20
+REV001070,CUST0065,PROD0225,1,Customer support was responsive and helpful. Performs well for daily use.,2025-09-14
+REV001071,CUST0944,PROD0193,2,"Exactly as described, very satisfied. Packaging was neat and delivery was prompt.",2025-06-15
+REV001072,CUST0806,PROD0285,5,Performs well for daily use. Great quality and fast shipping.,2024-02-02
+REV001073,CUST0827,PROD0412,3,"Packaging was neat and delivery was prompt. Exactly as described, very satisfied.",2025-09-11
+REV001074,CUST0847,PROD0459,2,Customer support was responsive and helpful. Customer support was responsive and helpful.,2025-10-21
+REV001075,CUST0878,PROD0465,3,Packaging was neat and delivery was prompt.,2024-02-13
+REV001076,CUST0430,PROD0235,1,"Exactly as described, very satisfied. Exactly as described, very satisfied.",2025-07-15
+REV001077,CUST0144,PROD0020,4,Performs well for daily use. Great quality and fast shipping.,2023-11-22
+REV001078,CUST0710,PROD0173,5,Packaging was neat and delivery was prompt. Design looks sleek and modern.,2025-11-03
+REV001079,CUST0647,PROD0302,2,Solid value for the price.,2025-09-01
+REV001080,CUST0893,PROD0174,2,Customer support was responsive and helpful.,2025-07-22
+REV001081,CUST0029,PROD0365,2,Worth recommending to friends. Performs well for daily use.,2024-10-14
+REV001082,CUST0662,PROD0133,5,Customer support was responsive and helpful.,2025-02-09
+REV001083,CUST0442,PROD0345,5,"Exceeded expectations, would buy again.",2025-09-11
+REV001084,CUST0977,PROD0075,2,Packaging was neat and delivery was prompt.,2025-08-20
+REV001085,CUST0847,PROD0445,1,"Exactly as described, very satisfied. Could be better, but works fine.",2025-11-08
+REV001086,CUST0923,PROD0299,5,"Great quality and fast shipping. Exceeded expectations, would buy again.",2024-11-03
+REV001087,CUST0008,PROD0025,2,Packaging was neat and delivery was prompt. Worth recommending to friends.,2025-03-04
+REV001088,CUST0678,PROD0427,1,Great quality and fast shipping. Customer support was responsive and helpful.,2024-04-18
+REV001089,CUST0341,PROD0377,1,Design looks sleek and modern. Great quality and fast shipping.,2025-08-11
+REV001090,CUST0689,PROD0379,5,Packaging was neat and delivery was prompt. Solid value for the price.,2025-05-19
+REV001091,CUST0699,PROD0470,4,Customer support was responsive and helpful.,2025-06-25
+REV001092,CUST0620,PROD0440,1,"Exactly as described, very satisfied. Could be better, but works fine.",2025-09-24
+REV001093,CUST0787,PROD0268,4,Performs well for daily use.,2025-02-27
+REV001094,CUST0137,PROD0210,5,Customer support was responsive and helpful. Customer support was responsive and helpful.,2024-07-22
+REV001095,CUST0977,PROD0228,4,Design looks sleek and modern.,2024-06-07
+REV001096,CUST0613,PROD0211,5,Customer support was responsive and helpful. Packaging was neat and delivery was prompt.,2024-07-26
+REV001097,CUST0876,PROD0140,5,Design looks sleek and modern. Performs well for daily use.,2025-08-23
+REV001098,CUST0747,PROD0046,3,"Exceeded expectations, would buy again.",2024-07-08
+REV001099,CUST0168,PROD0408,4,Great quality and fast shipping.,2025-08-29
+REV001100,CUST0812,PROD0274,4,Great quality and fast shipping.,2025-08-22
+REV001101,CUST0167,PROD0136,3,Performs well for daily use. Performs well for daily use.,2025-08-24
+REV001102,CUST0546,PROD0338,4,Worth recommending to friends. Great quality and fast shipping.,2024-07-26
+REV001103,CUST0104,PROD0116,5,"Could be better, but works fine. Great quality and fast shipping.",2023-08-26
+REV001104,CUST0449,PROD0472,3,"Exceeded expectations, would buy again. Great quality and fast shipping.",2025-09-29
+REV001105,CUST0104,PROD0124,3,"Performs well for daily use. Could be better, but works fine.",2025-09-05
+REV001106,CUST0566,PROD0455,2,"Exceeded expectations, would buy again.",2025-09-13
+REV001107,CUST0400,PROD0091,3,"Customer support was responsive and helpful. Could be better, but works fine.",2025-09-22
+REV001108,CUST0815,PROD0184,4,Customer support was responsive and helpful. Design looks sleek and modern.,2024-07-28
+REV001109,CUST0938,PROD0117,2,Worth recommending to friends.,2023-12-19
+REV001110,CUST0314,PROD0164,3,Performs well for daily use.,2024-03-13
+REV001111,CUST0925,PROD0128,2,Worth recommending to friends.,2024-08-06
+REV001112,CUST0982,PROD0308,4,"Exactly as described, very satisfied.",2025-08-06
+REV001113,CUST0822,PROD0368,2,Worth recommending to friends. Worth recommending to friends.,2025-02-06
+REV001114,CUST0636,PROD0039,5,"Performs well for daily use. Exceeded expectations, would buy again.",2025-11-14
+REV001115,CUST0407,PROD0229,4,Great quality and fast shipping. Packaging was neat and delivery was prompt.,2023-06-06
+REV001116,CUST0121,PROD0048,1,Customer support was responsive and helpful. Solid value for the price.,2024-05-04
+REV001117,CUST0327,PROD0248,4,Great quality and fast shipping. Worth recommending to friends.,2025-04-27
+REV001118,CUST0035,PROD0073,5,Design looks sleek and modern. Worth recommending to friends.,2023-07-05
+REV001119,CUST0998,PROD0360,3,"Great quality and fast shipping. Exceeded expectations, would buy again.",2025-01-24
+REV001120,CUST0305,PROD0141,1,Customer support was responsive and helpful. Great quality and fast shipping.,2024-05-26
+REV001121,CUST0968,PROD0465,3,Solid value for the price.,2025-10-23
+REV001122,CUST0445,PROD0080,2,"Exactly as described, very satisfied.",2024-09-12
+REV001123,CUST0554,PROD0291,2,Great quality and fast shipping.,2025-05-20
+REV001124,CUST0471,PROD0015,1,Design looks sleek and modern. Great quality and fast shipping.,2025-09-04
+REV001125,CUST0990,PROD0483,4,"Could be better, but works fine.",2025-11-13
+REV001126,CUST0750,PROD0143,5,Solid value for the price.,2025-09-27
+REV001127,CUST0477,PROD0457,4,Design looks sleek and modern.,2024-11-29
+REV001128,CUST0947,PROD0139,4,Packaging was neat and delivery was prompt.,2025-01-07
+REV001129,CUST0191,PROD0142,1,Performs well for daily use.,2025-11-06
+REV001130,CUST0429,PROD0333,5,Performs well for daily use. Design looks sleek and modern.,2025-09-08
+REV001131,CUST0452,PROD0184,4,"Exceeded expectations, would buy again.",2025-11-07
+REV001132,CUST0353,PROD0272,3,Performs well for daily use.,2025-10-15
+REV001133,CUST0842,PROD0154,3,Solid value for the price.,2025-03-11
+REV001134,CUST0460,PROD0291,2,Performs well for daily use. Worth recommending to friends.,2025-10-04
+REV001135,CUST0685,PROD0287,3,Packaging was neat and delivery was prompt.,2024-03-31
+REV001136,CUST0684,PROD0267,4,"Exactly as described, very satisfied.",2024-09-02
+REV001137,CUST0479,PROD0247,5,"Exceeded expectations, would buy again. Exactly as described, very satisfied.",2025-09-14
+REV001138,CUST0281,PROD0146,5,Design looks sleek and modern.,2025-04-29
+REV001139,CUST0964,PROD0209,2,"Exactly as described, very satisfied. Great quality and fast shipping.",2025-05-14
+REV001140,CUST0198,PROD0035,5,Solid value for the price.,2025-10-14
+REV001141,CUST0895,PROD0292,4,Performs well for daily use. Performs well for daily use.,2025-04-19
+REV001142,CUST0686,PROD0196,4,Solid value for the price. Packaging was neat and delivery was prompt.,2025-08-24
+REV001143,CUST0703,PROD0360,1,"Design looks sleek and modern. Exceeded expectations, would buy again.",2025-08-12
+REV001144,CUST0414,PROD0090,2,"Could be better, but works fine.",2024-05-01
+REV001145,CUST0417,PROD0170,1,Packaging was neat and delivery was prompt. Packaging was neat and delivery was prompt.,2025-09-21
+REV001146,CUST0239,PROD0044,2,"Exactly as described, very satisfied. Could be better, but works fine.",2025-08-27
+REV001147,CUST0730,PROD0267,2,Design looks sleek and modern. Performs well for daily use.,2025-10-07
+REV001148,CUST0767,PROD0426,4,Customer support was responsive and helpful.,2025-06-06
+REV001149,CUST0111,PROD0472,3,"Great quality and fast shipping. Exactly as described, very satisfied.",2025-03-28
+REV001150,CUST0507,PROD0008,3,Worth recommending to friends.,2025-10-22
+REV001151,CUST0038,PROD0055,3,Solid value for the price.,2025-01-08
+REV001152,CUST0080,PROD0378,2,Packaging was neat and delivery was prompt.,2025-02-06
+REV001153,CUST0705,PROD0337,5,Performs well for daily use.,2025-01-03
+REV001154,CUST0813,PROD0496,2,"Exactly as described, very satisfied.",2025-09-16
+REV001155,CUST0245,PROD0072,1,Solid value for the price. Design looks sleek and modern.,2025-11-08
+REV001156,CUST0734,PROD0064,1,"Exactly as described, very satisfied. Great quality and fast shipping.",2025-05-04
+REV001157,CUST0147,PROD0043,3,Great quality and fast shipping.,2024-12-28
+REV001158,CUST0784,PROD0500,5,Packaging was neat and delivery was prompt. Packaging was neat and delivery was prompt.,2024-09-23
+REV001159,CUST0369,PROD0229,4,"Could be better, but works fine.",2024-03-20
+REV001160,CUST0185,PROD0118,5,"Solid value for the price. Exactly as described, very satisfied.",2023-08-29
+REV001161,CUST0563,PROD0406,2,"Worth recommending to friends. Exceeded expectations, would buy again.",2024-08-22
+REV001162,CUST0639,PROD0265,2,Performs well for daily use. Performs well for daily use.,2025-10-12
+REV001163,CUST0279,PROD0200,5,"Could be better, but works fine.",2025-03-15
+REV001164,CUST0801,PROD0233,3,Packaging was neat and delivery was prompt.,2024-07-11
+REV001165,CUST0486,PROD0055,2,Solid value for the price.,2025-07-13
+REV001166,CUST0307,PROD0201,5,Packaging was neat and delivery was prompt. Worth recommending to friends.,2025-07-06
+REV001167,CUST0744,PROD0015,5,Customer support was responsive and helpful. Great quality and fast shipping.,2025-05-31
+REV001168,CUST0588,PROD0153,4,Customer support was responsive and helpful.,2024-01-22
+REV001169,CUST0865,PROD0218,3,Performs well for daily use. Worth recommending to friends.,2025-02-25
+REV001170,CUST0605,PROD0284,4,"Exceeded expectations, would buy again. Customer support was responsive and helpful.",2023-12-30
+REV001171,CUST0930,PROD0491,2,Performs well for daily use. Solid value for the price.,2023-10-07
+REV001172,CUST0704,PROD0476,1,"Exceeded expectations, would buy again. Worth recommending to friends.",2024-11-05
+REV001173,CUST0848,PROD0023,5,"Exactly as described, very satisfied.",2025-08-20
+REV001174,CUST0039,PROD0094,1,"Exactly as described, very satisfied. Performs well for daily use.",2024-12-21
+REV001175,CUST0363,PROD0041,2,"Exceeded expectations, would buy again.",2025-02-01
+REV001176,CUST0298,PROD0431,1,Solid value for the price. Design looks sleek and modern.,2025-06-12
+REV001177,CUST0009,PROD0001,5,Design looks sleek and modern.,2025-05-17
+REV001178,CUST0630,PROD0028,1,Solid value for the price. Customer support was responsive and helpful.,2024-01-18
+REV001179,CUST0028,PROD0244,2,"Performs well for daily use. Could be better, but works fine.",2024-09-11
+REV001180,CUST0165,PROD0219,4,Performs well for daily use.,2025-10-30
+REV001181,CUST0279,PROD0326,2,"Could be better, but works fine.",2024-08-02
+REV001182,CUST0238,PROD0279,3,Design looks sleek and modern. Design looks sleek and modern.,2025-06-02
+REV001183,CUST0242,PROD0029,3,Performs well for daily use.,2025-08-19
+REV001184,CUST0636,PROD0217,3,Worth recommending to friends.,2025-09-06
+REV001185,CUST0153,PROD0071,3,"Solid value for the price. Exactly as described, very satisfied.",2024-05-01
+REV001186,CUST0153,PROD0183,3,Worth recommending to friends. Worth recommending to friends.,2025-02-28
+REV001187,CUST0173,PROD0353,2,Performs well for daily use.,2024-01-18
+REV001188,CUST0114,PROD0066,3,Customer support was responsive and helpful.,2025-07-24
+REV001189,CUST0060,PROD0235,4,"Solid value for the price. Exceeded expectations, would buy again.",2025-08-04
+REV001190,CUST0260,PROD0460,3,Packaging was neat and delivery was prompt. Design looks sleek and modern.,2025-02-27
+REV001191,CUST0072,PROD0053,2,Packaging was neat and delivery was prompt. Customer support was responsive and helpful.,2025-10-17
+REV001192,CUST0820,PROD0270,4,Great quality and fast shipping.,2024-03-23
+REV001193,CUST0162,PROD0199,3,Customer support was responsive and helpful. Worth recommending to friends.,2024-05-07
+REV001194,CUST0969,PROD0144,4,Performs well for daily use.,2024-07-25
+REV001195,CUST0102,PROD0414,1,Great quality and fast shipping.,2025-08-26
+REV001196,CUST0355,PROD0285,3,Solid value for the price.,2025-11-14
+REV001197,CUST0698,PROD0096,4,Solid value for the price.,2025-02-25
+REV001198,CUST0073,PROD0311,2,Solid value for the price.,2025-08-21
+REV001199,CUST0007,PROD0089,2,Performs well for daily use. Performs well for daily use.,2025-05-03
+REV001200,CUST0032,PROD0251,2,"Exceeded expectations, would buy again. Design looks sleek and modern.",2025-08-06
+REV001201,CUST0043,PROD0194,5,Worth recommending to friends. Great quality and fast shipping.,2025-08-31
+REV001202,CUST0746,PROD0376,1,"Exceeded expectations, would buy again.",2025-06-09
+REV001203,CUST0678,PROD0365,2,Solid value for the price.,2024-12-19
+REV001204,CUST0342,PROD0404,1,"Exactly as described, very satisfied. Performs well for daily use.",2023-10-12
+REV001205,CUST0483,PROD0003,1,Great quality and fast shipping. Solid value for the price.,2025-11-12
+REV001206,CUST0184,PROD0066,1,Solid value for the price. Great quality and fast shipping.,2025-07-04
+REV001207,CUST0555,PROD0301,2,Customer support was responsive and helpful. Great quality and fast shipping.,2025-09-16
+REV001208,CUST0542,PROD0293,5,Customer support was responsive and helpful.,2023-07-02
+REV001209,CUST0870,PROD0229,1,"Exactly as described, very satisfied.",2025-09-20
+REV001210,CUST0885,PROD0275,2,Packaging was neat and delivery was prompt. Worth recommending to friends.,2024-11-08
+REV001211,CUST0739,PROD0052,1,Worth recommending to friends.,2025-05-21
+REV001212,CUST0402,PROD0215,3,Performs well for daily use. Performs well for daily use.,2024-06-21
+REV001213,CUST0374,PROD0237,4,"Design looks sleek and modern. Could be better, but works fine.",2025-10-08
+REV001214,CUST0125,PROD0218,1,Great quality and fast shipping.,2024-07-21
+REV001215,CUST0313,PROD0461,3,"Could be better, but works fine.",2025-06-25
+REV001216,CUST0475,PROD0402,1,"Solid value for the price. Exceeded expectations, would buy again.",2025-08-29
+REV001217,CUST0937,PROD0046,4,Packaging was neat and delivery was prompt.,2025-11-05
+REV001218,CUST0307,PROD0196,5,Design looks sleek and modern.,2025-03-16
+REV001219,CUST0651,PROD0478,3,"Exactly as described, very satisfied.",2025-05-22
+REV001220,CUST0732,PROD0259,3,Great quality and fast shipping. Great quality and fast shipping.,2025-02-04
+REV001221,CUST0857,PROD0358,1,"Exceeded expectations, would buy again.",2025-08-26
+REV001222,CUST0523,PROD0139,4,Design looks sleek and modern.,2025-04-11
+REV001223,CUST0832,PROD0092,2,Packaging was neat and delivery was prompt. Performs well for daily use.,2025-05-31
+REV001224,CUST0707,PROD0115,2,Solid value for the price. Solid value for the price.,2025-09-19
+REV001225,CUST0892,PROD0108,2,Great quality and fast shipping.,2023-12-10
+REV001226,CUST0283,PROD0061,4,Packaging was neat and delivery was prompt.,2025-04-05
+REV001227,CUST0432,PROD0418,4,Great quality and fast shipping.,2024-01-02
+REV001228,CUST0909,PROD0180,5,Performs well for daily use. Solid value for the price.,2023-11-22
+REV001229,CUST0660,PROD0375,3,"Could be better, but works fine. Could be better, but works fine.",2025-11-03
+REV001230,CUST0981,PROD0155,5,Great quality and fast shipping.,2025-07-29
+REV001231,CUST0994,PROD0302,4,Packaging was neat and delivery was prompt. Packaging was neat and delivery was prompt.,2025-10-27
+REV001232,CUST0649,PROD0180,5,Great quality and fast shipping. Packaging was neat and delivery was prompt.,2025-11-07
+REV001233,CUST0511,PROD0396,3,"Exactly as described, very satisfied. Could be better, but works fine.",2025-03-31
+REV001234,CUST0113,PROD0261,2,"Could be better, but works fine.",2025-11-08
+REV001235,CUST0682,PROD0380,5,"Exceeded expectations, would buy again.",2025-09-21
+REV001236,CUST0956,PROD0327,3,"Could be better, but works fine. Exactly as described, very satisfied.",2025-09-17
+REV001237,CUST0251,PROD0260,3,"Exactly as described, very satisfied. Exceeded expectations, would buy again.",2025-11-12
+REV001238,CUST0182,PROD0316,2,"Exceeded expectations, would buy again. Design looks sleek and modern.",2024-10-24
+REV001239,CUST0048,PROD0034,4,"Could be better, but works fine. Design looks sleek and modern.",2025-08-24
+REV001240,CUST0677,PROD0020,1,Packaging was neat and delivery was prompt.,2025-08-18
+REV001241,CUST0046,PROD0178,3,Design looks sleek and modern.,2025-10-08
+REV001242,CUST0485,PROD0296,2,Great quality and fast shipping. Customer support was responsive and helpful.,2024-04-10
+REV001243,CUST0169,PROD0332,4,Customer support was responsive and helpful. Worth recommending to friends.,2025-09-25
+REV001244,CUST0621,PROD0361,5,Great quality and fast shipping.,2025-10-27
+REV001245,CUST0518,PROD0223,5,Worth recommending to friends. Customer support was responsive and helpful.,2024-10-16
+REV001246,CUST0413,PROD0443,1,Solid value for the price. Solid value for the price.,2025-07-24
+REV001247,CUST0885,PROD0045,1,Performs well for daily use.,2025-06-19
+REV001248,CUST0225,PROD0185,5,Worth recommending to friends.,2025-04-27
+REV001249,CUST0229,PROD0102,4,"Exceeded expectations, would buy again. Solid value for the price.",2024-01-11
+REV001250,CUST0514,PROD0323,5,"Exactly as described, very satisfied. Customer support was responsive and helpful.",2024-06-09
+REV001251,CUST0123,PROD0338,4,"Customer support was responsive and helpful. Could be better, but works fine.",2025-05-07
+REV001252,CUST0257,PROD0462,3,"Worth recommending to friends. Exceeded expectations, would buy again.",2025-08-28
+REV001253,CUST0684,PROD0351,2,Customer support was responsive and helpful. Worth recommending to friends.,2024-07-27
+REV001254,CUST0913,PROD0390,5,"Packaging was neat and delivery was prompt. Could be better, but works fine.",2025-03-03
+REV001255,CUST0056,PROD0006,2,Great quality and fast shipping. Performs well for daily use.,2024-11-06
+REV001256,CUST0796,PROD0236,3,"Could be better, but works fine.",2024-07-15
+REV001257,CUST0297,PROD0316,1,"Performs well for daily use. Could be better, but works fine.",2025-07-06
+REV001258,CUST0298,PROD0286,5,Worth recommending to friends. Solid value for the price.,2025-01-11
+REV001259,CUST0452,PROD0372,2,"Performs well for daily use. Exceeded expectations, would buy again.",2025-04-08
+REV001260,CUST0049,PROD0255,5,Performs well for daily use.,2025-07-26
+REV001261,CUST0571,PROD0046,4,"Exactly as described, very satisfied. Design looks sleek and modern.",2025-06-01
+REV001262,CUST0463,PROD0341,1,"Could be better, but works fine.",2024-04-02
+REV001263,CUST0179,PROD0028,4,"Exactly as described, very satisfied.",2024-12-13
+REV001264,CUST0328,PROD0233,3,Worth recommending to friends.,2025-01-20
+REV001265,CUST0279,PROD0328,5,Great quality and fast shipping.,2024-06-26
+REV001266,CUST0016,PROD0449,1,Great quality and fast shipping. Solid value for the price.,2023-10-19
+REV001267,CUST0739,PROD0061,3,Great quality and fast shipping.,2025-07-22
+REV001268,CUST0009,PROD0041,1,Worth recommending to friends.,2024-10-20
+REV001269,CUST0364,PROD0339,5,Worth recommending to friends.,2025-10-25
+REV001270,CUST0787,PROD0252,2,"Could be better, but works fine. Customer support was responsive and helpful.",2025-02-27
+REV001271,CUST0974,PROD0148,3,"Performs well for daily use. Exceeded expectations, would buy again.",2025-02-12
+REV001272,CUST0437,PROD0288,5,"Performs well for daily use. Could be better, but works fine.",2023-06-21
+REV001273,CUST0212,PROD0467,4,Design looks sleek and modern.,2025-08-09
+REV001274,CUST0906,PROD0023,5,Performs well for daily use.,2024-07-01
+REV001275,CUST0705,PROD0061,5,"Great quality and fast shipping. Could be better, but works fine.",2024-07-07
+REV001276,CUST0229,PROD0483,5,Packaging was neat and delivery was prompt.,2023-08-28
+REV001277,CUST0581,PROD0241,5,"Customer support was responsive and helpful. Exactly as described, very satisfied.",2025-06-05
+REV001278,CUST0139,PROD0194,4,Worth recommending to friends.,2025-07-24
+REV001279,CUST0748,PROD0434,5,Solid value for the price. Design looks sleek and modern.,2025-11-09
+REV001280,CUST0891,PROD0232,1,Customer support was responsive and helpful. Customer support was responsive and helpful.,2025-01-06
+REV001281,CUST0364,PROD0234,3,Packaging was neat and delivery was prompt. Design looks sleek and modern.,2025-09-08
+REV001282,CUST0453,PROD0340,3,Design looks sleek and modern.,2025-05-12
+REV001283,CUST0220,PROD0355,5,Design looks sleek and modern.,2024-06-18
+REV001284,CUST0750,PROD0418,4,"Could be better, but works fine. Could be better, but works fine.",2025-09-06
+REV001285,CUST0800,PROD0244,2,"Could be better, but works fine.",2025-02-06
+REV001286,CUST0791,PROD0145,1,Customer support was responsive and helpful.,2025-08-27
+REV001287,CUST0513,PROD0208,3,Design looks sleek and modern.,2025-07-04
+REV001288,CUST0839,PROD0279,3,Great quality and fast shipping. Packaging was neat and delivery was prompt.,2025-06-05
+REV001289,CUST0160,PROD0042,4,"Exactly as described, very satisfied.",2024-04-04
+REV001290,CUST0004,PROD0327,3,Performs well for daily use. Performs well for daily use.,2025-11-04
+REV001291,CUST0538,PROD0455,1,Worth recommending to friends. Packaging was neat and delivery was prompt.,2024-07-07
+REV001292,CUST0342,PROD0398,4,"Could be better, but works fine.",2024-05-31
+REV001293,CUST0536,PROD0276,2,Design looks sleek and modern. Worth recommending to friends.,2024-12-17
+REV001294,CUST0744,PROD0036,5,Solid value for the price.,2025-05-18
+REV001295,CUST0679,PROD0333,1,"Could be better, but works fine. Exceeded expectations, would buy again.",2024-11-26
+REV001296,CUST0640,PROD0041,5,Design looks sleek and modern.,2025-09-30
+REV001297,CUST0560,PROD0498,3,Design looks sleek and modern.,2025-09-07
+REV001298,CUST0721,PROD0226,2,Performs well for daily use. Worth recommending to friends.,2025-09-19
+REV001299,CUST0387,PROD0123,3,Packaging was neat and delivery was prompt. Great quality and fast shipping.,2025-10-25
+REV001300,CUST0994,PROD0316,3,Solid value for the price. Customer support was responsive and helpful.,2025-10-20
+REV001301,CUST0988,PROD0234,2,Performs well for daily use. Solid value for the price.,2024-07-13
+REV001302,CUST0574,PROD0341,4,"Could be better, but works fine.",2023-11-30
+REV001303,CUST0104,PROD0191,4,Great quality and fast shipping.,2024-07-10
+REV001304,CUST0887,PROD0318,1,"Exactly as described, very satisfied.",2024-11-01
+REV001305,CUST0008,PROD0138,3,Worth recommending to friends. Solid value for the price.,2025-10-21
+REV001306,CUST0734,PROD0456,1,Performs well for daily use. Performs well for daily use.,2025-09-14
+REV001307,CUST0957,PROD0343,1,"Exactly as described, very satisfied.",2025-06-21
+REV001308,CUST0569,PROD0299,4,Great quality and fast shipping.,2025-01-10
+REV001309,CUST0320,PROD0198,1,Design looks sleek and modern.,2025-07-24
+REV001310,CUST0093,PROD0481,4,"Exactly as described, very satisfied.",2025-08-24
+REV001311,CUST0856,PROD0484,3,Packaging was neat and delivery was prompt.,2025-04-12
+REV001312,CUST0188,PROD0491,2,Packaging was neat and delivery was prompt.,2025-11-09
+REV001313,CUST0077,PROD0213,3,Customer support was responsive and helpful.,2024-06-22
+REV001314,CUST0025,PROD0354,2,"Could be better, but works fine. Exceeded expectations, would buy again.",2025-08-22
+REV001315,CUST0522,PROD0205,3,"Design looks sleek and modern. Exceeded expectations, would buy again.",2025-01-16
+REV001316,CUST0214,PROD0167,2,Great quality and fast shipping.,2025-08-06
+REV001317,CUST0581,PROD0045,4,Customer support was responsive and helpful.,2025-01-18
+REV001318,CUST0021,PROD0414,4,Worth recommending to friends.,2025-08-22
+REV001319,CUST0828,PROD0321,4,"Exactly as described, very satisfied. Could be better, but works fine.",2024-09-06
+REV001320,CUST0272,PROD0034,3,"Exceeded expectations, would buy again. Exceeded expectations, would buy again.",2025-11-08
+REV001321,CUST0561,PROD0480,4,"Exactly as described, very satisfied. Packaging was neat and delivery was prompt.",2025-01-07
+REV001322,CUST0222,PROD0178,1,"Exceeded expectations, would buy again.",2024-09-07
+REV001323,CUST0360,PROD0377,1,Great quality and fast shipping. Customer support was responsive and helpful.,2025-07-10
+REV001324,CUST0961,PROD0107,5,"Exceeded expectations, would buy again. Customer support was responsive and helpful.",2024-09-13
+REV001325,CUST0373,PROD0051,2,"Exactly as described, very satisfied.",2024-09-28
+REV001326,CUST0307,PROD0317,5,"Customer support was responsive and helpful. Exceeded expectations, would buy again.",2024-05-01
+REV001327,CUST0771,PROD0121,5,Great quality and fast shipping. Performs well for daily use.,2024-05-18
+REV001328,CUST0101,PROD0295,2,"Great quality and fast shipping. Exactly as described, very satisfied.",2025-07-05
+REV001329,CUST0393,PROD0440,2,Solid value for the price. Customer support was responsive and helpful.,2025-07-31
+REV001330,CUST0131,PROD0163,5,Performs well for daily use.,2024-11-06
+REV001331,CUST0502,PROD0383,1,Solid value for the price. Worth recommending to friends.,2024-10-13
+REV001332,CUST0762,PROD0056,2,Great quality and fast shipping. Customer support was responsive and helpful.,2025-03-21
+REV001333,CUST0178,PROD0446,2,"Exactly as described, very satisfied. Worth recommending to friends.",2025-08-14
+REV001334,CUST0175,PROD0138,3,Design looks sleek and modern. Design looks sleek and modern.,2024-08-12
+REV001335,CUST0461,PROD0205,1,Customer support was responsive and helpful.,2025-11-12
+REV001336,CUST0636,PROD0415,1,Solid value for the price. Solid value for the price.,2025-07-05
+REV001337,CUST0243,PROD0117,3,"Could be better, but works fine. Packaging was neat and delivery was prompt.",2024-10-15
+REV001338,CUST0212,PROD0043,3,Customer support was responsive and helpful.,2025-07-19
+REV001339,CUST0773,PROD0279,4,"Exceeded expectations, would buy again. Great quality and fast shipping.",2025-10-20
+REV001340,CUST0790,PROD0140,1,"Exactly as described, very satisfied.",2025-11-01
+REV001341,CUST0458,PROD0341,4,Performs well for daily use.,2024-08-16
+REV001342,CUST0683,PROD0313,5,"Performs well for daily use. Exceeded expectations, would buy again.",2025-07-28
+REV001343,CUST0293,PROD0198,5,Customer support was responsive and helpful.,2025-03-31
+REV001344,CUST0134,PROD0307,4,Performs well for daily use.,2025-04-05
+REV001345,CUST0658,PROD0146,4,Solid value for the price.,2025-06-12
+REV001346,CUST0143,PROD0491,2,Customer support was responsive and helpful.,2024-08-21
+REV001347,CUST0892,PROD0285,2,"Exactly as described, very satisfied.",2024-04-16
+REV001348,CUST0258,PROD0054,3,Performs well for daily use. Performs well for daily use.,2025-09-20
+REV001349,CUST0287,PROD0245,3,"Exceeded expectations, would buy again.",2025-10-07
+REV001350,CUST0290,PROD0357,1,"Exceeded expectations, would buy again.",2024-07-21
+REV001351,CUST0276,PROD0040,1,Worth recommending to friends.,2025-06-18
+REV001352,CUST0750,PROD0018,4,"Solid value for the price. Could be better, but works fine.",2025-10-19
+REV001353,CUST0181,PROD0297,2,"Exceeded expectations, would buy again.",2025-09-21
+REV001354,CUST0276,PROD0340,5,Packaging was neat and delivery was prompt.,2025-04-21
+REV001355,CUST0974,PROD0301,3,Performs well for daily use. Worth recommending to friends.,2024-10-16
+REV001356,CUST0461,PROD0248,3,"Solid value for the price. Exactly as described, very satisfied.",2025-07-28
+REV001357,CUST0762,PROD0165,4,Customer support was responsive and helpful.,2023-11-13
+REV001358,CUST0811,PROD0366,1,Solid value for the price.,2025-11-01
+REV001359,CUST0308,PROD0100,4,"Exceeded expectations, would buy again. Exceeded expectations, would buy again.",2024-05-30
+REV001360,CUST0562,PROD0475,4,Performs well for daily use.,2025-08-16
+REV001361,CUST0990,PROD0067,4,"Solid value for the price. Could be better, but works fine.",2025-11-13
+REV001362,CUST0006,PROD0166,4,Great quality and fast shipping. Performs well for daily use.,2025-07-20
+REV001363,CUST0876,PROD0025,5,Design looks sleek and modern. Great quality and fast shipping.,2025-04-27
+REV001364,CUST0609,PROD0257,5,Great quality and fast shipping. Solid value for the price.,2025-08-01
+REV001365,CUST0365,PROD0091,1,Worth recommending to friends.,2024-07-26
+REV001366,CUST0148,PROD0101,3,"Design looks sleek and modern. Could be better, but works fine.",2025-10-12
+REV001367,CUST0051,PROD0374,2,Solid value for the price. Worth recommending to friends.,2025-03-25
+REV001368,CUST0012,PROD0086,3,Great quality and fast shipping. Solid value for the price.,2025-06-26
+REV001369,CUST0174,PROD0246,5,Design looks sleek and modern. Worth recommending to friends.,2023-10-16
+REV001370,CUST0849,PROD0263,5,"Worth recommending to friends. Exceeded expectations, would buy again.",2024-09-25
+REV001371,CUST0951,PROD0109,2,"Could be better, but works fine.",2025-09-19
+REV001372,CUST0175,PROD0154,1,Design looks sleek and modern.,2025-10-31
+REV001373,CUST0033,PROD0007,2,"Exactly as described, very satisfied.",2025-08-18
+REV001374,CUST0806,PROD0178,1,Packaging was neat and delivery was prompt.,2024-07-20
+REV001375,CUST0391,PROD0007,5,Worth recommending to friends.,2025-09-06
+REV001376,CUST0590,PROD0083,1,Packaging was neat and delivery was prompt.,2024-10-18
+REV001377,CUST0192,PROD0072,5,Great quality and fast shipping.,2025-03-02
+REV001378,CUST0587,PROD0299,5,Worth recommending to friends.,2025-10-21
+REV001379,CUST0113,PROD0053,4,"Worth recommending to friends. Could be better, but works fine.",2025-09-13
+REV001380,CUST0416,PROD0152,5,Design looks sleek and modern.,2025-07-20
+REV001381,CUST0353,PROD0315,1,Packaging was neat and delivery was prompt. Customer support was responsive and helpful.,2024-03-10
+REV001382,CUST0519,PROD0143,5,"Could be better, but works fine. Worth recommending to friends.",2024-10-21
+REV001383,CUST0954,PROD0351,4,Design looks sleek and modern.,2025-06-26
+REV001384,CUST0320,PROD0482,2,Packaging was neat and delivery was prompt. Worth recommending to friends.,2025-11-02
+REV001385,CUST0778,PROD0460,3,"Exactly as described, very satisfied. Exceeded expectations, would buy again.",2025-09-01
+REV001386,CUST0450,PROD0344,4,Design looks sleek and modern. Worth recommending to friends.,2025-09-27
+REV001387,CUST0832,PROD0043,1,"Could be better, but works fine.",2025-06-27
+REV001388,CUST0835,PROD0115,3,"Exactly as described, very satisfied. Design looks sleek and modern.",2025-05-14
+REV001389,CUST0184,PROD0104,3,"Exactly as described, very satisfied.",2025-01-07
+REV001390,CUST0546,PROD0493,5,Customer support was responsive and helpful.,2025-02-20
+REV001391,CUST0952,PROD0057,3,Performs well for daily use.,2025-02-05
+REV001392,CUST0385,PROD0057,1,"Solid value for the price. Exactly as described, very satisfied.",2025-09-09
+REV001393,CUST0116,PROD0433,5,Packaging was neat and delivery was prompt. Worth recommending to friends.,2025-11-13
+REV001394,CUST0727,PROD0458,1,Customer support was responsive and helpful.,2025-08-11
+REV001395,CUST0595,PROD0172,1,"Could be better, but works fine.",2025-06-06
+REV001396,CUST0400,PROD0217,3,"Could be better, but works fine.",2023-09-25
+REV001397,CUST0808,PROD0231,3,"Exactly as described, very satisfied. Great quality and fast shipping.",2024-04-15
+REV001398,CUST0912,PROD0060,1,"Great quality and fast shipping. Could be better, but works fine.",2025-11-14
+REV001399,CUST0569,PROD0085,2,"Could be better, but works fine.",2025-05-14
+REV001400,CUST0356,PROD0396,3,"Exactly as described, very satisfied. Worth recommending to friends.",2025-08-24
+REV001401,CUST0641,PROD0337,5,Worth recommending to friends.,2025-04-13
+REV001402,CUST0670,PROD0340,3,Design looks sleek and modern. Packaging was neat and delivery was prompt.,2024-05-22
+REV001403,CUST0292,PROD0447,2,Performs well for daily use. Great quality and fast shipping.,2024-12-23
+REV001404,CUST0914,PROD0329,2,Worth recommending to friends. Performs well for daily use.,2024-09-04
+REV001405,CUST0979,PROD0305,2,Worth recommending to friends.,2024-09-29
+REV001406,CUST0538,PROD0024,5,Great quality and fast shipping.,2024-04-01
+REV001407,CUST0334,PROD0206,5,"Worth recommending to friends. Could be better, but works fine.",2025-05-18
+REV001408,CUST0193,PROD0479,2,Design looks sleek and modern. Solid value for the price.,2024-08-18
+REV001409,CUST0399,PROD0410,4,"Could be better, but works fine. Design looks sleek and modern.",2025-06-29
+REV001410,CUST0356,PROD0002,3,Worth recommending to friends.,2025-08-23
+REV001411,CUST0970,PROD0221,3,"Exactly as described, very satisfied.",2025-10-23
+REV001412,CUST0459,PROD0057,1,Design looks sleek and modern. Packaging was neat and delivery was prompt.,2024-12-22
+REV001413,CUST0101,PROD0010,3,Performs well for daily use.,2025-08-11
+REV001414,CUST0221,PROD0371,4,"Exceeded expectations, would buy again.",2024-08-04
+REV001415,CUST0366,PROD0365,5,"Could be better, but works fine.",2024-06-05
+REV001416,CUST0374,PROD0445,4,"Exceeded expectations, would buy again. Could be better, but works fine.",2025-10-31
+REV001417,CUST0262,PROD0471,4,Customer support was responsive and helpful. Performs well for daily use.,2025-11-11
+REV001418,CUST0750,PROD0064,1,"Performs well for daily use. Could be better, but works fine.",2025-08-24
+REV001419,CUST0181,PROD0031,1,"Great quality and fast shipping. Could be better, but works fine.",2025-09-13
+REV001420,CUST0024,PROD0252,5,Customer support was responsive and helpful.,2023-10-24
+REV001421,CUST0988,PROD0368,2,"Performs well for daily use. Exactly as described, very satisfied.",2024-09-14
+REV001422,CUST0663,PROD0380,5,Solid value for the price. Design looks sleek and modern.,2025-10-31
+REV001423,CUST0429,PROD0051,3,Performs well for daily use.,2025-11-09
+REV001424,CUST0515,PROD0441,3,"Exceeded expectations, would buy again.",2024-08-23
+REV001425,CUST0446,PROD0401,1,Solid value for the price. Packaging was neat and delivery was prompt.,2023-05-04
+REV001426,CUST0623,PROD0228,4,"Exactly as described, very satisfied.",2024-10-14
+REV001427,CUST0263,PROD0153,3,Worth recommending to friends. Packaging was neat and delivery was prompt.,2025-03-20
+REV001428,CUST0090,PROD0305,4,Worth recommending to friends. Worth recommending to friends.,2023-08-06
+REV001429,CUST0019,PROD0497,1,Worth recommending to friends. Packaging was neat and delivery was prompt.,2024-11-21
+REV001430,CUST0311,PROD0477,3,Customer support was responsive and helpful.,2024-09-13
+REV001431,CUST0762,PROD0473,3,Customer support was responsive and helpful.,2024-03-11
+REV001432,CUST0565,PROD0463,5,Worth recommending to friends. Great quality and fast shipping.,2024-12-15
+REV001433,CUST0469,PROD0462,4,Design looks sleek and modern.,2024-07-13
+REV001434,CUST0156,PROD0434,3,"Great quality and fast shipping. Could be better, but works fine.",2025-01-31
+REV001435,CUST0107,PROD0429,3,Worth recommending to friends.,2025-03-23
+REV001436,CUST0415,PROD0472,3,"Exactly as described, very satisfied. Exceeded expectations, would buy again.",2025-10-16
+REV001437,CUST0378,PROD0388,1,Design looks sleek and modern. Customer support was responsive and helpful.,2025-09-11
+REV001438,CUST0230,PROD0168,1,Performs well for daily use.,2025-11-02
+REV001439,CUST0106,PROD0292,2,"Exactly as described, very satisfied. Customer support was responsive and helpful.",2025-08-15
+REV001440,CUST0426,PROD0088,2,Solid value for the price. Great quality and fast shipping.,2024-10-26
+REV001441,CUST0087,PROD0237,4,Packaging was neat and delivery was prompt.,2025-01-21
+REV001442,CUST0069,PROD0429,2,"Exactly as described, very satisfied.",2023-09-15
+REV001443,CUST0672,PROD0407,3,Great quality and fast shipping.,2024-11-10
+REV001444,CUST0995,PROD0431,5,"Could be better, but works fine. Solid value for the price.",2024-04-02
+REV001445,CUST0660,PROD0322,1,"Packaging was neat and delivery was prompt. Could be better, but works fine.",2025-03-19
+REV001446,CUST0045,PROD0142,4,"Great quality and fast shipping. Exactly as described, very satisfied.",2025-09-09
+REV001447,CUST0558,PROD0474,3,"Exactly as described, very satisfied. Packaging was neat and delivery was prompt.",2023-09-28
+REV001448,CUST0414,PROD0152,5,Customer support was responsive and helpful.,2024-10-02
+REV001449,CUST0861,PROD0481,5,Packaging was neat and delivery was prompt.,2025-10-28
+REV001450,CUST0110,PROD0398,5,"Could be better, but works fine.",2025-05-17
+REV001451,CUST0295,PROD0289,2,Solid value for the price. Worth recommending to friends.,2024-09-05
+REV001452,CUST0425,PROD0130,3,"Exactly as described, very satisfied.",2025-04-18
+REV001453,CUST0199,PROD0333,5,"Could be better, but works fine. Solid value for the price.",2023-10-05
+REV001454,CUST0099,PROD0223,5,Great quality and fast shipping.,2025-10-05
+REV001455,CUST0098,PROD0263,2,Packaging was neat and delivery was prompt.,2025-11-12
+REV001456,CUST0270,PROD0497,1,Packaging was neat and delivery was prompt.,2025-09-12
+REV001457,CUST0107,PROD0279,5,"Exceeded expectations, would buy again.",2024-05-29
+REV001458,CUST0668,PROD0040,4,"Worth recommending to friends. Exceeded expectations, would buy again.",2024-10-28
+REV001459,CUST0715,PROD0364,3,Customer support was responsive and helpful. Worth recommending to friends.,2025-01-17
+REV001460,CUST0774,PROD0365,4,"Could be better, but works fine.",2024-05-30
+REV001461,CUST0854,PROD0053,1,Solid value for the price.,2025-06-14
+REV001462,CUST0313,PROD0500,3,"Exactly as described, very satisfied. Design looks sleek and modern.",2025-10-22
+REV001463,CUST0349,PROD0195,3,Solid value for the price.,2025-10-23
+REV001464,CUST0006,PROD0025,2,Solid value for the price.,2025-01-14
+REV001465,CUST0992,PROD0492,4,Customer support was responsive and helpful.,2024-07-16
+REV001466,CUST0223,PROD0339,2,"Exactly as described, very satisfied. Worth recommending to friends.",2025-10-08
+REV001467,CUST0636,PROD0232,2,"Exactly as described, very satisfied.",2025-06-26
+REV001468,CUST0982,PROD0315,2,Worth recommending to friends. Worth recommending to friends.,2025-04-05
+REV001469,CUST0218,PROD0372,1,Customer support was responsive and helpful. Solid value for the price.,2025-03-31
+REV001470,CUST0049,PROD0325,1,"Could be better, but works fine.",2025-07-01
+REV001471,CUST0080,PROD0021,5,"Exceeded expectations, would buy again.",2024-11-22
+REV001472,CUST0050,PROD0421,3,Great quality and fast shipping.,2024-09-27
+REV001473,CUST0349,PROD0424,4,Performs well for daily use. Packaging was neat and delivery was prompt.,2025-11-11
+REV001474,CUST0092,PROD0011,2,Packaging was neat and delivery was prompt.,2025-09-04
+REV001475,CUST0703,PROD0325,2,Performs well for daily use.,2024-11-14
+REV001476,CUST0588,PROD0464,2,Packaging was neat and delivery was prompt. Solid value for the price.,2022-12-28
+REV001477,CUST0315,PROD0138,5,Great quality and fast shipping.,2025-01-13
+REV001478,CUST0420,PROD0307,4,Design looks sleek and modern. Packaging was neat and delivery was prompt.,2025-01-14
+REV001479,CUST0320,PROD0110,5,"Solid value for the price. Exactly as described, very satisfied.",2024-10-09
+REV001480,CUST0263,PROD0217,2,"Exceeded expectations, would buy again.",2024-07-28
+REV001481,CUST0243,PROD0133,4,"Exactly as described, very satisfied. Customer support was responsive and helpful.",2023-12-10
+REV001482,CUST0035,PROD0373,5,"Performs well for daily use. Exactly as described, very satisfied.",2024-03-06
+REV001483,CUST0572,PROD0081,2,"Exceeded expectations, would buy again. Worth recommending to friends.",2024-07-15
+REV001484,CUST0818,PROD0149,3,Performs well for daily use.,2025-10-01
+REV001485,CUST0364,PROD0403,4,"Exceeded expectations, would buy again.",2025-11-09
+REV001486,CUST0337,PROD0042,3,Packaging was neat and delivery was prompt.,2023-10-19
+REV001487,CUST0636,PROD0381,5,Solid value for the price.,2025-07-04
+REV001488,CUST0057,PROD0246,1,Worth recommending to friends.,2025-03-18
+REV001489,CUST0240,PROD0463,5,Customer support was responsive and helpful. Customer support was responsive and helpful.,2023-10-11
+REV001490,CUST0119,PROD0483,2,Packaging was neat and delivery was prompt.,2025-05-27
+REV001491,CUST0376,PROD0379,2,"Worth recommending to friends. Could be better, but works fine.",2025-10-29
+REV001492,CUST0453,PROD0089,1,Design looks sleek and modern.,2025-09-03
+REV001493,CUST0882,PROD0342,2,"Design looks sleek and modern. Could be better, but works fine.",2025-07-28
+REV001494,CUST0874,PROD0314,5,Customer support was responsive and helpful. Solid value for the price.,2025-07-12
+REV001495,CUST0053,PROD0366,4,Worth recommending to friends.,2024-03-10
+REV001496,CUST0614,PROD0045,5,Solid value for the price. Worth recommending to friends.,2024-12-18
+REV001497,CUST0843,PROD0043,5,Great quality and fast shipping.,2025-10-14
+REV001498,CUST0638,PROD0257,3,Packaging was neat and delivery was prompt.,2025-09-16
+REV001499,CUST0372,PROD0019,4,Packaging was neat and delivery was prompt.,2025-08-09
+REV001500,CUST0089,PROD0136,4,Performs well for daily use.,2023-08-01
+REV001501,CUST0789,PROD0325,4,Design looks sleek and modern. Customer support was responsive and helpful.,2025-06-16
+REV001502,CUST0949,PROD0083,4,"Exceeded expectations, would buy again.",2025-10-20
+REV001503,CUST0518,PROD0425,1,Packaging was neat and delivery was prompt.,2024-07-23
+REV001504,CUST0846,PROD0180,1,Worth recommending to friends. Packaging was neat and delivery was prompt.,2025-10-27
+REV001505,CUST0209,PROD0333,1,"Exceeded expectations, would buy again.",2023-12-04
+REV001506,CUST0218,PROD0125,5,Packaging was neat and delivery was prompt.,2024-05-07
+REV001507,CUST0819,PROD0002,1,Solid value for the price.,2023-10-31
+REV001508,CUST0930,PROD0316,5,"Exceeded expectations, would buy again. Could be better, but works fine.",2025-05-08
+REV001509,CUST0081,PROD0066,1,Worth recommending to friends.,2025-11-12
+REV001510,CUST0567,PROD0294,5,Great quality and fast shipping. Solid value for the price.,2025-11-07
+REV001511,CUST0670,PROD0473,2,"Solid value for the price. Exceeded expectations, would buy again.",2023-11-26
+REV001512,CUST0899,PROD0036,4,Worth recommending to friends.,2025-05-17
+REV001513,CUST0840,PROD0409,4,"Could be better, but works fine. Solid value for the price.",2025-09-28
+REV001514,CUST0566,PROD0085,4,"Exceeded expectations, would buy again.",2025-04-26
+REV001515,CUST0953,PROD0010,1,Design looks sleek and modern.,2025-10-18
+REV001516,CUST0708,PROD0437,3,Customer support was responsive and helpful.,2025-11-11
+REV001517,CUST0682,PROD0425,5,Great quality and fast shipping. Solid value for the price.,2025-09-30
+REV001518,CUST0093,PROD0112,3,Great quality and fast shipping.,2024-01-22
+REV001519,CUST0347,PROD0114,3,Customer support was responsive and helpful. Customer support was responsive and helpful.,2025-06-03
+REV001520,CUST0440,PROD0298,2,Customer support was responsive and helpful.,2024-09-27
+REV001521,CUST0337,PROD0469,4,Great quality and fast shipping.,2024-02-20
+REV001522,CUST0089,PROD0138,5,"Exactly as described, very satisfied.",2023-09-13
+REV001523,CUST0745,PROD0134,3,Solid value for the price.,2025-09-20
+REV001524,CUST0882,PROD0178,3,Solid value for the price.,2025-08-29
+REV001525,CUST0830,PROD0497,5,Packaging was neat and delivery was prompt.,2025-03-09
+REV001526,CUST0397,PROD0422,5,Great quality and fast shipping.,2025-11-14
+REV001527,CUST0536,PROD0418,2,Great quality and fast shipping.,2025-08-08
+REV001528,CUST0153,PROD0287,5,Worth recommending to friends.,2024-07-19
+REV001529,CUST0975,PROD0297,2,Performs well for daily use. Customer support was responsive and helpful.,2025-07-08
+REV001530,CUST0898,PROD0199,5,"Exactly as described, very satisfied.",2025-10-06
+REV001531,CUST0648,PROD0348,3,Performs well for daily use.,2025-11-13
+REV001532,CUST0978,PROD0160,2,Solid value for the price. Customer support was responsive and helpful.,2025-07-23
+REV001533,CUST0106,PROD0486,3,"Could be better, but works fine. Great quality and fast shipping.",2025-08-02
+REV001534,CUST0472,PROD0327,2,Solid value for the price. Great quality and fast shipping.,2024-12-27
+REV001535,CUST0896,PROD0338,3,Worth recommending to friends.,2023-08-01
+REV001536,CUST0806,PROD0003,4,"Could be better, but works fine. Design looks sleek and modern.",2025-01-31
+REV001537,CUST0486,PROD0376,5,Great quality and fast shipping. Performs well for daily use.,2025-07-26
+REV001538,CUST0379,PROD0300,1,"Great quality and fast shipping. Exceeded expectations, would buy again.",2024-04-27
+REV001539,CUST0175,PROD0452,3,Performs well for daily use.,2025-11-06
+REV001540,CUST0046,PROD0158,1,"Exactly as described, very satisfied.",2024-08-07
+REV001541,CUST0697,PROD0263,5,"Worth recommending to friends. Exactly as described, very satisfied.",2024-07-08
+REV001542,CUST0332,PROD0358,4,Worth recommending to friends.,2024-09-05
+REV001543,CUST0662,PROD0103,4,"Exactly as described, very satisfied.",2025-11-10
+REV001544,CUST0537,PROD0145,1,"Customer support was responsive and helpful. Could be better, but works fine.",2025-06-21
+REV001545,CUST0012,PROD0400,5,Design looks sleek and modern. Worth recommending to friends.,2025-10-30
+REV001546,CUST0103,PROD0157,1,Worth recommending to friends.,2025-10-21
+REV001547,CUST0978,PROD0456,5,Design looks sleek and modern. Customer support was responsive and helpful.,2025-08-26
+REV001548,CUST0503,PROD0421,4,Customer support was responsive and helpful.,2024-11-20
+REV001549,CUST0798,PROD0228,3,Design looks sleek and modern. Customer support was responsive and helpful.,2025-08-16
+REV001550,CUST0211,PROD0351,4,"Exceeded expectations, would buy again.",2025-08-04
+REV001551,CUST0070,PROD0335,1,Performs well for daily use.,2025-03-04
+REV001552,CUST0831,PROD0191,2,Design looks sleek and modern.,2025-03-17
+REV001553,CUST0535,PROD0253,3,Solid value for the price.,2024-08-16
+REV001554,CUST0654,PROD0127,3,Solid value for the price.,2025-10-01
+REV001555,CUST0011,PROD0063,1,"Performs well for daily use. Exactly as described, very satisfied.",2023-05-16
+REV001556,CUST0804,PROD0138,5,"Exceeded expectations, would buy again.",2025-11-12
+REV001557,CUST0087,PROD0046,2,Design looks sleek and modern. Design looks sleek and modern.,2024-11-16
+REV001558,CUST0265,PROD0359,5,"Design looks sleek and modern. Exactly as described, very satisfied.",2025-10-29
+REV001559,CUST0603,PROD0446,3,Performs well for daily use.,2025-06-28
+REV001560,CUST0757,PROD0035,2,Performs well for daily use.,2023-11-20
+REV001561,CUST0877,PROD0400,4,Great quality and fast shipping. Great quality and fast shipping.,2025-10-07
+REV001562,CUST0599,PROD0093,4,Packaging was neat and delivery was prompt.,2025-03-10
+REV001563,CUST0750,PROD0099,4,Solid value for the price.,2025-10-20
+REV001564,CUST0183,PROD0347,3,Solid value for the price.,2025-06-03
+REV001565,CUST0900,PROD0056,3,Customer support was responsive and helpful.,2025-11-05
+REV001566,CUST0622,PROD0321,2,Solid value for the price. Solid value for the price.,2025-10-24
+REV001567,CUST0135,PROD0402,2,Performs well for daily use. Great quality and fast shipping.,2025-10-06
+REV001568,CUST0521,PROD0451,4,"Could be better, but works fine. Exceeded expectations, would buy again.",2025-06-06
+REV001569,CUST0774,PROD0376,3,Worth recommending to friends.,2024-12-20
+REV001570,CUST0369,PROD0448,1,Worth recommending to friends. Great quality and fast shipping.,2025-01-24
+REV001571,CUST0705,PROD0103,5,Worth recommending to friends. Solid value for the price.,2024-11-24
+REV001572,CUST0571,PROD0156,3,Design looks sleek and modern. Customer support was responsive and helpful.,2024-06-26
+REV001573,CUST0709,PROD0068,4,"Worth recommending to friends. Exactly as described, very satisfied.",2024-12-03
+REV001574,CUST0702,PROD0449,3,Worth recommending to friends.,2025-11-09
+REV001575,CUST0294,PROD0234,3,"Could be better, but works fine. Worth recommending to friends.",2025-07-24
+REV001576,CUST0171,PROD0206,1,Great quality and fast shipping. Solid value for the price.,2025-10-30
+REV001577,CUST0256,PROD0350,5,Great quality and fast shipping.,2024-02-07
+REV001578,CUST0652,PROD0089,5,Great quality and fast shipping.,2025-08-02
+REV001579,CUST0494,PROD0375,5,"Exceeded expectations, would buy again.",2025-08-28
+REV001580,CUST0647,PROD0161,2,Solid value for the price.,2023-06-06
+REV001581,CUST0976,PROD0088,1,Performs well for daily use.,2024-12-07
+REV001582,CUST0639,PROD0011,2,Performs well for daily use. Solid value for the price.,2025-11-08
+REV001583,CUST0735,PROD0459,2,Design looks sleek and modern.,2024-12-12
+REV001584,CUST0313,PROD0133,2,Customer support was responsive and helpful. Performs well for daily use.,2025-08-28
+REV001585,CUST0220,PROD0285,5,Performs well for daily use. Worth recommending to friends.,2024-08-24
+REV001586,CUST0278,PROD0278,2,"Could be better, but works fine. Could be better, but works fine.",2025-11-08
+REV001587,CUST0130,PROD0091,5,Customer support was responsive and helpful. Customer support was responsive and helpful.,2025-11-09
+REV001588,CUST0123,PROD0309,5,"Exactly as described, very satisfied.",2025-09-10
+REV001589,CUST0725,PROD0049,5,"Solid value for the price. Exactly as described, very satisfied.",2024-07-09
+REV001590,CUST0246,PROD0330,2,Solid value for the price.,2025-11-06
+REV001591,CUST0267,PROD0177,3,Design looks sleek and modern.,2024-11-07
+REV001592,CUST0490,PROD0015,1,Worth recommending to friends. Worth recommending to friends.,2025-03-14
+REV001593,CUST0505,PROD0411,3,Solid value for the price. Worth recommending to friends.,2025-06-04
+REV001594,CUST0700,PROD0441,4,"Could be better, but works fine.",2025-05-07
+REV001595,CUST0528,PROD0441,3,Performs well for daily use.,2025-07-07
+REV001596,CUST0449,PROD0430,3,Solid value for the price. Great quality and fast shipping.,2025-10-03
+REV001597,CUST0410,PROD0338,1,Performs well for daily use.,2025-09-11
+REV001598,CUST0655,PROD0487,4,Customer support was responsive and helpful. Customer support was responsive and helpful.,2025-09-24
+REV001599,CUST0495,PROD0390,3,Packaging was neat and delivery was prompt. Design looks sleek and modern.,2025-11-13
+REV001600,CUST0927,PROD0250,1,"Could be better, but works fine.",2024-10-13
+REV001601,CUST0341,PROD0114,5,Worth recommending to friends. Solid value for the price.,2025-08-28
+REV001602,CUST0253,PROD0274,5,Packaging was neat and delivery was prompt.,2024-07-27
+REV001603,CUST0749,PROD0149,4,Worth recommending to friends.,2025-09-04
+REV001604,CUST0962,PROD0379,5,Great quality and fast shipping.,2025-03-22
+REV001605,CUST0648,PROD0206,2,Great quality and fast shipping. Worth recommending to friends.,2025-10-01
+REV001606,CUST0362,PROD0082,2,Solid value for the price. Packaging was neat and delivery was prompt.,2025-03-13
+REV001607,CUST0437,PROD0060,4,Solid value for the price.,2024-04-16
+REV001608,CUST0488,PROD0436,1,Design looks sleek and modern.,2024-01-31
+REV001609,CUST0339,PROD0171,4,"Exceeded expectations, would buy again.",2025-10-17
+REV001610,CUST0378,PROD0058,1,"Design looks sleek and modern. Exceeded expectations, would buy again.",2025-10-29
+REV001611,CUST0267,PROD0355,5,Worth recommending to friends. Design looks sleek and modern.,2025-09-15
+REV001612,CUST0972,PROD0064,4,Design looks sleek and modern. Performs well for daily use.,2025-07-19
+REV001613,CUST0054,PROD0121,1,"Worth recommending to friends. Could be better, but works fine.",2024-03-15
+REV001614,CUST0691,PROD0347,1,"Could be better, but works fine.",2024-03-28
+REV001615,CUST0124,PROD0460,5,Packaging was neat and delivery was prompt. Great quality and fast shipping.,2025-03-25
+REV001616,CUST0829,PROD0101,5,"Great quality and fast shipping. Could be better, but works fine.",2025-10-27
+REV001617,CUST0522,PROD0483,1,"Exceeded expectations, would buy again.",2025-04-14
+REV001618,CUST0847,PROD0472,2,"Exactly as described, very satisfied.",2025-10-23
+REV001619,CUST0729,PROD0293,3,"Exceeded expectations, would buy again. Performs well for daily use.",2025-08-03
+REV001620,CUST0642,PROD0440,5,Performs well for daily use.,2024-11-19
+REV001621,CUST0374,PROD0290,5,Solid value for the price. Worth recommending to friends.,2025-11-04
+REV001622,CUST0137,PROD0448,4,Worth recommending to friends. Performs well for daily use.,2024-11-12
+REV001623,CUST0241,PROD0452,5,Worth recommending to friends.,2025-04-13
+REV001624,CUST0040,PROD0215,2,Customer support was responsive and helpful. Performs well for daily use.,2024-06-20
+REV001625,CUST0425,PROD0467,2,Performs well for daily use.,2023-12-13
+REV001626,CUST0397,PROD0297,1,Customer support was responsive and helpful.,2025-11-14
+REV001627,CUST0479,PROD0333,4,"Performs well for daily use. Exceeded expectations, would buy again.",2025-10-24
+REV001628,CUST0280,PROD0423,3,"Exactly as described, very satisfied. Exactly as described, very satisfied.",2025-06-10
+REV001629,CUST0044,PROD0055,3,Design looks sleek and modern. Solid value for the price.,2025-03-13
+REV001630,CUST0331,PROD0172,4,"Exactly as described, very satisfied. Great quality and fast shipping.",2024-03-07
+REV001631,CUST0539,PROD0254,2,"Exceeded expectations, would buy again.",2025-10-04
+REV001632,CUST0230,PROD0009,2,Design looks sleek and modern. Solid value for the price.,2025-07-07
+REV001633,CUST0497,PROD0354,3,Packaging was neat and delivery was prompt. Solid value for the price.,2025-03-23
+REV001634,CUST0499,PROD0399,2,"Exactly as described, very satisfied. Could be better, but works fine.",2024-08-29
+REV001635,CUST0295,PROD0035,4,Performs well for daily use.,2025-06-11
+REV001636,CUST0474,PROD0225,3,Design looks sleek and modern.,2025-08-29
+REV001637,CUST0113,PROD0335,5,Customer support was responsive and helpful.,2025-11-03
+REV001638,CUST0194,PROD0360,3,Design looks sleek and modern.,2024-09-01
+REV001639,CUST0778,PROD0385,1,Performs well for daily use.,2025-05-27
+REV001640,CUST0708,PROD0332,5,"Worth recommending to friends. Exactly as described, very satisfied.",2025-10-23
+REV001641,CUST0438,PROD0356,3,Worth recommending to friends.,2025-07-23
+REV001642,CUST0096,PROD0391,4,Customer support was responsive and helpful. Packaging was neat and delivery was prompt.,2025-05-14
+REV001643,CUST0248,PROD0388,5,"Exactly as described, very satisfied.",2023-06-13
+REV001644,CUST0014,PROD0012,1,Performs well for daily use.,2024-12-17
+REV001645,CUST0899,PROD0060,5,"Could be better, but works fine.",2024-08-14
+REV001646,CUST0257,PROD0037,5,Great quality and fast shipping.,2025-06-28
+REV001647,CUST0188,PROD0096,3,"Exactly as described, very satisfied. Could be better, but works fine.",2025-07-30
+REV001648,CUST0640,PROD0346,2,"Exceeded expectations, would buy again. Packaging was neat and delivery was prompt.",2025-04-15
+REV001649,CUST0272,PROD0338,3,"Exceeded expectations, would buy again. Solid value for the price.",2025-11-14
+REV001650,CUST0455,PROD0266,4,"Exceeded expectations, would buy again.",2025-08-20
+REV001651,CUST0449,PROD0419,4,Design looks sleek and modern.,2025-11-11
+REV001652,CUST0418,PROD0474,4,Design looks sleek and modern. Worth recommending to friends.,2024-12-12
+REV001653,CUST0764,PROD0134,2,"Exactly as described, very satisfied.",2023-10-07
+REV001654,CUST0440,PROD0312,5,"Could be better, but works fine.",2025-11-14
+REV001655,CUST0088,PROD0421,5,"Worth recommending to friends. Could be better, but works fine.",2023-06-22
+REV001656,CUST0934,PROD0016,5,Design looks sleek and modern. Worth recommending to friends.,2025-09-06
+REV001657,CUST0072,PROD0091,5,"Exactly as described, very satisfied. Customer support was responsive and helpful.",2023-08-28
+REV001658,CUST0223,PROD0162,5,Customer support was responsive and helpful.,2024-02-20
+REV001659,CUST0035,PROD0089,4,"Packaging was neat and delivery was prompt. Exactly as described, very satisfied.",2023-12-01
+REV001660,CUST0623,PROD0103,2,Solid value for the price. Performs well for daily use.,2024-10-15
+REV001661,CUST0886,PROD0148,3,Solid value for the price. Solid value for the price.,2024-02-26
+REV001662,CUST0905,PROD0468,5,"Exactly as described, very satisfied. Packaging was neat and delivery was prompt.",2024-05-01
+REV001663,CUST0908,PROD0357,2,"Exceeded expectations, would buy again.",2023-07-04
+REV001664,CUST0048,PROD0289,1,"Performs well for daily use. Exactly as described, very satisfied.",2025-10-10
+REV001665,CUST0158,PROD0150,4,Customer support was responsive and helpful. Customer support was responsive and helpful.,2025-10-01
+REV001666,CUST0934,PROD0409,4,Great quality and fast shipping.,2025-09-27
+REV001667,CUST0100,PROD0251,2,"Great quality and fast shipping. Could be better, but works fine.",2025-07-14
+REV001668,CUST0897,PROD0244,3,Design looks sleek and modern.,2024-03-13
+REV001669,CUST0912,PROD0350,5,"Exceeded expectations, would buy again. Exceeded expectations, would buy again.",2025-11-14
+REV001670,CUST0755,PROD0335,1,Customer support was responsive and helpful.,2025-01-30
+REV001671,CUST0630,PROD0440,1,Packaging was neat and delivery was prompt.,2025-01-11
+REV001672,CUST0158,PROD0002,5,Worth recommending to friends. Packaging was neat and delivery was prompt.,2025-03-18
+REV001673,CUST0256,PROD0405,5,Worth recommending to friends.,2024-08-19
+REV001674,CUST0383,PROD0480,4,Packaging was neat and delivery was prompt. Worth recommending to friends.,2025-03-12
+REV001675,CUST0868,PROD0110,3,Great quality and fast shipping. Packaging was neat and delivery was prompt.,2023-04-10
+REV001676,CUST0886,PROD0090,5,Worth recommending to friends.,2024-10-11
+REV001677,CUST0143,PROD0443,3,Packaging was neat and delivery was prompt.,2025-04-04
+REV001678,CUST0932,PROD0090,3,"Exactly as described, very satisfied. Solid value for the price.",2025-01-05
+REV001679,CUST0982,PROD0244,2,"Exceeded expectations, would buy again. Worth recommending to friends.",2025-01-24
+REV001680,CUST0829,PROD0188,3,"Could be better, but works fine. Design looks sleek and modern.",2025-10-26
+REV001681,CUST0591,PROD0163,5,"Exceeded expectations, would buy again. Design looks sleek and modern.",2025-06-14
+REV001682,CUST0990,PROD0226,2,Customer support was responsive and helpful.,2025-11-14
+REV001683,CUST0497,PROD0267,2,Design looks sleek and modern.,2025-10-16
+REV001684,CUST0083,PROD0209,2,Customer support was responsive and helpful.,2024-10-29
+REV001685,CUST0415,PROD0387,4,Worth recommending to friends. Great quality and fast shipping.,2025-06-05
+REV001686,CUST0471,PROD0107,4,"Solid value for the price. Exactly as described, very satisfied.",2025-08-10
+REV001687,CUST0512,PROD0200,3,"Could be better, but works fine.",2025-06-27
+REV001688,CUST0293,PROD0325,3,Great quality and fast shipping. Solid value for the price.,2025-06-12
+REV001689,CUST0610,PROD0041,5,Packaging was neat and delivery was prompt.,2024-04-30
+REV001690,CUST0849,PROD0167,5,"Exceeded expectations, would buy again.",2024-10-29
+REV001691,CUST0655,PROD0139,5,Performs well for daily use.,2024-11-12
+REV001692,CUST0336,PROD0366,4,"Solid value for the price. Could be better, but works fine.",2025-03-10
+REV001693,CUST0999,PROD0183,1,"Exceeded expectations, would buy again. Performs well for daily use.",2023-09-25
+REV001694,CUST0650,PROD0208,2,"Could be better, but works fine. Great quality and fast shipping.",2025-09-10
+REV001695,CUST0359,PROD0276,3,Design looks sleek and modern.,2025-10-07
+REV001696,CUST0969,PROD0407,3,"Exactly as described, very satisfied.",2024-03-28
+REV001697,CUST0621,PROD0099,1,"Customer support was responsive and helpful. Exactly as described, very satisfied.",2025-11-09
+REV001698,CUST0902,PROD0496,1,Customer support was responsive and helpful.,2025-10-14
+REV001699,CUST0661,PROD0040,3,Customer support was responsive and helpful.,2025-05-09
+REV001700,CUST0184,PROD0216,3,Performs well for daily use. Worth recommending to friends.,2025-01-27
+REV001701,CUST0499,PROD0185,3,"Could be better, but works fine. Worth recommending to friends.",2025-05-27
+REV001702,CUST0616,PROD0342,4,"Exactly as described, very satisfied.",2024-10-10
+REV001703,CUST0430,PROD0264,1,Packaging was neat and delivery was prompt.,2025-09-27
+REV001704,CUST0589,PROD0282,5,"Exceeded expectations, would buy again. Design looks sleek and modern.",2025-01-02
+REV001705,CUST0199,PROD0406,2,Design looks sleek and modern. Packaging was neat and delivery was prompt.,2023-05-30
+REV001706,CUST0301,PROD0163,4,Design looks sleek and modern.,2024-12-13
+REV001707,CUST0041,PROD0267,3,"Performs well for daily use. Exceeded expectations, would buy again.",2025-08-06
+REV001708,CUST0554,PROD0406,3,"Could be better, but works fine. Design looks sleek and modern.",2025-09-01
+REV001709,CUST0723,PROD0187,3,Packaging was neat and delivery was prompt.,2023-10-09
+REV001710,CUST0154,PROD0243,4,Packaging was neat and delivery was prompt. Customer support was responsive and helpful.,2023-07-19
+REV001711,CUST0166,PROD0200,4,Performs well for daily use.,2025-11-11
+REV001712,CUST0377,PROD0065,4,Solid value for the price.,2025-07-12
+REV001713,CUST0572,PROD0167,3,"Exactly as described, very satisfied.",2025-03-12
+REV001714,CUST0780,PROD0395,3,Great quality and fast shipping.,2025-11-13
+REV001715,CUST0703,PROD0206,3,Solid value for the price.,2025-06-20
+REV001716,CUST0343,PROD0169,5,Performs well for daily use.,2025-09-27
+REV001717,CUST0822,PROD0116,2,Worth recommending to friends.,2025-02-21
+REV001718,CUST0159,PROD0184,3,Worth recommending to friends. Performs well for daily use.,2025-10-24
+REV001719,CUST0821,PROD0480,2,Customer support was responsive and helpful.,2024-06-29
+REV001720,CUST0213,PROD0133,4,"Exactly as described, very satisfied.",2024-11-05
+REV001721,CUST0022,PROD0011,2,Great quality and fast shipping.,2023-05-03
+REV001722,CUST0918,PROD0086,4,"Exactly as described, very satisfied.",2024-11-27
+REV001723,CUST0014,PROD0261,5,"Exceeded expectations, would buy again. Worth recommending to friends.",2024-09-30
+REV001724,CUST0915,PROD0036,4,Design looks sleek and modern. Packaging was neat and delivery was prompt.,2024-01-20
+REV001725,CUST0004,PROD0076,5,Packaging was neat and delivery was prompt.,2025-07-15
+REV001726,CUST0088,PROD0079,2,"Exactly as described, very satisfied.",2025-05-20
+REV001727,CUST0207,PROD0189,2,Worth recommending to friends. Solid value for the price.,2025-09-21
+REV001728,CUST1000,PROD0247,1,Design looks sleek and modern. Customer support was responsive and helpful.,2025-10-20
+REV001729,CUST0930,PROD0060,4,"Solid value for the price. Could be better, but works fine.",2024-01-03
+REV001730,CUST0218,PROD0272,1,Design looks sleek and modern. Great quality and fast shipping.,2023-06-30
+REV001731,CUST0119,PROD0225,4,Customer support was responsive and helpful.,2025-07-08
+REV001732,CUST0227,PROD0152,5,Worth recommending to friends.,2025-05-31
+REV001733,CUST0762,PROD0166,1,"Could be better, but works fine.",2025-01-24
+REV001734,CUST0136,PROD0492,2,"Packaging was neat and delivery was prompt. Could be better, but works fine.",2025-05-01
+REV001735,CUST0280,PROD0307,4,"Exactly as described, very satisfied. Exceeded expectations, would buy again.",2025-02-23
+REV001736,CUST0074,PROD0327,1,"Could be better, but works fine.",2025-10-06
+REV001737,CUST0108,PROD0153,1,Performs well for daily use. Customer support was responsive and helpful.,2025-06-29
+REV001738,CUST0712,PROD0197,5,Performs well for daily use.,2025-11-12
+REV001739,CUST0975,PROD0098,5,Solid value for the price.,2025-04-19
+REV001740,CUST0403,PROD0017,2,Worth recommending to friends. Customer support was responsive and helpful.,2025-09-05
+REV001741,CUST0221,PROD0455,3,Great quality and fast shipping.,2024-10-22
+REV001742,CUST0068,PROD0337,5,"Exactly as described, very satisfied.",2025-04-05
+REV001743,CUST0693,PROD0304,5,Packaging was neat and delivery was prompt.,2025-10-15
+REV001744,CUST0923,PROD0173,5,Great quality and fast shipping.,2024-04-13
+REV001745,CUST0587,PROD0199,3,Design looks sleek and modern.,2025-09-05
+REV001746,CUST0811,PROD0494,5,Packaging was neat and delivery was prompt. Worth recommending to friends.,2025-11-07
+REV001747,CUST0582,PROD0052,3,"Exactly as described, very satisfied.",2025-03-01
+REV001748,CUST0039,PROD0328,2,Design looks sleek and modern.,2025-03-15
+REV001749,CUST0463,PROD0038,2,Great quality and fast shipping. Solid value for the price.,2025-09-12
+REV001750,CUST0069,PROD0073,1,Great quality and fast shipping.,2025-08-07
+REV001751,CUST0555,PROD0249,5,Solid value for the price.,2025-06-01
+REV001752,CUST0920,PROD0031,5,Customer support was responsive and helpful.,2023-12-02
+REV001753,CUST0180,PROD0178,3,Customer support was responsive and helpful. Solid value for the price.,2025-09-28
+REV001754,CUST0170,PROD0317,1,"Packaging was neat and delivery was prompt. Exceeded expectations, would buy again.",2025-11-07
+REV001755,CUST0826,PROD0049,4,Packaging was neat and delivery was prompt. Customer support was responsive and helpful.,2025-06-13
+REV001756,CUST0510,PROD0110,5,Worth recommending to friends.,2025-10-12
+REV001757,CUST0889,PROD0414,4,Design looks sleek and modern. Customer support was responsive and helpful.,2025-10-03
+REV001758,CUST0258,PROD0348,5,"Could be better, but works fine.",2025-10-29
+REV001759,CUST0538,PROD0494,2,Worth recommending to friends. Packaging was neat and delivery was prompt.,2025-08-19
+REV001760,CUST0085,PROD0237,3,"Exceeded expectations, would buy again.",2024-07-08
+REV001761,CUST0024,PROD0021,3,Great quality and fast shipping. Design looks sleek and modern.,2024-12-06
+REV001762,CUST0401,PROD0067,4,Packaging was neat and delivery was prompt.,2024-04-29
+REV001763,CUST0560,PROD0081,4,Performs well for daily use.,2025-01-10
+REV001764,CUST0714,PROD0420,4,Solid value for the price.,2025-06-12
+REV001765,CUST0436,PROD0447,2,"Could be better, but works fine.",2024-10-19
+REV001766,CUST0924,PROD0383,2,"Exactly as described, very satisfied.",2024-12-06
+REV001767,CUST0972,PROD0211,3,Packaging was neat and delivery was prompt. Great quality and fast shipping.,2025-05-15
+REV001768,CUST0255,PROD0272,1,"Exactly as described, very satisfied. Solid value for the price.",2025-03-03
+REV001769,CUST0064,PROD0109,5,"Great quality and fast shipping. Exactly as described, very satisfied.",2025-05-28
+REV001770,CUST0709,PROD0477,1,"Could be better, but works fine.",2024-02-24
+REV001771,CUST0373,PROD0391,1,"Worth recommending to friends. Could be better, but works fine.",2025-11-06
+REV001772,CUST0840,PROD0131,1,Customer support was responsive and helpful. Great quality and fast shipping.,2025-06-14
+REV001773,CUST0747,PROD0271,4,"Exceeded expectations, would buy again. Customer support was responsive and helpful.",2025-05-20
+REV001774,CUST0383,PROD0168,5,Solid value for the price.,2025-07-24
+REV001775,CUST0190,PROD0435,4,Performs well for daily use.,2025-07-02
+REV001776,CUST0344,PROD0188,4,Solid value for the price. Design looks sleek and modern.,2025-11-14
+REV001777,CUST0506,PROD0175,1,"Could be better, but works fine.",2024-07-29
+REV001778,CUST0369,PROD0067,4,"Exceeded expectations, would buy again. Solid value for the price.",2025-11-02
+REV001779,CUST0879,PROD0096,2,Customer support was responsive and helpful.,2025-06-14
+REV001780,CUST0984,PROD0457,3,"Performs well for daily use. Exceeded expectations, would buy again.",2023-09-21
+REV001781,CUST0624,PROD0281,4,"Solid value for the price. Could be better, but works fine.",2025-07-29
+REV001782,CUST0681,PROD0163,4,Worth recommending to friends.,2025-07-31
+REV001783,CUST0182,PROD0130,1,"Could be better, but works fine. Could be better, but works fine.",2024-12-29
+REV001784,CUST0385,PROD0076,2,"Packaging was neat and delivery was prompt. Could be better, but works fine.",2025-08-06
+REV001785,CUST0224,PROD0375,4,"Exceeded expectations, would buy again. Design looks sleek and modern.",2025-02-07
+REV001786,CUST0666,PROD0222,2,Packaging was neat and delivery was prompt. Packaging was neat and delivery was prompt.,2023-05-29
+REV001787,CUST0522,PROD0074,4,"Exceeded expectations, would buy again. Customer support was responsive and helpful.",2025-08-15
+REV001788,CUST0877,PROD0496,5,Packaging was neat and delivery was prompt. Performs well for daily use.,2025-11-12
+REV001789,CUST0584,PROD0251,2,"Could be better, but works fine. Performs well for daily use.",2025-03-23
+REV001790,CUST0950,PROD0165,5,"Exceeded expectations, would buy again. Solid value for the price.",2024-04-18
+REV001791,CUST0968,PROD0291,5,Customer support was responsive and helpful. Customer support was responsive and helpful.,2025-10-14
+REV001792,CUST0118,PROD0320,1,Great quality and fast shipping.,2024-09-12
+REV001793,CUST0081,PROD0051,3,Packaging was neat and delivery was prompt. Great quality and fast shipping.,2025-11-06
+REV001794,CUST0506,PROD0477,3,Performs well for daily use. Worth recommending to friends.,2025-11-10
+REV001795,CUST0894,PROD0196,1,Performs well for daily use. Great quality and fast shipping.,2025-09-24
+REV001796,CUST0066,PROD0250,1,Design looks sleek and modern. Worth recommending to friends.,2025-11-12
+REV001797,CUST0468,PROD0463,1,"Customer support was responsive and helpful. Exactly as described, very satisfied.",2024-05-04
+REV001798,CUST0365,PROD0389,4,"Exceeded expectations, would buy again.",2024-10-18
+REV001799,CUST0400,PROD0025,3,Customer support was responsive and helpful. Design looks sleek and modern.,2023-06-13
+REV001800,CUST0428,PROD0313,1,"Could be better, but works fine.",2025-01-30
+REV001801,CUST0156,PROD0438,4,"Exactly as described, very satisfied. Exceeded expectations, would buy again.",2025-10-18
+REV001802,CUST0728,PROD0230,1,Solid value for the price. Solid value for the price.,2025-09-08
+REV001803,CUST0509,PROD0362,1,"Could be better, but works fine.",2023-12-21
+REV001804,CUST0973,PROD0232,3,Solid value for the price.,2025-07-28
+REV001805,CUST0037,PROD0414,2,Worth recommending to friends. Great quality and fast shipping.,2025-06-06
+REV001806,CUST0333,PROD0210,3,"Exactly as described, very satisfied.",2025-09-18
+REV001807,CUST0794,PROD0484,1,"Exceeded expectations, would buy again. Customer support was responsive and helpful.",2025-06-07
+REV001808,CUST0215,PROD0395,1,Performs well for daily use. Design looks sleek and modern.,2025-09-22
+REV001809,CUST0893,PROD0009,1,"Design looks sleek and modern. Could be better, but works fine.",2025-09-16
+REV001810,CUST0359,PROD0011,3,"Packaging was neat and delivery was prompt. Exactly as described, very satisfied.",2025-09-14
+REV001811,CUST0561,PROD0055,2,Packaging was neat and delivery was prompt.,2024-07-06
+REV001812,CUST0454,PROD0002,5,"Could be better, but works fine.",2025-09-18
+REV001813,CUST0106,PROD0121,3,"Exceeded expectations, would buy again. Design looks sleek and modern.",2025-07-14
+REV001814,CUST0920,PROD0438,4,"Exactly as described, very satisfied. Customer support was responsive and helpful.",2023-10-31
+REV001815,CUST0709,PROD0067,5,"Customer support was responsive and helpful. Exactly as described, very satisfied.",2024-02-18
+REV001816,CUST0195,PROD0046,3,Worth recommending to friends.,2025-02-22
+REV001817,CUST0666,PROD0005,4,Great quality and fast shipping. Design looks sleek and modern.,2025-07-23
+REV001818,CUST0783,PROD0273,3,"Exceeded expectations, would buy again.",2025-11-04
+REV001819,CUST0309,PROD0028,2,Design looks sleek and modern. Customer support was responsive and helpful.,2025-03-01
+REV001820,CUST0703,PROD0003,2,Great quality and fast shipping.,2024-10-25
+REV001821,CUST0445,PROD0448,4,Solid value for the price.,2024-11-04
+REV001822,CUST0197,PROD0385,3,"Packaging was neat and delivery was prompt. Exactly as described, very satisfied.",2025-11-14
+REV001823,CUST0730,PROD0412,5,Design looks sleek and modern.,2025-02-12
+REV001824,CUST0657,PROD0074,1,Performs well for daily use.,2025-09-11
+REV001825,CUST0426,PROD0107,3,Design looks sleek and modern.,2025-01-02
+REV001826,CUST0700,PROD0344,5,Packaging was neat and delivery was prompt.,2025-06-05
+REV001827,CUST0745,PROD0178,3,Design looks sleek and modern. Packaging was neat and delivery was prompt.,2024-04-13
+REV001828,CUST0216,PROD0353,3,"Exceeded expectations, would buy again. Customer support was responsive and helpful.",2025-07-15
+REV001829,CUST0533,PROD0317,5,"Could be better, but works fine.",2025-09-10
+REV001830,CUST0920,PROD0171,2,Solid value for the price. Solid value for the price.,2024-01-23
+REV001831,CUST0459,PROD0479,4,Customer support was responsive and helpful. Great quality and fast shipping.,2024-02-05
+REV001832,CUST0198,PROD0118,5,"Exactly as described, very satisfied.",2025-08-03
+REV001833,CUST0489,PROD0455,1,Design looks sleek and modern. Design looks sleek and modern.,2024-06-03
+REV001834,CUST0746,PROD0172,2,"Exactly as described, very satisfied. Solid value for the price.",2024-04-25
+REV001835,CUST0741,PROD0465,1,"Great quality and fast shipping. Could be better, but works fine.",2024-03-15
+REV001836,CUST0678,PROD0497,3,"Could be better, but works fine.",2024-05-15
+REV001837,CUST0848,PROD0280,4,Performs well for daily use.,2025-09-20
+REV001838,CUST0942,PROD0394,2,Great quality and fast shipping.,2024-08-03
+REV001839,CUST0322,PROD0340,4,"Could be better, but works fine.",2025-02-07
+REV001840,CUST0426,PROD0290,3,Packaging was neat and delivery was prompt. Worth recommending to friends.,2024-09-16
+REV001841,CUST0943,PROD0156,5,Worth recommending to friends.,2023-10-22
+REV001842,CUST0712,PROD0449,3,"Could be better, but works fine. Exceeded expectations, would buy again.",2025-11-12
+REV001843,CUST0301,PROD0411,3,"Could be better, but works fine. Worth recommending to friends.",2025-07-26
+REV001844,CUST0400,PROD0255,4,Packaging was neat and delivery was prompt. Solid value for the price.,2024-02-15
+REV001845,CUST0555,PROD0108,1,Performs well for daily use. Customer support was responsive and helpful.,2025-07-05
+REV001846,CUST0112,PROD0204,4,"Could be better, but works fine. Solid value for the price.",2025-04-19
+REV001847,CUST0812,PROD0263,1,"Exactly as described, very satisfied.",2025-10-29
+REV001848,CUST0750,PROD0058,4,"Exceeded expectations, would buy again. Design looks sleek and modern.",2025-09-02
+REV001849,CUST0468,PROD0003,3,"Exactly as described, very satisfied.",2024-11-05
+REV001850,CUST0691,PROD0478,3,Packaging was neat and delivery was prompt. Design looks sleek and modern.,2024-04-20
+REV001851,CUST0407,PROD0181,1,"Design looks sleek and modern. Exceeded expectations, would buy again.",2023-09-30
+REV001852,CUST1000,PROD0306,1,"Could be better, but works fine.",2024-05-25
+REV001853,CUST0206,PROD0263,2,Customer support was responsive and helpful.,2024-06-25
+REV001854,CUST0579,PROD0111,2,Packaging was neat and delivery was prompt.,2025-03-10
+REV001855,CUST0339,PROD0056,3,Solid value for the price.,2025-11-01
+REV001856,CUST0976,PROD0454,2,"Exceeded expectations, would buy again.",2024-10-29
+REV001857,CUST0038,PROD0176,5,Customer support was responsive and helpful. Packaging was neat and delivery was prompt.,2025-02-07
+REV001858,CUST0687,PROD0391,4,"Exceeded expectations, would buy again. Performs well for daily use.",2024-12-27
+REV001859,CUST0700,PROD0112,2,"Exactly as described, very satisfied.",2025-06-26
+REV001860,CUST0498,PROD0409,5,"Could be better, but works fine. Solid value for the price.",2025-05-28
+REV001861,CUST0381,PROD0345,2,"Exceeded expectations, would buy again. Could be better, but works fine.",2025-11-14
+REV001862,CUST0948,PROD0243,2,Solid value for the price. Performs well for daily use.,2025-11-09
+REV001863,CUST0957,PROD0116,1,Performs well for daily use.,2025-06-03
+REV001864,CUST0707,PROD0136,3,Performs well for daily use. Performs well for daily use.,2025-10-27
+REV001865,CUST0939,PROD0231,2,Design looks sleek and modern.,2024-10-23
+REV001866,CUST0089,PROD0500,1,"Exceeded expectations, would buy again.",2024-05-04
+REV001867,CUST0118,PROD0340,5,Worth recommending to friends.,2023-10-24
+REV001868,CUST0975,PROD0343,1,Great quality and fast shipping. Packaging was neat and delivery was prompt.,2025-06-10
+REV001869,CUST0234,PROD0369,5,"Exceeded expectations, would buy again. Great quality and fast shipping.",2025-11-04
+REV001870,CUST0360,PROD0385,3,"Exactly as described, very satisfied. Worth recommending to friends.",2024-04-13
+REV001871,CUST0598,PROD0154,5,"Packaging was neat and delivery was prompt. Exactly as described, very satisfied.",2025-02-25
+REV001872,CUST0867,PROD0063,4,Customer support was responsive and helpful.,2025-06-18
+REV001873,CUST0135,PROD0073,4,"Exceeded expectations, would buy again.",2025-06-27
+REV001874,CUST0172,PROD0428,2,"Performs well for daily use. Could be better, but works fine.",2025-10-10
+REV001875,CUST0666,PROD0236,1,Great quality and fast shipping. Packaging was neat and delivery was prompt.,2024-10-19
+REV001876,CUST0464,PROD0350,3,"Performs well for daily use. Exactly as described, very satisfied.",2024-02-10
+REV001877,CUST0038,PROD0016,3,Solid value for the price.,2025-05-30
+REV001878,CUST0038,PROD0428,1,"Performs well for daily use. Exceeded expectations, would buy again.",2025-10-01
+REV001879,CUST0684,PROD0336,5,Design looks sleek and modern. Customer support was responsive and helpful.,2025-09-13
+REV001880,CUST0794,PROD0447,2,Packaging was neat and delivery was prompt.,2025-06-18
+REV001881,CUST0074,PROD0005,5,"Design looks sleek and modern. Exceeded expectations, would buy again.",2024-11-13
+REV001882,CUST0951,PROD0347,2,"Design looks sleek and modern. Could be better, but works fine.",2025-10-27
+REV001883,CUST0330,PROD0143,1,"Exceeded expectations, would buy again.",2025-11-12
+REV001884,CUST0669,PROD0271,2,"Worth recommending to friends. Exceeded expectations, would buy again.",2025-02-13
+REV001885,CUST0828,PROD0273,5,"Customer support was responsive and helpful. Exactly as described, very satisfied.",2025-11-15
+REV001886,CUST0551,PROD0368,4,"Exceeded expectations, would buy again.",2024-08-24
+REV001887,CUST0180,PROD0042,2,Worth recommending to friends.,2025-08-09
+REV001888,CUST0359,PROD0309,2,Customer support was responsive and helpful.,2025-11-03
+REV001889,CUST0147,PROD0116,3,"Exceeded expectations, would buy again. Could be better, but works fine.",2023-09-12
+REV001890,CUST0391,PROD0046,1,Performs well for daily use.,2024-12-09
+REV001891,CUST0725,PROD0165,4,Solid value for the price. Performs well for daily use.,2023-09-10
+REV001892,CUST0287,PROD0255,3,Design looks sleek and modern. Great quality and fast shipping.,2024-11-26
+REV001893,CUST0583,PROD0221,3,"Exceeded expectations, would buy again.",2025-04-17
+REV001894,CUST0625,PROD0144,5,Packaging was neat and delivery was prompt.,2025-07-12
+REV001895,CUST0046,PROD0063,4,Packaging was neat and delivery was prompt. Customer support was responsive and helpful.,2024-12-03
+REV001896,CUST0466,PROD0402,4,Packaging was neat and delivery was prompt.,2024-08-23
+REV001897,CUST0141,PROD0158,5,"Could be better, but works fine. Great quality and fast shipping.",2024-11-26
+REV001898,CUST0233,PROD0329,4,Worth recommending to friends. Solid value for the price.,2023-11-24
+REV001899,CUST0388,PROD0375,1,Customer support was responsive and helpful. Packaging was neat and delivery was prompt.,2024-05-24
+REV001900,CUST0739,PROD0225,3,Customer support was responsive and helpful. Design looks sleek and modern.,2024-05-23
+REV001901,CUST0755,PROD0269,1,Design looks sleek and modern.,2024-12-21
+REV001902,CUST0075,PROD0282,4,Performs well for daily use.,2025-06-04
+REV001903,CUST0292,PROD0490,4,Great quality and fast shipping.,2024-03-06
+REV001904,CUST0424,PROD0173,3,Packaging was neat and delivery was prompt.,2025-02-02
+REV001905,CUST0227,PROD0354,4,"Could be better, but works fine. Performs well for daily use.",2024-12-12
+REV001906,CUST0684,PROD0387,1,Solid value for the price. Solid value for the price.,2024-09-03
+REV001907,CUST0906,PROD0091,2,Solid value for the price.,2024-05-15
+REV001908,CUST0237,PROD0252,5,"Exceeded expectations, would buy again. Design looks sleek and modern.",2023-12-21
+REV001909,CUST0577,PROD0481,2,"Exactly as described, very satisfied.",2025-10-31
+REV001910,CUST0206,PROD0172,4,"Could be better, but works fine. Design looks sleek and modern.",2025-09-20
+REV001911,CUST0726,PROD0378,3,Solid value for the price. Worth recommending to friends.,2025-01-21
+REV001912,CUST0853,PROD0349,5,"Solid value for the price. Exactly as described, very satisfied.",2023-09-29
+REV001913,CUST0240,PROD0108,4,"Packaging was neat and delivery was prompt. Exceeded expectations, would buy again.",2023-02-17
+REV001914,CUST0731,PROD0004,5,Great quality and fast shipping. Design looks sleek and modern.,2025-10-06
+REV001915,CUST0723,PROD0152,5,"Exactly as described, very satisfied. Worth recommending to friends.",2025-04-30
+REV001916,CUST0160,PROD0276,2,Worth recommending to friends.,2024-03-21
+REV001917,CUST0320,PROD0320,2,"Customer support was responsive and helpful. Exactly as described, very satisfied.",2025-04-25
+REV001918,CUST0245,PROD0281,1,"Could be better, but works fine. Performs well for daily use.",2025-10-31
+REV001919,CUST0203,PROD0426,2,"Could be better, but works fine. Customer support was responsive and helpful.",2025-10-02
+REV001920,CUST0072,PROD0154,1,Customer support was responsive and helpful.,2024-03-28
+REV001921,CUST0296,PROD0454,3,Packaging was neat and delivery was prompt. Performs well for daily use.,2025-09-01
+REV001922,CUST0114,PROD0331,1,Worth recommending to friends. Solid value for the price.,2024-04-14
+REV001923,CUST0818,PROD0487,5,"Could be better, but works fine.",2025-07-24
+REV001924,CUST0636,PROD0252,5,"Performs well for daily use. Could be better, but works fine.",2025-11-06
+REV001925,CUST0660,PROD0333,2,Great quality and fast shipping. Performs well for daily use.,2025-03-14
+REV001926,CUST0614,PROD0407,5,Great quality and fast shipping.,2025-08-29
+REV001927,CUST0236,PROD0076,2,"Exceeded expectations, would buy again. Design looks sleek and modern.",2025-10-29
+REV001928,CUST0532,PROD0122,1,"Exceeded expectations, would buy again.",2025-09-24
+REV001929,CUST0007,PROD0261,5,"Exceeded expectations, would buy again.",2024-01-08
+REV001930,CUST0348,PROD0128,4,"Exceeded expectations, would buy again. Exceeded expectations, would buy again.",2024-11-29
+REV001931,CUST0095,PROD0414,4,Performs well for daily use.,2025-09-15
+REV001932,CUST0767,PROD0256,1,Worth recommending to friends.,2024-09-19
+REV001933,CUST0687,PROD0328,2,Worth recommending to friends.,2024-12-26
+REV001934,CUST0450,PROD0468,1,Great quality and fast shipping.,2025-11-01
+REV001935,CUST0246,PROD0379,5,"Solid value for the price. Could be better, but works fine.",2025-11-06
+REV001936,CUST0993,PROD0159,1,"Exceeded expectations, would buy again.",2025-01-07
+REV001937,CUST0048,PROD0165,5,"Exactly as described, very satisfied.",2025-07-25
+REV001938,CUST0386,PROD0391,2,"Exceeded expectations, would buy again.",2025-05-14
+REV001939,CUST0068,PROD0485,5,Customer support was responsive and helpful. Performs well for daily use.,2024-09-10
+REV001940,CUST0626,PROD0213,1,Performs well for daily use.,2025-11-10
+REV001941,CUST0192,PROD0289,4,"Exceeded expectations, would buy again.",2024-10-03
+REV001942,CUST0601,PROD0253,3,"Exactly as described, very satisfied.",2025-09-11
+REV001943,CUST0096,PROD0353,3,Great quality and fast shipping. Solid value for the price.,2024-10-13
+REV001944,CUST0353,PROD0472,5,"Could be better, but works fine.",2025-09-03
+REV001945,CUST0353,PROD0050,1,Performs well for daily use.,2025-03-27
+REV001946,CUST0860,PROD0167,1,Performs well for daily use. Great quality and fast shipping.,2024-12-12
+REV001947,CUST0318,PROD0312,4,"Exceeded expectations, would buy again.",2024-09-26
+REV001948,CUST0025,PROD0192,1,"Worth recommending to friends. Exactly as described, very satisfied.",2025-09-23
+REV001949,CUST0487,PROD0384,1,Great quality and fast shipping. Design looks sleek and modern.,2025-06-16
+REV001950,CUST0216,PROD0430,1,Performs well for daily use. Packaging was neat and delivery was prompt.,2025-06-12
+REV001951,CUST0951,PROD0065,4,Solid value for the price. Performs well for daily use.,2025-07-28
+REV001952,CUST0894,PROD0131,3,"Could be better, but works fine. Packaging was neat and delivery was prompt.",2025-09-25
+REV001953,CUST0566,PROD0334,1,Great quality and fast shipping.,2024-08-30
+REV001954,CUST0767,PROD0245,1,"Could be better, but works fine. Packaging was neat and delivery was prompt.",2024-07-16
+REV001955,CUST0556,PROD0072,2,Customer support was responsive and helpful.,2024-10-31
+REV001956,CUST0318,PROD0343,1,Design looks sleek and modern. Performs well for daily use.,2025-09-28
+REV001957,CUST0962,PROD0440,5,Performs well for daily use. Great quality and fast shipping.,2025-05-03
+REV001958,CUST0271,PROD0050,4,"Could be better, but works fine.",2025-01-12
+REV001959,CUST0287,PROD0113,3,"Performs well for daily use. Exceeded expectations, would buy again.",2025-09-11
+REV001960,CUST0845,PROD0178,3,"Customer support was responsive and helpful. Could be better, but works fine.",2025-09-24
+REV001961,CUST0201,PROD0119,1,"Could be better, but works fine. Great quality and fast shipping.",2025-04-05
+REV001962,CUST0683,PROD0341,3,Performs well for daily use.,2025-11-01
+REV001963,CUST0679,PROD0263,3,Great quality and fast shipping. Customer support was responsive and helpful.,2024-08-05
+REV001964,CUST0129,PROD0309,2,Great quality and fast shipping. Worth recommending to friends.,2024-10-21
+REV001965,CUST0824,PROD0306,3,"Worth recommending to friends. Exceeded expectations, would buy again.",2024-11-22
+REV001966,CUST0793,PROD0123,4,"Could be better, but works fine.",2024-01-12
+REV001967,CUST0834,PROD0428,5,Customer support was responsive and helpful. Packaging was neat and delivery was prompt.,2024-01-13
+REV001968,CUST0345,PROD0207,5,Great quality and fast shipping. Solid value for the price.,2025-04-30
+REV001969,CUST0010,PROD0327,5,"Could be better, but works fine. Exceeded expectations, would buy again.",2023-06-21
+REV001970,CUST0774,PROD0254,5,Worth recommending to friends.,2024-06-01
+REV001971,CUST0218,PROD0440,2,Packaging was neat and delivery was prompt.,2024-06-14
+REV001972,CUST0194,PROD0350,3,"Exceeded expectations, would buy again.",2025-03-25
+REV001973,CUST0645,PROD0086,1,Great quality and fast shipping. Worth recommending to friends.,2024-11-14
+REV001974,CUST0927,PROD0260,2,Great quality and fast shipping.,2024-07-18
+REV001975,CUST0456,PROD0404,1,Great quality and fast shipping.,2025-08-02
+REV001976,CUST0032,PROD0288,2,"Could be better, but works fine.",2024-09-07
+REV001977,CUST0622,PROD0372,5,Solid value for the price.,2025-11-06
+REV001978,CUST0369,PROD0114,2,Packaging was neat and delivery was prompt.,2025-04-03
+REV001979,CUST0507,PROD0168,2,"Exactly as described, very satisfied. Solid value for the price.",2025-10-01
+REV001980,CUST0262,PROD0012,1,Packaging was neat and delivery was prompt. Design looks sleek and modern.,2025-11-11
+REV001981,CUST0860,PROD0363,3,Performs well for daily use.,2025-07-25
+REV001982,CUST0040,PROD0328,1,Performs well for daily use.,2024-11-25
+REV001983,CUST0765,PROD0137,1,Worth recommending to friends.,2025-10-14
+REV001984,CUST0661,PROD0250,5,"Could be better, but works fine.",2024-10-31
+REV001985,CUST0644,PROD0288,1,Customer support was responsive and helpful.,2025-08-28
+REV001986,CUST0114,PROD0326,3,Performs well for daily use.,2024-08-23
+REV001987,CUST0397,PROD0370,2,Design looks sleek and modern.,2025-11-14
+REV001988,CUST0606,PROD0477,2,Worth recommending to friends.,2025-10-13
+REV001989,CUST0806,PROD0430,2,Great quality and fast shipping.,2025-03-20
+REV001990,CUST0849,PROD0042,3,Great quality and fast shipping. Packaging was neat and delivery was prompt.,2025-11-11
+REV001991,CUST0889,PROD0367,2,Great quality and fast shipping.,2025-11-14
+REV001992,CUST0257,PROD0320,3,Packaging was neat and delivery was prompt. Performs well for daily use.,2025-07-06
+REV001993,CUST0940,PROD0262,2,Performs well for daily use.,2025-09-05
+REV001994,CUST0299,PROD0113,2,"Exactly as described, very satisfied. Great quality and fast shipping.",2025-11-02
+REV001995,CUST0147,PROD0312,1,Great quality and fast shipping. Great quality and fast shipping.,2023-12-10
+REV001996,CUST0228,PROD0311,1,"Exceeded expectations, would buy again.",2024-08-10
+REV001997,CUST0353,PROD0192,5,Customer support was responsive and helpful.,2025-03-17
+REV001998,CUST0873,PROD0214,2,"Exceeded expectations, would buy again. Exceeded expectations, would buy again.",2025-06-09
+REV001999,CUST0240,PROD0481,1,"Exceeded expectations, would buy again. Design looks sleek and modern.",2024-12-02
+REV002000,CUST0996,PROD0173,3,Solid value for the price. Performs well for daily use.,2023-05-27
